@@ -16,6 +16,7 @@ import * as more from './views/more.js';
 import * as bible from './views/bible.js';
 import * as daily from './views/daily.js';
 import * as reason from './views/reason.js';
+import * as season from './views/season.js';
 
 const routes = {
   '': [today.view, 'today'],
@@ -32,6 +33,7 @@ const routes = {
   bible: [id => id ? bible.study(id) : bible.hub(), 'learn'], 'bible-guide': [bible.guide, 'learn'], 'bible-plan': [bible.plan, 'learn'], 'bible-notes': [bible.notes, 'learn'],
   'bible-year': [bible.year, 'learn'], 'bible-day': [bible.day, 'learn'], 'bible-books': [bible.books, 'learn'], 'bible-read': [bible.read, 'learn'], 'bible-all': [bible.library, 'learn'],
   reason: [id => id ? reason.topic(id) : reason.hub(), 'learn'],
+  advent: [season.hub, 'today'], 'advent-day': [season.day, 'today'], antiphons: [season.antiphons, 'today'], 'advent-wreath': [season.wreathPage, 'today'],
   daily: [daily.day, 'today'], 'daily-week': [daily.plan, 'today'],
   search: [search.view, 'search']
 };
