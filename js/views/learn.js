@@ -130,6 +130,7 @@ export function calendar() {
   const ups = upcoming(data.calendar, data.saints.saints, d0, 75);
   let html = back('#/learn', t('Learn')) + head(t('Church year'), t('Church calendar'), data.calendar.note) +
     '<div class="card" style="border-inline-start:6px solid ' + seasonColor[cur.color] + '"><div class="eyebrow">' + esc(t('Current season')) + '</div><h2 style="margin:0 0 4px">' + esc(t(cur.name)) + '</h2><p class="muted" style="margin:0">' + esc(cur.about) + '</p></div>' +
+    (['lent', 'triduum'].includes(season(now)) ? '<a class="card row" href="#/lent" style="margin-top:10px"><span class="lead">' + icon('flame') + '</span><span class="grow"><span class="title">' + esc(t('Lent companion')) + '</span><span class="sub">' + esc(t('A step for every day, and prayer, fasting and almsgiving')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>' : '') +
     (['advent', 'christmas'].includes(season(now)) || (now.getMonth() === 10 && now.getDate() >= 20) ? '<a class="card row" href="#/advent" style="margin-top:10px"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Advent companion')) + '</span><span class="sub">' + esc(t('A short step for every day, the wreath and the O Antiphons')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>' : '') +
     '<div class="section-title"><h2>' + esc(t('Coming up')) + '</h2></div><div class="card tight">';
   ups.forEach(u => {

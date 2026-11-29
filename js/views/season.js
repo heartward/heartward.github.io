@@ -249,3 +249,201 @@ export function wreathPage() {
   html += '<div class="section-title"><h2>' + esc(t('Each evening')) + '</h2></div><ol class="card qs" style="padding-inline-start:34px">' + w.evening.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>';
   return { html, title: t('The Advent wreath') };
 }
+
+// =====================================================================================
+// Lent: Ash Wednesday to Holy Saturday, with prayer, fasting and almsgiving marked each day.
+// Day keys: 'a-3'..'a-6' for Ash Wednesday to Saturday, 'w1-0'..'w5-6' for the five weeks,
+// 'h-0'..'h-6' for Holy Week (Palm Sunday to Holy Saturday). Content: content/en/lent.json.
+// =====================================================================================
+const L = () => data.lent || { days: {}, pillars: [], rules: { items: [] }, rites: [], triduum: [] };
+const lentKey = y => 'lent-' + y;
+const lrec = (y, k) => (((state.seasons || {})[lentKey(y)] || {})[k]) || {};
+const lset = (y, k, patch) => {
+  state.seasons = Object.assign({}, state.seasons);
+  const all = Object.assign({}, state.seasons[lentKey(y)]), r = Object.assign({}, all[k], patch);
+  Object.keys(r).forEach(x => { if (r[x] === '' || r[x] == null || r[x] === false) delete r[x]; });
+  if (Object.keys(r).length) all[k] = r; else delete all[k];
+  if (Object.keys(all).length) state.seasons[lentKey(y)] = all; else delete state.seasons[lentKey(y)];
+};
+function lentKeyOf(d, ash) {
+  const diff = Math.round((d - ash) / 864e5);
+  if (diff < 4) return 'a-' + (3 + diff);
+  const w = Math.floor((diff - 4) / 7) + 1;
+  return w >= 6 ? 'h-' + d.getDay() : 'w' + w + '-' + d.getDay();
+}
+const weekOfKey = k => k[0] === 'a' ? 0 : k[0] === 'h' ? 6 : +k[1];
+// Every day of Lent in year y, with its date and its place in the forty days (Sundays are not counted).
+export function lentDays(y) {
+  const m = moveable(y), out = [];
+  let n = 0;
+  for (let d = m.ashWednesday; d <= m.holySaturday; d = addDays(d, 1)) {
+    const k = lentKeyOf(d, m.ashWednesday);
+    if (d.getDay() !== 0) n++;
+    out.push({ date: d, key: k, week: weekOfKey(k), n: d.getDay() === 0 ? 0 : n });
+  }
+  return out;
+}
+export function lentInfo(now = new Date()) {
+  const d = midnight(now), y = d.getFullYear(), m = moveable(y);
+  if (d >= m.easter && d <= m.divineMercy) return { phase: 'easter', year: y, date: d, day: Math.round((d - m.easter) / 864e5) + 1 };
+  if (d < m.ashWednesday || d > m.holySaturday) return null;
+  const days = lentDays(y), it = days.find(x => localISO(x.date) === localISO(d));
+  return { phase: 'lent', year: y, date: d, key: it.key, week: it.week, n: it.n, index: days.indexOf(it) + 1, total: days.length, triduum: d >= m.holyThursday };
+}
+const weekName = w => w === 0 ? t('Ash Wednesday and the days after') : w === 6 ? t('Holy Week') : t('Week') + ' ' + w;
+const pillarsDone = r => ['p', 'f', 'g'].filter(x => r[x]).length;
+
+export function lentCard(now = new Date()) {
+  const info = lentInfo(now);
+  if (!info) return '';
+  if (info.phase === 'easter') {
+    const e = L().easter || {};
+    return '<a class="card season-card easter" href="#/lent"><span class="sc-icon">' + icon('sun') + '</span><span class="sc-body"><span class="eyebrow">' + esc(t('Easter')) + ' · ' + esc(t('Day')) + ' ' + info.day + ' ' + esc(t('of the Octave')) + '</span>' +
+      '<h2 class="h3">' + esc(e.title) + '</h2><span class="muted small">' + esc(e.short) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
+  }
+  const e = L().days[info.key];
+  if (!e) return '';
+  const r = lrec(info.year, info.key);
+  return '<a class="card season-card lent" href="#/lent-day/' + info.key + '"><span class="sc-icon">' + lentMark(info) + '</span>' +
+    '<span class="sc-body"><span class="eyebrow">' + esc(info.triduum ? t('The Triduum') : t('Lent')) + ' · ' + (info.n ? esc(t('Day')) + ' ' + info.n + ' ' + esc(t('of')) + ' 40' : esc(t('Sunday'))) + ' · ' + esc(weekName(info.week)) + '</span>' +
+    '<h2 class="h3">' + esc(e.title) + '</h2>' +
+    '<span class="wk-chips">' + L().pillars.map(p => '<span class="' + (r[p.id] ? 'ok' : '') + '">' + (r[p.id] ? icon('check') : '') + esc(p.name) + '</span>').join('') + '</span></span>' +
+    '<span class="chev">' + icon('chevron') + '</span></a>';
+}
+// A small sign for the card: the day's number inside a violet circle (a cross on Sundays and in the Triduum).
+function lentMark(info) {
+  const inner = info.n && !info.triduum ? '<text x="32" y="39" text-anchor="middle" class="lm-n">' + info.n + '</text>' : '<path d="M32 14v36M22 26h20" class="lm-x"/>';
+  const pct = Math.min(1, (info.index || 0) / (info.total || 46)), c = 2 * Math.PI * 27;
+  return '<svg class="lent-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" class="lm-track"/><circle cx="32" cy="32" r="27" class="lm-bar" stroke-dasharray="' + c.toFixed(1) + '" stroke-dashoffset="' + (c * (1 - pct)).toFixed(1) + '" transform="rotate(-90 32 32)"/>' + inner + '</svg>';
+}
+
+function lentGrid(y, days, today) {
+  return '<div class="lent-grid" role="list">' + days.map(x => {
+    const r = lrec(y, x.key), n = pillarsDone(r), here = localISO(x.date) === today;
+    return '<a role="listitem" href="#/lent-day/' + x.key + '/' + y + '" class="lg-cell lv' + n + (x.n ? '' : ' sun') + (here ? ' here' : '') + '" title="' + esc(fmtDate(x.date, { month: 'short', day: 'numeric' })) + '" aria-label="' + esc(fmtDate(x.date, { month: 'short', day: 'numeric' }) + ': ' + n + ' / 3') + '">' + (x.n ? x.n : '✝') + '</a>';
+  }).join('') + '</div>';
+}
+
+export function lentHub() {
+  const now = new Date(), info = lentInfo(now);
+  // Before Lent (or after Easter week) show this year's Lent if it is still ahead, else next year's.
+  const y = info ? info.year : lentHubYear(now);
+  const l = L(), days = lentDays(y), m = moveable(y), today = localISO(now);
+  const done = days.filter(x => pillarsDone(lrec(y, x.key)) > 0).length;
+  let html = back('#/', t('Today')) + head(t('Lent') + ' ' + y, t('Lent companion'), l.intro);
+  if (!info || info.phase === 'easter') html += info ? '' : '<p class="card flat">' + esc(t('Lent begins on Ash Wednesday,')) + ' ' + esc(fmtDate(m.ashWednesday, { weekday: 'long', month: 'long', day: 'numeric' })) + '. ' + esc(t('You can read ahead.')) + '</p>';
+  if (info && info.phase === 'easter') {
+    const e = l.easter;
+    html += '<section class="card story-card"><div class="eyebrow">' + esc(t('Easter')) + '</div><h3>' + esc(e.title) + '</h3>' + e.body.split('\n\n').map(p => '<p>' + esc(p) + '</p>').join('') + '<div class="btn-row">' + ext(nrsvUrl('Luke 24:1-35'), t('Read in the NRSV')) + '</div></section>';
+  }
+  if (info && info.phase === 'lent') html += '<div class="btn-row" style="margin:0 0 12px"><a class="btn glow" href="#/lent-day/' + info.key + '">' + icon('flame') + esc(t('Today\'s step')) + '</a></div>';
+
+  // My promises
+  const pr = lrec(y, '_promises');
+  html += '<div class="section-title"><h2>' + esc(t('My Lenten promises')) + '</h2><span class="saved-hint" id="prsaved"></span></div><section class="card">' +
+    l.pillars.map(p => '<label class="field" style="margin:0 0 12px"><span class="pillar-h">' + icon(p.icon) + '<strong>' + esc(p.name) + '</strong></span><span class="small muted" style="display:block;margin:2px 0 6px">' + esc(p.about) + '</span><textarea data-pr="' + p.id + '" style="min-height:64px" placeholder="' + esc(p.ask) + '">' + esc(pr[p.id] || '') + '</textarea></label>').join('') +
+    '<p class="small muted" style="margin:0">' + esc(t('Keep them small and concrete. Saved only on this device.')) + '</p></section>';
+
+  // Tracker
+  html += '<div class="section-title"><h2>' + esc(t('My forty days')) + '</h2><span class="small muted">' + done + ' / ' + days.length + '</span></div><section class="card">' + lentGrid(y, days, today) +
+    '<p class="small muted" style="margin:10px 0 0">' + esc(t('Each day fills in as you mark prayer, fasting and almsgiving. ✝ marks the Sundays, which are not counted in the forty days: every Sunday is a little Easter.')) + '</p></section>';
+
+  // The days
+  html += '<div class="section-title"><h2>' + esc(t('Every day of Lent')) + '</h2></div>';
+  [0, 1, 2, 3, 4, 5, 6].forEach(w => {
+    const list = days.filter(x => x.week === w);
+    html += '<div class="eyebrow" style="margin:16px 2px 6px">' + esc(weekName(w)) + '</div><ol class="day-list">' + list.map(x => {
+      const e = l.days[x.key] || {}, r = lrec(y, x.key), n = pillarsDone(r), here = localISO(x.date) === today;
+      return '<li><a class="row' + (n === 3 ? ' done' : '') + (here ? ' here' : '') + '" href="#/lent-day/' + x.key + '/' + y + '"><span class="lead">' + (n === 3 ? icon('check') : '<span class="dn">' + x.date.getDate() + '</span>') + '</span>' +
+        '<span class="grow"><span class="eyebrow">' + esc(fmtDate(x.date, { weekday: 'short', month: 'short', day: 'numeric' })) + (here ? ' · ' + esc(t('Today')) : '') + (n && n < 3 ? ' · ' + n + '/3' : '') + '</span><span class="title">' + esc(e.title) + '</span>' +
+        '<span class="sub">' + esc(refShow(e.refs ? e.refs[cycleOf(y - 1)] : e.ref)) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>';
+    }).join('') + '</ol>';
+  });
+
+  html += '<div class="section-title"><h2>' + esc(t('Lent in Canada: the Church\'s practices')) + '</h2></div><p class="small muted" style="margin:-4px 2px 8px">' + esc(l.rules.intro) + '</p><div class="card tight">' +
+    l.rules.items.map(r => acc(r.title, '<p>' + esc(r.body) + '</p>', false)).join('') + '</div>';
+  html += '<div class="section-title"><h2>' + esc(t('Lent for the elect')) + '</h2></div><div class="card">' + l.rcia.split('\n\n').map(p => '<p>' + esc(p) + '</p>').join('') + '</div>' +
+    '<div class="card tight">' + l.rites.map(r => '<div class="cal-item" style="display:block"><span class="eyebrow">' + esc(r.when) + '</span><div><strong>' + esc(r.name) + '</strong></div><div class="small">' + esc(r.about) + '</div></div>').join('') + '</div>';
+  html += '<div class="section-title"><h2>' + esc(t('The Triduum')) + '</h2></div><div class="card tight">' +
+    l.triduum.map((r, i) => '<div class="cal-item" style="display:block"><span class="eyebrow">' + esc(fmtDate([m.holyThursday, m.goodFriday, m.holySaturday][i], { weekday: 'long', month: 'long', day: 'numeric' })) + '</span><div><strong>' + esc(r.name) + '</strong></div><div class="small">' + esc(r.about) + '</div></div>').join('') + '</div>';
+  html += '<div class="section-title"><h2>' + esc(t('Go deeper')) + '</h2></div><ul class="list card tight">' +
+    '<li><a class="row" href="#/stations"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Stations of the Cross')) + '</span><span class="sub">' + esc(t('Walk with Jesus to the cross')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>' +
+    '<li><a class="row" href="#/confession"><span class="lead">' + icon('heart') + '</span><span class="grow"><span class="title">' + esc(t('Confession guide')) + '</span><span class="sub">' + esc(t('Steps and examination of conscience')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>' +
+    '<li><a class="row" href="#/examen"><span class="lead">' + icon('moon') + '</span><span class="grow"><span class="title">' + esc(t('Evening Examen')) + '</span><span class="sub">' + esc(t('Five minutes at bedtime')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>' +
+    '<li><a class="row" href="#/rites"><span class="lead">' + icon('road') + '</span><span class="grow"><span class="title">' + esc(t('The rites ahead')) + '</span><span class="sub">' + esc(t('to the Easter Vigil')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li></ul>';
+  return {
+    html, title: t('Lent companion'),
+    bind(root) {
+      let timer;
+      root.querySelectorAll('[data-pr]').forEach(ta => ta.oninput = () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          const v = {}; root.querySelectorAll('[data-pr]').forEach(x => { v[x.dataset.pr] = x.value.trim() ? x.value : ''; });
+          lset(y, '_promises', v); save(); root.querySelector('#prsaved').textContent = t('Saved');
+        }, 400);
+      });
+    }
+  };
+}
+
+export function lentDay(key, yStr) {
+  const now = new Date(), info = lentInfo(now);
+  const y = +yStr || (info && info.phase === 'lent' ? info.year : lentHubYear(now)), days = lentDays(y);
+  const i = days.findIndex(x => x.key === key), l = L(), e = l.days[key];
+  if (i < 0 || !e) return { html: back('#/lent', t('Lent')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
+  const it = days[i], cyc = cycleOf(y - 1), ref = e.refs ? e.refs[cyc] : e.ref, refEn = e.refs ? e.refs[cyc] : (e.refEn || e.ref), r = lrec(y, key);
+  const isToday = localISO(it.date) === localISO(now), pr = lrec(y, '_promises'), yq = yStr ? '/' + y : '';
+  const step = (ic, name, body) => '<section class="card study-step"><div class="step-head"><span class="n">' + icon(ic) + '</span><h2>' + esc(name) + '</h2></div>' + body + '</section>';
+  const sundayName = it.date.getDay() === 0 ? (it.week === 6 ? t('Palm Sunday of the Passion of the Lord') : t(['First', 'Second', 'Third', 'Fourth', 'Fifth'][it.week - 1] + ' Sunday of Lent') + (it.week === 4 ? ' · ' + t('Laetare Sunday') : '')) : key === 'a-3' ? t('Ash Wednesday') : key === 'h-4' ? t('Holy Thursday') : key === 'h-5' ? t('Good Friday') : key === 'h-6' ? t('Holy Saturday') : '';
+
+  let html = back('#/lent', t('Lent companion')) +
+    '<header class="page-head"><div class="kicker">' + esc(t('Lent')) + ' · ' + (it.n ? esc(t('Day')) + ' ' + it.n + ' ' + esc(t('of')) + ' 40' : esc(t('Sunday'))) + (isToday ? ' · ' + esc(t('Today')) : '') + '</div>' +
+    '<div class="day-kind">' + icon('calendar') + esc(fmtDate(it.date)) + '</div><h1>' + esc(e.title) + '</h1>' + (sundayName ? '<p>' + esc(sundayName) + '</p>' : '') + '</header>';
+
+  html += step('book', t('Read'), '<p class="small muted" style="margin:0 0 6px"><strong>' + esc(refShow(ref)) + '</strong>' + (e.refs ? ' · ' + esc(t('Sunday Gospel, Year')) + ' ' + cyc : '') + '</p>' +
+    '<div id="lread"><p class="muted">' + esc(t('Opening…')) + '</p></div>' +
+    '<div class="btn-row" style="margin:10px 0 0">' + listenButton('llisten', t('Listen'), 'soft sm') + ext(nrsvUrl(refEn), t('Read in the NRSV')) + '</div>');
+  html += step('sparkle', t('Think'), '<p style="margin:0 0 10px">' + esc(e.think) + '</p>' +
+    '<label class="field" style="margin:0"><span>' + esc(e.journal) + ' <span class="saved-hint" id="lsaved"></span></span><textarea id="lnote" placeholder="' + esc(t('A few honest lines are enough.')) + '">' + esc(r.note || '') + '</textarea></label>' +
+    '<p class="small muted" style="margin:6px 0 0">' + esc(t('Saved only on this device.')) + '</p>');
+  let pray = '<p class="prayer-line-big">' + esc(e.pray) + '</p>';
+  if (e.prayer) { const p = byId(data.prayers, e.prayer); if (p) pray += '<a class="btn ghost sm" href="#/prayer/' + p.id + '">' + icon('candle') + esc(t('Then pray')) + ': ' + esc(p.title) + '</a>'; }
+  html += step('candle', t('Pray'), pray);
+  html += step('check', t('Do'), '<p style="margin:0">' + esc(e.do) + '</p>');
+  const rz = e.reasonId && data.reason && byId(data.reason.topics, e.reasonId);
+  if (rz) html += '<a class="card row" href="#/reason/' + rz.id + '"><span class="lead">' + icon('question') + '</span><span class="grow"><span class="eyebrow">' + esc(t('Faith and reason')) + '</span><span class="title">' + esc(rz.q) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
+
+  // The three practices for this day
+  html += '<div class="section-title"><h2>' + esc(t('Today I kept')) + '</h2></div><section class="card pillars">' + l.pillars.map(p =>
+    '<button class="pillar' + (r[p.id] ? ' on' : '') + '" data-pl="' + p.id + '" aria-pressed="' + !!r[p.id] + '">' + icon(r[p.id] ? 'check' : p.icon) + '<span><strong>' + esc(p.name) + '</strong>' + (pr[p.id] ? '<span class="small">' + esc(pr[p.id].split('\n')[0]) + '</span>' : '') + '</span></button>').join('') +
+    (pr.p || pr.f || pr.g ? '' : '<p class="small muted" style="margin:4px 0 0"><a href="#/lent">' + esc(t('Write your Lenten promises')) + '</a></p>') + '</section>';
+
+  html += '<ul class="list card tight" style="margin-top:14px">' +
+    '<li><a class="row" href="' + esc(readingsUrl(it.date)) + '" target="_blank" rel="noopener"><span class="lead">' + icon('church') + '</span><span class="grow"><span class="title">' + esc(t('Today\'s Mass readings for Canada')) + '</span><span class="sub">' + esc(t('From the Canadian Lectionary, on Living with Christ')) + '</span></span><span class="chev">' + icon('external') + '</span></a></li>' +
+    (it.date.getDay() === 5 ? '<li><a class="row" href="#/stations"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Stations of the Cross')) + '</span><span class="sub">' + esc(t('Walk with Jesus to the cross')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>' : '') + '</ul>';
+
+  html += '<div class="study-nav">' + (i > 0 ? '<a class="btn ghost sm" href="#/lent-day/' + days[i - 1].key + yq + '">' + icon('back') + esc(fmtDate(days[i - 1].date, { month: 'short', day: 'numeric' })) + '</a>' : '<span></span>') +
+    (i < days.length - 1 ? '<a class="btn ghost sm" href="#/lent-day/' + days[i + 1].key + yq + '">' + esc(fmtDate(days[i + 1].date, { month: 'short', day: 'numeric' })) + icon('chevron') + '</a>' : '<a class="btn ghost sm" href="#/rites">' + esc(t('The Easter Vigil')) + icon('chevron') + '</a>') + '</div>';
+
+  return {
+    html, title: e.title,
+    bind(root) {
+      let said = [];
+      passage(refEn, e.dr).then(p => {
+        const el = root.querySelector('#lread'); if (!el) return;
+        el.innerHTML = (!p.fa && isRTL() ? '<p class="small muted" style="margin:0 0 4px">' + esc(t('This book is not in the Old Persian Version, so it is shown in English from the Douay-Rheims.')) + '</p><div dir="ltr" lang="en">' + p.html + '</div>' : p.html) + '<p class="small muted" style="margin:6px 0 0">' + esc(p.fa ? t('Old Persian Version (1895), public domain.') : t('Douay-Rheims Bible, public domain.')) + '</p>';
+        said = [refShow(ref) + '.', ...p.said];
+      }).catch(() => { const el = root.querySelector('#lread'); if (el) el.innerHTML = '<p>' + esc(t('This reading needs the internet the first time. Open it in your Bible, or connect once.')) + '</p>'; });
+      bindListen(root, 'llisten', () => said);
+      const ta = root.querySelector('#lnote'); let timer;
+      ta.oninput = () => { clearTimeout(timer); timer = setTimeout(() => { lset(y, key, { note: ta.value.trim() ? ta.value : '', prompt: e.journal }); save(); root.querySelector('#lsaved').textContent = t('Saved'); }, 400); };
+      root.querySelectorAll('[data-pl]').forEach(b => b.onclick = () => {
+        const k = b.dataset.pl, on = !lrec(y, key)[k];
+        lset(y, key, { [k]: on ? 1 : '' }); save();
+        if (on && pillarsDone(lrec(y, key)) === 3) toast(t('Prayer, fasting and almsgiving: all three today.'));
+        rerender();
+      });
+    }
+  };
+}
+const lentHubYear = now => midnight(now) <= moveable(now.getFullYear()).holySaturday ? now.getFullYear() : now.getFullYear() + 1;

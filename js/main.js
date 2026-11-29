@@ -34,6 +34,7 @@ const routes = {
   'bible-year': [bible.year, 'learn'], 'bible-day': [bible.day, 'learn'], 'bible-books': [bible.books, 'learn'], 'bible-read': [bible.read, 'learn'], 'bible-all': [bible.library, 'learn'],
   reason: [id => id ? reason.topic(id) : reason.hub(), 'learn'],
   advent: [season.hub, 'today'], 'advent-day': [season.day, 'today'], antiphons: [season.antiphons, 'today'], 'advent-wreath': [season.wreathPage, 'today'],
+  lent: [season.lentHub, 'today'], 'lent-day': [season.lentDay, 'today'],
   daily: [daily.day, 'today'], 'daily-week': [daily.plan, 'today'],
   search: [search.view, 'search']
 };

@@ -39,6 +39,11 @@ function index() {
     add('Guides', 'candle', '#/advent', t('Advent companion'), t('A short step for every day, the wreath and the O Antiphons'), av.intro + ' ' + av.keep.map(k => k.title + ' ' + k.body).join(' '));
     Object.entries(av.days).forEach(([k, d]) => add('Guides', 'candle', '#/advent-day/' + k, d.title, t('Advent'), [d.think, d.pray, d.do, d.ref || ''].join(' ')));
     add('Guides', 'sparkle', '#/antiphons', t('The O Antiphons'), t('December 17 to 23'), av.antiphons.map(x => x.latin + ' ' + x.title + ' ' + x.text).join(' '));
+    const lv = data.lent;
+    if (lv) {
+      add('Guides', 'flame', '#/lent', t('Lent companion'), t('A step for every day, and prayer, fasting and almsgiving'), [lv.intro, lv.rcia, ...lv.rules.items.map(r => r.title + ' ' + r.body), ...lv.rites.map(r => r.name + ' ' + r.about), ...lv.triduum.map(r => r.name + ' ' + r.about)].join(' '));
+      Object.entries(lv.days).forEach(([k, d]) => add('Guides', 'flame', '#/lent-day/' + k, d.title, t('Lent'), [d.think, d.pray, d.do, d.ref || ''].join(' ')));
+    }
     add('Guides', 'candle', '#/advent-wreath', t('The Advent wreath'), t('Advent'), av.wreath.about + ' ' + av.wreath.candles.map(c => c.name + ' ' + c.sign).join(' '));
   }
   return items;
