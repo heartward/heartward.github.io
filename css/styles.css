@@ -733,3 +733,30 @@ svg.wreath.sm { width: 86px; flex: none; margin: 0; }
 .antiphon.today { box-shadow: 0 0 0 2px rgba(122, 79, 160, .35); }
 .antiphon h3 { margin: 4px 0 8px; }
 .antiphon .latin { font-style: italic; }
+
+/* ---------- Seasonal companions: Lent ---------- */
+.season-card.lent, .season-card.easter { background: linear-gradient(160deg, var(--surface), rgba(122, 79, 160, .14)); }
+.season-card.easter { background: linear-gradient(160deg, var(--surface), var(--accent-soft)); border-color: var(--accent-soft); }
+.season-card .sc-icon { flex: none; width: 64px; height: 64px; display: grid; place-items: center; color: var(--accent); }
+.season-card .sc-icon > svg.i { width: 40px; height: 40px; }
+svg.lent-mark { width: 64px; height: 64px; }
+.lm-track { fill: none; stroke: rgba(122, 79, 160, .18); stroke-width: 6; }
+.lm-bar { fill: none; stroke: #7a4fa0; stroke-width: 6; stroke-linecap: round; }
+.lm-n { font: 700 20px var(--sans); fill: #6a3f8f; }
+.lm-x { stroke: #6a3f8f; stroke-width: 4; stroke-linecap: round; fill: none; }
+:root[data-theme="dark"] .lm-n { fill: #cdb3e6; } :root[data-theme="dark"] .lm-x { stroke: #cdb3e6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lm-n { fill: #cdb3e6; } :root:not([data-theme="light"]) .lm-x { stroke: #cdb3e6; } }
+.season-card .wk-chips span svg { width: 12px; height: 12px; }
+.lent-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.lg-cell { aspect-ratio: 1; display: grid; place-items: center; border-radius: 10px; font-size: .78rem; font-weight: 600; text-decoration: none; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); }
+.lg-cell.sun { color: #7a4fa0; }
+.lg-cell.lv1 { background: rgba(122, 79, 160, .22); color: var(--text); }
+.lg-cell.lv2 { background: rgba(122, 79, 160, .5); color: #fff; }
+.lg-cell.lv3 { background: #7a4fa0; color: #fff; border-color: #7a4fa0; }
+.lg-cell.here { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pillar-h { display: inline-flex; gap: 6px; align-items: center; } .pillar-h svg { width: 18px; height: 18px; color: #7a4fa0; }
+.pillars { display: grid; gap: 8px; }
+.pillar { display: flex; gap: 10px; align-items: center; text-align: start; min-height: 52px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.pillar svg { width: 22px; height: 22px; flex: none; color: #7a4fa0; }
+.pillar span { display: flex; flex-direction: column; }
+.pillar.on { background: rgba(122, 79, 160, .14); border-color: #7a4fa0; }

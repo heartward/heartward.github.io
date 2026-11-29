@@ -1,0 +1,511 @@
+{
+ "intro": "Lent is forty days of walking with Jesus into the desert and toward the cross, so that we can rise with him at Easter. The Church gives us three old companions for the road: prayer, fasting and almsgiving. Each day here has a short reading, something to think about, a prayer and one small thing to do, and a place to mark your three practices.",
+ "rcia": "For those preparing for Baptism, Lent is the most important season of all. On the First Sunday of Lent, at the Rite of Election, the bishop calls catechumens by name and they become \"the elect\". On the Third, Fourth and Fifth Sundays the parish prays over them in the Scrutinies, with three great Gospels from John: the woman at the well, the man born blind and the raising of Lazarus. During these weeks the Church also hands them the Creed and the Lord's Prayer.\n\nIf you are already baptized and preparing to be received into full communion, Lent is your time of final preparation too, often with a first Confession before Easter. Either way, the whole parish is walking this road with you, and many are praying for you by name.",
+ "pillars": [
+  {
+   "id": "p",
+   "name": "Prayer",
+   "icon": "candle",
+   "about": "Turning to God. A little more time with him each day: the daily step here, Mass during the week, the Stations of the Cross on Fridays, the Rosary.",
+   "ask": "How will I pray more this Lent?"
+  },
+  {
+   "id": "f",
+   "name": "Fasting",
+   "icon": "flame",
+   "about": "Turning from ourselves. Eating less, or giving up something we enjoy, makes room in us for God and teaches us that we can say no to our cravings.",
+   "ask": "What will I fast from this Lent?"
+  },
+  {
+   "id": "g",
+   "name": "Almsgiving",
+   "icon": "heart",
+   "about": "Turning to others. Giving money, time or care to people in need, especially what we save by fasting.",
+   "ask": "What will I give this Lent?"
+  }
+ ],
+ "rules": {
+  "intro": "These are the Church's minimum practices of penance, as kept in Canada. They are a floor, not a ceiling: most people add their own Lenten practices.",
+  "items": [
+   {
+    "title": "Ash Wednesday and Good Friday",
+    "body": "Days of fasting and abstinence. Fasting means one full meal, and two smaller meals that together are less than a full meal, with nothing between meals. Abstinence means no meat."
+   },
+   {
+    "title": "Who fasts",
+    "body": "Catholics from their 18th birthday until their 59th year begins are asked to fast. Abstinence from meat applies from age 14. People who are sick, pregnant or nursing, or whose health or work would suffer, are excused. If in doubt, ask a priest."
+   },
+   {
+    "title": "Fridays",
+    "body": "Every Friday is a day of penance, in memory of the day Jesus died. In Canada the bishops allow Friday penance to be kept by not eating meat, or by another act of penance: a work of charity, or an extra act of prayer. Many Catholics keep meatless Fridays all through Lent."
+   },
+   {
+    "title": "Confession and Communion at Easter",
+    "body": "Catholics are asked to confess serious sins at least once a year and to receive Communion during the Easter season. Lent is the natural time to go to Confession: most parishes in Canada hold a Lenten penance service."
+   },
+   {
+    "title": "Share Lent",
+    "body": "In Canada, the collection on the Fifth Sunday of Lent goes to Development and Peace (Caritas Canada), the bishops' official international development organisation, for its Share Lent campaign. It is a simple way to give what you save by fasting."
+   },
+   {
+    "title": "If you are not yet baptized",
+    "body": "Church laws on fasting bind those who are baptized Catholics, so catechumens are not strictly bound. But you are warmly invited to join in: fasting with the whole Church is part of preparing for Baptism, and the Church even asks the elect to fast on Good Friday and, if they can, on Holy Saturday until the Easter Vigil."
+   }
+  ]
+ },
+ "rites": [
+  {
+   "when": "First Sunday of Lent",
+   "name": "The Rite of Election",
+   "about": "Usually at the cathedral with the bishop. Catechumens write their names in the Book of the Elect and are chosen by God, through the Church, for the Easter sacraments. Candidates for full communion are recognised in a similar rite."
+  },
+  {
+   "when": "Third Sunday of Lent",
+   "name": "The First Scrutiny",
+   "about": "The Gospel of the woman at the well (John 4). The parish prays over the elect, asking God to heal what is weak and strengthen what is good. A scrutiny is not a test: God searches the heart only to heal it."
+  },
+  {
+   "when": "Third week of Lent",
+   "name": "The Presentation of the Creed",
+   "about": "The elect receive the Creed, the faith of the Church, to learn by heart and pray at their Baptism."
+  },
+  {
+   "when": "Fourth Sunday of Lent",
+   "name": "The Second Scrutiny",
+   "about": "The Gospel of the man born blind (John 9): Christ is the light of the world."
+  },
+  {
+   "when": "Fifth Sunday of Lent",
+   "name": "The Third Scrutiny",
+   "about": "The Gospel of the raising of Lazarus (John 11): Christ is the resurrection and the life."
+  },
+  {
+   "when": "Fifth week of Lent",
+   "name": "The Presentation of the Lord's Prayer",
+   "about": "The elect receive the Our Father, the prayer of God's children, which they will pray for the first time with the faithful at the Easter Vigil."
+  },
+  {
+   "when": "Holy Saturday",
+   "name": "The preparation rites",
+   "about": "On the morning of Holy Saturday the elect may gather to pray, give back the Creed by heart, and receive the Ephphetha rite: \"Be opened.\""
+  }
+ ],
+ "triduum": [
+  {
+   "name": "Holy Thursday",
+   "about": "Lent ends and the Triduum begins with the evening Mass of the Lord's Supper. Jesus gives us the Eucharist and the priesthood and washes his disciples' feet. After Mass the Blessed Sacrament is carried to a place of repose, and people stay to pray with Jesus, as he asked in the garden."
+  },
+  {
+   "name": "Good Friday",
+   "about": "The only day of the year with no Mass. In the afternoon the Church reads the Passion, prays for the whole world, and comes forward to venerate the cross. A day of fasting and silence."
+  },
+  {
+   "name": "Holy Saturday",
+   "about": "The Church waits at the tomb, quietly. There is no Mass during the day. After nightfall comes the Easter Vigil, the greatest night of the year: the new fire, the Easter candle, the great readings, and the Baptism of the elect."
+  }
+ ],
+ "easter": {
+  "title": "Christ is risen! He is truly risen!",
+  "short": "Lent is over. Easter lasts fifty days, until Pentecost.",
+  "body": "\"Why do you look for the living among the dead? He is not here, but has risen\" (Luke 24:5). Everything in Lent led here. The fasting turns into feasting, the violet into white and gold, and the Alleluia returns.\n\nEaster is not one day but fifty, until Pentecost. The first eight days, the Octave, are each celebrated like Easter Sunday itself. If you were baptized or received at the Vigil, these are your first days as a full member of the Church: welcome home."
+ },
+ "days": {
+  "a-3": {
+   "title": "Return to me with all your heart",
+   "ref": "Joel 2:12-18",
+   "think": "Today the priest marks our foreheads with ashes and says, \"Remember that you are dust, and to dust you shall return,\" or \"Repent, and believe in the Gospel.\" It sounds stern, but the prophet Joel tells us why: God is \"gracious and merciful, slow to anger, and abounding in steadfast love.\" Lent is not about earning God's love. It is about coming home to it.",
+   "journal": "What would \"returning to God with all your heart\" look like for you this Lent?",
+   "pray": "Lord, I am dust, and you love me. Turn my heart back to you this Lent, with all of it, not just a part. Amen.",
+   "do": "Go to Mass and receive ashes (everyone may receive them, baptized or not). Then choose your three Lenten practices, one for prayer, one for fasting and one for giving, and write them on the Lent page."
+  },
+  "a-4": {
+   "title": "Take up your cross daily",
+   "ref": "Luke 9:22-25",
+   "think": "Jesus does not hide what is coming: he will suffer, be rejected and be killed, and on the third day be raised. Then he invites us: \"If any want to become my followers, let them deny themselves and take up their cross daily and follow me.\" Daily: not a heroic once, but small faithful choices, day after day.",
+   "journal": "What is one \"daily cross\" you carry? How could you carry it with Jesus instead of alone?",
+   "pray": "Jesus, I want to follow you. Help me carry today's cross with love, and to trust that it leads to life. Amen.",
+   "do": "Offer up one small annoyance today without complaining, and say quietly: \"For you, Jesus.\""
+  },
+  "a-5": {
+   "title": "The fast that I choose",
+   "ref": "Isaiah 58:6-9",
+   "think": "Through Isaiah, God tells his people what kind of fasting pleases him: to loose the bonds of injustice, share bread with the hungry, bring the homeless poor into your house, and cover the naked. Fasting that makes us harder on others is empty. Fasting that makes us softer toward others is the real thing. \"Then your light shall break forth like the dawn.\"",
+   "journal": "How could your fasting this Lent make you kinder?",
+   "pray": "Lord, let my fasting open my hands and my heart. Let my light break forth like the dawn for someone who needs it. Amen.",
+   "do": "Today is the first Friday of Lent: no meat (or another act of penance). Put aside the money you save for the poor."
+  },
+  "a-6": {
+   "title": "I have come to call sinners",
+   "ref": "Luke 5:27-32",
+   "think": "Jesus sees Levi, a tax collector everyone despised, sitting at his booth, and says, \"Follow me.\" Levi gets up, leaves everything, and throws a party. The religious leaders complain, and Jesus answers: \"Those who are well have no need of a physician, but those who are sick.\" Lent is for people who know they need a doctor.",
+   "journal": "Is there anything in your past that makes you feel you do not belong among Christians?",
+   "pray": "Jesus, physician of souls, you came for people like me. Call me again today, and help me get up and follow. Amen.",
+   "do": "Find out when your parish has Confession this Lent, and when its Lenten penance service is."
+  },
+  "w1-0": {
+   "title": "Into the desert",
+   "refs": {
+    "A": "Matthew 4:1-11",
+    "B": "Mark 1:12-15",
+    "C": "Luke 4:1-13"
+   },
+   "think": "Every year Lent begins with Jesus in the desert for forty days, tempted by the devil. He is tempted with what we are all tempted by: comfort, power and showing off. He answers each time with the word of God. The forty days of Lent are our time in the desert with him, and he has already won.",
+   "journal": "Which temptation is strongest for you: comfort, control, or being admired?",
+   "pray": "Jesus, you were tempted as we are, yet you did not sin. Stay with me in my desert, and give me your word when I am tempted. Amen.",
+   "do": "Today many catechumens are chosen by name at the Rite of Election. Pray for everyone in your RCIA group by name, and for all the elect in your diocese."
+  },
+  "w1-1": {
+   "title": "You did it to me",
+   "ref": "Matthew 25:31-46",
+   "think": "At the last judgment, the King says, \"I was hungry and you gave me food, I was a stranger and you welcomed me.\" The people are surprised: when did we see you? \"Just as you did it to one of the least of these, you did it to me.\" Jesus hides in the poor, the sick, the prisoner and the newcomer.",
+   "journal": "Who are the \"least\" around you, where Jesus might be hiding?",
+   "pray": "Lord Jesus, open my eyes to see you in the hungry, the stranger and the lonely, and to serve you there. Amen.",
+   "do": "Do one of the works of mercy today: feed someone, visit someone, welcome someone."
+  },
+  "w1-2": {
+   "title": "When you pray, say: Our Father",
+   "ref": "Matthew 6:7-15",
+   "think": "Jesus tells us we do not need many words, because the Father knows what we need. Then he gives us the prayer of God's children: the Our Father. It has seven requests: three for God's glory (his name, his kingdom, his will) and four for our needs (bread, forgiveness, protection, deliverance). Saint Augustine called it a summary of the whole Gospel.",
+   "journal": "Which line of the Our Father is hardest for you to mean?",
+   "pray": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done, on earth as it is in heaven.",
+   "prayer": "our-father",
+   "do": "Pray the Our Father very slowly once today, stopping after each line to think about what you are asking."
+  },
+  "w1-3": {
+   "title": "The sign of Jonah",
+   "ref": "Luke 11:29-32",
+   "think": "People keep asking Jesus for a sign. He says the only sign will be the sign of Jonah. Jonah preached to Nineveh, a great foreign city, and the whole city repented, from the king to the animals. Jesus is greater than Jonah, and his sign will be his death and resurrection: three days, like Jonah in the fish.",
+   "journal": "What sign have you been waiting for before you fully trust God?",
+   "pray": "Lord, I do not need more signs. You have given me your cross and your empty tomb. Help me to believe. Amen.",
+   "do": "Read the short Book of Jonah tonight (four chapters, about fifteen minutes).",
+   "reasonId": "miracles"
+  },
+  "w1-4": {
+   "title": "Ask, seek, knock",
+   "ref": "Matthew 7:7-12",
+   "think": "\"Ask, and it will be given you; search, and you will find; knock, and the door will be opened for you.\" Jesus says that if even imperfect parents give good things to their children, how much more will the Father give good things to those who ask him. Persistent prayer is not nagging God; it is trusting him like a child.",
+   "journal": "What do you most want to ask God for this Lent? Write it plainly.",
+   "pray": "Father, I ask, I seek, I knock. Give me what is truly good, and the trust to wait for it. Amen.",
+   "do": "Add your intention to \"People I pray for\" in this app, and pray for it every day until Easter."
+  },
+  "w1-5": {
+   "title": "First be reconciled",
+   "ref": "Matthew 5:20-26",
+   "think": "Jesus says that if you are bringing your gift to the altar and remember that someone has something against you, leave your gift and first go and be reconciled. Worship and forgiveness belong together. Lent is a season for mending relationships, not only for giving things up.",
+   "journal": "Is there someone you need to make peace with?",
+   "pray": "Lord, give me the humility to take the first step toward peace, and the grace to forgive as you have forgiven me. Amen.",
+   "do": "Take one small step toward someone you are at odds with: a message, a kind word, or simply a prayer for them. Pray the Stations of the Cross today, as many Catholics do on Fridays in Lent."
+  },
+  "w1-6": {
+   "title": "Love your enemies",
+   "ref": "Matthew 5:43-48",
+   "think": "\"Love your enemies and pray for those who persecute you.\" This is the hardest command in the Gospel, and the most Christian. God makes his sun rise on the evil and the good. To love an enemy does not mean pretending they did nothing wrong. It means wanting good for them, and praying for them.",
+   "journal": "Who is hardest for you to love right now?",
+   "pray": "Father, I bring you the person I find hardest to love. Bless them today. Change what needs changing in them, and in me. Amen.",
+   "do": "Pray for that person by name, three times today."
+  },
+  "w2-0": {
+   "title": "This is my beloved Son: listen to him",
+   "refs": {
+    "A": "Matthew 17:1-9",
+    "B": "Mark 9:2-10",
+    "C": "Luke 9:28-36"
+   },
+   "think": "On a high mountain, Jesus is transfigured before Peter, James and John: his face shines like the sun, and Moses and Elijah talk with him. A voice from the cloud says: \"This is my Son, the Beloved; listen to him!\" Jesus lets them see his glory before the cross, so that they will not lose hope. Lent leads to glory.",
+   "journal": "Has God ever given you a moment of light that helped you through a dark time?",
+   "pray": "Jesus, beloved Son of the Father, let me see your glory, and help me to listen to you. Amen.",
+   "do": "Spend ten minutes today in silence, just listening. If you can, visit a church and sit before the tabernacle."
+  },
+  "w2-1": {
+   "title": "Be merciful, as your Father is merciful",
+   "ref": "Luke 6:36-38",
+   "think": "\"Do not judge, and you will not be judged; forgive, and you will be forgiven; give, and it will be given to you. A good measure, pressed down, shaken together, running over.\" God's generosity is like a merchant who fills the sack so full that it spills. The measure we use for others is the measure that comes back to us.",
+   "journal": "Where do you tend to judge others quickly?",
+   "pray": "Merciful Father, make my heart like yours: slow to judge, quick to forgive, generous beyond measure. Amen.",
+   "do": "Catch yourself judging someone today, and say a short prayer for them instead."
+  },
+  "w2-2": {
+   "title": "The greatest among you will be your servant",
+   "ref": "Matthew 23:1-12",
+   "think": "Jesus warns against religion for show: people who love the best seats and the titles but do not practise what they preach. \"All who exalt themselves will be humbled, and all who humble themselves will be exalted.\" Lent strips away the need to look good, so that we can simply be good.",
+   "journal": "Where do you care too much about how you look to others?",
+   "pray": "Jesus, meek and humble of heart, make my heart like yours. Free me from the need to be seen. Amen.",
+   "do": "Do a hidden act of service today that no one will thank you for."
+  },
+  "w2-3": {
+   "title": "Not to be served but to serve",
+   "ref": "Matthew 20:17-28",
+   "think": "Right after Jesus tells his disciples he will be handed over and crucified, the mother of James and John asks for the best places for her sons. The others are angry. Jesus calls them together: whoever wants to be great must be a servant, \"just as the Son of Man came not to be served but to serve, and to give his life a ransom for many.\"",
+   "journal": "Who serves you quietly, and how could you serve them back?",
+   "pray": "Jesus, you came to serve and to give your life. Give me a servant's heart at home, at work and in my parish. Amen.",
+   "do": "Ask your parish or sponsor how you could help out: serving at a meal, a food drive, or welcoming people at Mass."
+  },
+  "w2-4": {
+   "title": "The rich man and Lazarus",
+   "ref": "Luke 16:19-31",
+   "think": "A rich man dresses in purple and feasts every day. At his gate lies a poor man named Lazarus, covered with sores. The rich man is not cruel; he simply never sees him. After death everything is reversed. The great chasm between them was built in life, one ignored day at a time. Almsgiving is how we cross the gap.",
+   "journal": "Who is \"at your gate\" that you might be stepping past?",
+   "pray": "Lord, do not let me step past the poor at my gate. Open my eyes, my hands and my wallet. Amen.",
+   "do": "Give today to someone in need, or to your parish's St. Vincent de Paul Society or food bank."
+  },
+  "w2-5": {
+   "title": "The stone the builders rejected",
+   "ref": "Matthew 21:33-43",
+   "think": "In this parable, a landowner sends servant after servant to collect his harvest, and the tenants beat and kill them. Finally he sends his son, and they kill him too. Jesus is telling his own story: God has sent prophet after prophet, and now his Son. Yet \"the stone that the builders rejected has become the cornerstone.\" What we reject, God makes the foundation.",
+   "journal": "Has something you once rejected become important in your life?",
+   "pray": "Lord Jesus, rejected and made the cornerstone, be the foundation of my life. Amen.",
+   "do": "It is Friday: keep it as a day of penance. Pray the Stations of the Cross, at church or in this app.",
+   "prayer": "christ-crucified"
+  },
+  "w2-6": {
+   "title": "The father ran to him",
+   "ref": "Luke 15:11-32",
+   "think": "A son takes his inheritance, wastes it, and ends up feeding pigs. He comes to his senses and goes home with a speech ready. But \"while he was still far off, his father saw him and was filled with compassion; he ran and put his arms around him.\" The father does not even let him finish. This is the God of Lent. The elder brother, who never left, is invited in too.",
+   "journal": "Are you more like the younger son, or the elder brother? Why?",
+   "pray": "Father, I am coming home. Thank you for running to meet me before I have finished my excuses. Amen.",
+   "do": "If you are baptized, go to Confession this week. If you are preparing for Baptism, pray the Act of Contrition slowly tonight.",
+   "prayer": "act-of-contrition",
+   "reasonId": "confession"
+  },
+  "w3-0": {
+   "title": "Living water",
+   "ref": "John 4:5-42",
+   "think": "At noon, at a well, Jesus asks a Samaritan woman for a drink. She is an outsider three times over: a Samaritan, a woman, and someone with a complicated past. Jesus offers her \"living water,\" and gently shows her that he knows her whole life. She does not run away; she runs to town and says, \"Come and see.\" This Gospel is read every year at Masses with the elect, for the First Scrutiny.",
+   "journal": "What thirst in you has nothing in this world been able to fill?",
+   "pray": "Jesus, give me this living water, so that I may never be thirsty again. You know everything about me, and you still ask for my company. Amen.",
+   "do": "Pray for the elect at today's First Scrutiny. Drink a glass of water slowly today and thank Jesus for the living water of Baptism."
+  },
+  "w3-1": {
+   "title": "No prophet is accepted in his hometown",
+   "ref": "Luke 4:24-30",
+   "think": "In Nazareth, the people who knew Jesus as a boy cannot accept him. He reminds them that God sent Elijah to a widow in Sidon and healed Naaman the Syrian, both foreigners. They are so angry they try to throw him off a cliff. Sometimes the people closest to us find it hardest to accept that we are changing.",
+   "journal": "How have the people close to you reacted to your journey toward the Church?",
+   "pray": "Jesus, you were rejected by your own. Give me patience and love with family and friends who do not understand my faith. Amen.",
+   "do": "Do something kind today for a family member, without talking about religion."
+  },
+  "w3-2": {
+   "title": "Seventy-seven times",
+   "ref": "Matthew 18:21-35",
+   "think": "Peter asks how many times he must forgive: seven times? Jesus says, \"Not seven times, but seventy-seven times.\" Then he tells of a servant forgiven a debt he could never repay, who then throttles a fellow servant over a small one. We forgive because we have been forgiven far more.",
+   "journal": "What have you been forgiven, by God or by others?",
+   "pray": "Father, forgive us our trespasses, as we forgive those who trespass against us. Give me the grace to forgive, again. Amen.",
+   "do": "Decide to forgive someone today, even if you still feel the hurt. Tell God, \"I choose to forgive them.\""
+  },
+  "w3-3": {
+   "title": "Not to abolish but to fulfil",
+   "ref": "Matthew 5:17-19",
+   "think": "Jesus did not come to throw away the law and the prophets but to fulfil them. The whole Old Testament points toward him. This week the elect receive the Creed, the summary of what God has done from creation to the life of the world to come. Our faith is not a new invention; it is one long story of God keeping his word.",
+   "journal": "Which line of the Creed means the most to you right now?",
+   "pray": "I believe in God, the Father almighty, Creator of heaven and earth, and in Jesus Christ, his only Son, our Lord.",
+   "prayer": "apostles-creed",
+   "do": "Begin learning the Creed by heart: one line a day until Easter.",
+   "reasonId": "trust-bible"
+  },
+  "w3-4": {
+   "title": "Whoever is not with me is against me",
+   "ref": "Luke 11:14-23",
+   "think": "Jesus casts out a demon, and some say he does it by the power of the devil. He answers: a kingdom divided against itself cannot stand. He is the \"stronger man\" who overpowers evil and frees its captives. There is no neutral ground: little by little, we either gather with him or scatter.",
+   "journal": "Where are you still trying to stay \"neutral\" with God?",
+   "pray": "Jesus, stronger than every evil, free me from whatever still holds me, and let me gather with you. Amen.",
+   "do": "Pray the Prayer to St. Michael today.",
+   "prayer": "st-michael"
+  },
+  "w3-5": {
+   "title": "The greatest commandment",
+   "ref": "Mark 12:28-34",
+   "think": "A scribe asks which commandment is first of all. Jesus answers with two: love God with all your heart, soul, mind and strength, and love your neighbour as yourself. The scribe agrees, and Jesus tells him, \"You are not far from the kingdom of God.\" Every Lenten practice is meant to serve these two loves.",
+   "journal": "Is your Lent so far helping you love God and neighbour more? What could you adjust?",
+   "pray": "Lord, teach me to love you with all my heart, and my neighbour as myself. Let me not be far from your kingdom. Amen.",
+   "do": "Friday: keep your penance, and look at your three Lenten practices. Keep what is working; change what is not."
+  },
+  "w3-6": {
+   "title": "God, be merciful to me, a sinner",
+   "ref": "Luke 18:9-14",
+   "think": "Two men go up to the temple to pray. The Pharisee thanks God that he is not like other people and lists his good deeds. The tax collector stands far off, will not even look up, and says only, \"God, be merciful to me, a sinner!\" Jesus says the second man went home right with God. Honest humility opens the door that pride keeps shut.",
+   "journal": "Do you ever compare yourself to others in prayer?",
+   "pray": "God, be merciful to me, a sinner.",
+   "prayer": "jesus-prayer",
+   "do": "Pray the tax collector's prayer many times today, whenever you have a quiet moment."
+  },
+  "w4-0": {
+   "title": "I was blind, now I see",
+   "ref": "John 9:1-41",
+   "think": "Today is Laetare Sunday (\"Rejoice!\"): halfway to Easter, and the priest may wear rose. Jesus heals a man born blind with mud and water. Then everyone argues, and the man, step by step, comes to see who Jesus is: \"a man called Jesus\", then \"a prophet\", then \"Lord, I believe.\" Faith often grows like that, one step at a time. This Gospel is read for the Second Scrutiny.",
+   "journal": "How has the way you see Jesus changed since you started RCIA?",
+   "pray": "Lord Jesus, light of the world, open my eyes. I believe; help me to see you more clearly each day. Amen.",
+   "do": "Pray for the elect at the Second Scrutiny. Write down three things you see differently now than a year ago."
+  },
+  "w4-1": {
+   "title": "Go, your son will live",
+   "ref": "John 4:43-54",
+   "think": "A royal official begs Jesus to come and heal his dying son. Jesus simply says, \"Go; your son will live.\" The man believes the word and starts home, and on the way his servants meet him: the boy is alive, recovered at the very hour Jesus spoke. Faith means walking home on a word, before we see.",
+   "journal": "What word of God are you being asked to trust before you see the result?",
+   "pray": "Lord, I take you at your word. Help me to walk on in trust, even before I see. Amen.",
+   "do": "Pray today for someone who is sick, by name."
+  },
+  "w4-2": {
+   "title": "Do you want to be made well?",
+   "ref": "John 5:1-16",
+   "think": "A man has been ill for thirty-eight years, lying by a pool, waiting for someone to help him into the water. Jesus asks a surprising question: \"Do you want to be made well?\" Sometimes we get used to our wounds. Then Jesus says: \"Stand up, take your mat and walk.\"",
+   "journal": "Is there something in you that you have got used to, that Jesus wants to heal?",
+   "pray": "Jesus, yes, I want to be made well. Give me the courage to stand up and walk. Amen.",
+   "do": "Take one concrete step today toward something you have been stuck on."
+  },
+  "w4-3": {
+   "title": "The Son gives life",
+   "ref": "John 5:17-30",
+   "think": "Jesus says the Father is still at work, and so is he. Whatever the Father does, the Son does likewise. \"Anyone who hears my word and believes him who sent me has eternal life.\" Eternal life is not only after death: it begins now, when we hear him and believe.",
+   "journal": "Where do you see God \"still at work\" in your life this Lent?",
+   "pray": "Jesus, Son of the Father, let me hear your word and believe, and begin to live your life today. Amen.",
+   "do": "Read today's Gospel at Mass on Living with Christ, and choose one line to carry with you."
+  },
+  "w4-4": {
+   "title": "Moses pleads for his people",
+   "ref": "Exodus 32:7-14",
+   "think": "While Moses is on the mountain, the people make a golden calf and worship it. God is angry, but Moses pleads for them, reminding God of his promises, and God relents. Moses is a picture of Jesus, who stands before the Father for us. Praying for others is one of the most powerful things we can do.",
+   "journal": "What \"golden calf\" competes with God in your life: money, approval, comfort?",
+   "pray": "Lord, forgive me the idols I make. And hear me as I pray for those I love, as Moses prayed for his people. Amen.",
+   "do": "Pray today for someone who is far from God."
+  },
+  "w4-5": {
+   "title": "Let us test the righteous one",
+   "ref": "Wisdom 2:12-20",
+   "think": "Written long before Jesus, this passage sounds like the Passion: the wicked plot against a just man because his life is a reproach to them. \"Let us test him with insult and torture... let us condemn him to a shameful death.\" The early Christians read it and saw Jesus. He went to the cross for those who mocked him.",
+   "journal": "Have you ever been mocked for doing the right thing, or for your faith?",
+   "pray": "Jesus, you suffered insult and death for love of me. Strengthen me when I am mocked for following you. Amen.",
+   "do": "Friday: pray the Stations of the Cross, or spend five minutes looking at a crucifix.",
+   "prayer": "christ-crucified"
+  },
+  "w4-6": {
+   "title": "No one ever spoke like this",
+   "ref": "John 7:40-52",
+   "think": "The temple police are sent to arrest Jesus, but they come back empty-handed. Asked why, they say only: \"Never has anyone spoken like this!\" Nicodemus, who once came to Jesus by night, now speaks up for him, timidly. Faith can begin quietly and grow braver.",
+   "journal": "What words of Jesus have struck you most deeply?",
+   "pray": "Lord, to whom shall we go? You have the words of eternal life. Make me a little braver for you each day. Amen.",
+   "do": "Share one saying of Jesus with a friend today."
+  },
+  "w5-0": {
+   "title": "I am the resurrection and the life",
+   "ref": "John 11:1-45",
+   "think": "Jesus' friend Lazarus dies. Jesus arrives four days late, and Martha and Mary each say, \"Lord, if you had been here, my brother would not have died.\" Jesus weeps. Then he says, \"I am the resurrection and the life,\" and calls, \"Lazarus, come out!\" He weeps with us, and he is stronger than death. This Gospel is read for the Third Scrutiny.",
+   "journal": "What in you feels \"dead\" or \"buried\", that you want Jesus to call out?",
+   "pray": "Jesus, you weep with me and you raise the dead. Call me out of every tomb, and unbind me. Amen.",
+   "do": "Pray for the elect at the Third Scrutiny. In Canada today's collection is for Share Lent (Development and Peace): give what you have saved by fasting."
+  },
+  "w5-1": {
+   "title": "Neither do I condemn you",
+   "ref": "John 8:1-11",
+   "think": "A woman caught in adultery is dragged before Jesus. The law says to stone her. Jesus bends down and writes on the ground, then says, \"Let anyone among you who is without sin be the first to throw a stone.\" One by one they leave. \"Neither do I condemn you. Go your way, and from now on do not sin again.\" Mercy and a new start, together.",
+   "journal": "What would it mean to hear Jesus say to you, \"Neither do I condemn you\"?",
+   "pray": "Jesus, thank you for not condemning me. Give me the strength to go and begin again. Amen.",
+   "do": "Put down one \"stone\" today: drop a grudge or a harsh opinion about someone."
+  },
+  "w5-2": {
+   "title": "Look and live",
+   "ref": "Numbers 21:4-9",
+   "think": "In the desert, the people complain against God and are bitten by snakes. God tells Moses to make a bronze serpent and set it on a pole: whoever looks at it lives. Jesus said, \"Just as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up\" (John 3:14). We look at the cross, and we live.",
+   "journal": "What \"bites\" you most often: worry, resentment, envy, complaint?",
+   "pray": "Jesus, lifted up on the cross, I look to you. Heal what poisons my heart, and let me live. Amen.",
+   "do": "Look at a crucifix for a few minutes today, and simply tell Jesus what hurts."
+  },
+  "w5-3": {
+   "title": "The truth will make you free",
+   "ref": "John 8:31-42",
+   "think": "\"If you continue in my word, you are truly my disciples; and you will know the truth, and the truth will make you free.\" His listeners say they have never been slaves. Jesus answers that everyone who sins is a slave to sin. Freedom is not doing whatever we want; it is being free to love.",
+   "journal": "Where do you feel least free?",
+   "pray": "Jesus, you are the truth. Set me free from what enslaves me, so that I can love. Amen.",
+   "do": "This week the elect receive the Lord's Prayer. Pray the Our Father with them in mind.",
+   "prayer": "our-father"
+  },
+  "w5-4": {
+   "title": "Before Abraham was, I am",
+   "ref": "John 8:51-59",
+   "think": "Jesus says that whoever keeps his word will never see death. His listeners are outraged: Abraham died, and the prophets died, who do you think you are? Jesus answers, \"Before Abraham was, I am,\" using the very name God revealed to Moses at the burning bush. They pick up stones. Jesus is not only a good teacher; he is God with us.",
+   "journal": "Who do you say Jesus is, today?",
+   "pray": "Jesus, I AM, eternal Son of God, I worship you. Amen.",
+   "do": "Read the question below in Faith and reason: was Jesus just a good teacher, or more?",
+   "reasonId": "who-is-jesus"
+  },
+  "w5-5": {
+   "title": "The Lord is with me like a mighty warrior",
+   "ref": "Jeremiah 20:10-13",
+   "think": "Jeremiah hears whispering all around him: his friends are waiting for him to stumble. But he turns to God: \"The Lord is with me like a dread warrior; therefore my persecutors will stumble.\" Jesus, too, is surrounded by plotting now. In the hardest moments, the prophets and Jesus himself handed their cause to God.",
+   "journal": "What situation do you need to hand over to God completely?",
+   "pray": "Lord, you are with me like a mighty warrior. Into your hands I commit my cause. Amen.",
+   "do": "Last Friday before Holy Week: pray the Stations of the Cross, and find out the times of your parish's Holy Week services."
+  },
+  "w5-6": {
+   "title": "One man should die for the people",
+   "ref": "John 11:45-56",
+   "think": "After Lazarus is raised, the leaders meet. Caiaphas, the high priest, says it is better for one man to die for the people than for the whole nation to perish. He means it as politics, but John says he was prophesying without knowing it: Jesus would die to gather into one the scattered children of God. Tomorrow, Holy Week begins.",
+   "journal": "How will you keep Holy Week different from an ordinary week?",
+   "pray": "Jesus, you died to gather all God's scattered children into one. Gather me in, and walk with me into this Holy Week. Amen.",
+   "do": "Plan your Holy Week: Palm Sunday, the Mass of the Lord's Supper, Good Friday and the Easter Vigil. Put them in your calendar."
+  },
+  "h-0": {
+   "title": "Hosanna to the Son of David",
+   "refs": {
+    "A": "Matthew 21:1-11",
+    "B": "Mark 11:1-10",
+    "C": "Luke 19:28-40"
+   },
+   "think": "Jesus rides into Jerusalem on a donkey, a humble king, and the crowds wave branches and shout \"Hosanna!\" Within the same Mass we hear the whole Passion. The same voices that cried \"Hosanna\" will soon cry \"Crucify him.\" Holy Week asks us which crowd we will be in.",
+   "journal": "When is it easy for you to praise Jesus, and when is it hard to stay with him?",
+   "pray": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Jesus, let me stay with you this week, all the way to the cross and beyond. Amen.",
+   "do": "Take your blessed palm home and put it behind a crucifix or picture. Read the Passion slowly today."
+  },
+  "h-1": {
+   "title": "Mary anoints his feet",
+   "ref": "John 12:1-11",
+   "think": "Six days before Passover, at Bethany, Mary pours a whole jar of expensive perfume on Jesus' feet and wipes them with her hair. The house is filled with the fragrance. Judas complains about the waste. Jesus defends her: she has done it for his burial. Love does not count the cost.",
+   "journal": "What \"precious perfume\" could you pour out for Jesus this week?",
+   "pray": "Jesus, I want to love you without counting the cost. Accept what I have to give, and fill my house with your fragrance. Amen.",
+   "do": "Give something this week that costs you: time, money or pride."
+  },
+  "h-2": {
+   "title": "Before the cock crows",
+   "ref": "John 13:21-38",
+   "think": "At the Last Supper Jesus is troubled in spirit: one of you will betray me. Judas goes out, \"and it was night.\" Peter promises to lay down his life, and Jesus tells him he will deny him three times before the cock crows. Jesus knows our weakness ahead of time, and he loves us anyway.",
+   "journal": "When have you, like Peter, promised more than you could keep?",
+   "pray": "Jesus, you know my weakness and you love me still. When I fail you, bring me back, as you brought back Peter. Amen.",
+   "do": "Many dioceses celebrate the Chrism Mass this week, when the bishop blesses the oils for Baptism and Confirmation. Pray for your bishop and priests."
+  },
+  "h-3": {
+   "title": "Thirty pieces of silver",
+   "ref": "Matthew 26:14-25",
+   "think": "This day is sometimes called Spy Wednesday. Judas goes to the chief priests and asks, \"What will you give me if I betray him to you?\" They pay him thirty pieces of silver. Then at supper he asks, \"Surely not I, Rabbi?\" Each of us can betray what we love most for very little. Tomorrow evening, Lent ends and the Triduum begins.",
+   "journal": "What small \"price\" tempts you to leave Jesus aside?",
+   "pray": "Lord, keep me faithful. Never let me sell you for anything this world offers. Amen.",
+   "do": "Go to Confession if you can (if you are baptized), before the Triduum begins."
+  },
+  "h-4": {
+   "title": "He loved them to the end",
+   "ref": "John 13:1-15",
+   "think": "\"Having loved his own who were in the world, he loved them to the end.\" Jesus kneels and washes his disciples' feet, the work of a servant. That night he gives us the Eucharist: \"This is my body, given for you.\" Tonight Lent ends, and the three holiest days of the year begin: the Paschal Triduum.",
+   "journal": "Whose feet is Jesus asking you to wash?",
+   "pray": "Jesus, you loved us to the end. Stay with me tonight, as I stay with you. Could I not watch one hour with you? Amen.",
+   "prayer": "o-sacrament",
+   "do": "Go to the evening Mass of the Lord's Supper. Afterwards, stay a while to pray before the Blessed Sacrament at the altar of repose.",
+   "reasonId": "eucharist"
+  },
+  "h-5": {
+   "title": "It is finished",
+   "ref": "John 19:17-30",
+   "think": "Jesus carries his cross to Golgotha. Over his head is written: Jesus of Nazareth, King of the Jews. He gives his mother to the beloved disciple. Then he says, \"It is finished,\" bows his head and gives up his spirit. Everything he came to do is done, for you. Today we fast and keep silence.",
+   "journal": "Write a few words to Jesus at the foot of the cross.",
+   "pray": "We adore you, O Christ, and we bless you, because by your holy cross you have redeemed the world.",
+   "prayer": "christ-crucified",
+   "do": "Fast today (one full meal, no meat). Go to the Celebration of the Lord's Passion in the afternoon, and come forward to venerate the cross. Keep some quiet time between noon and three.",
+   "reasonId": "why-cross"
+  },
+  "h-6": {
+   "title": "The great silence",
+   "ref": "Matthew 27:57-66",
+   "think": "Joseph of Arimathea lays Jesus in his own new tomb and rolls a stone against the door. The women sit opposite the tomb. Guards are posted. Holy Saturday is the day of God's silence, when the whole Church waits with Mary. But in the silence, Christ goes down to free the dead, and tonight the light will break out of the tomb.",
+   "journal": "Where in your life are you waiting in silence for God to act?",
+   "pray": "Lord, I wait for you in the silence. Tonight, let your light break out of every tomb. Amen.",
+   "do": "Keep today quiet. Tonight, go to the Easter Vigil, the greatest night of the year. If you are one of the elect: tonight you will be baptized. The whole Church is waiting for you.",
+   "reasonId": "resurrection"
+  }
+ }
+}
