@@ -34,6 +34,13 @@ function index() {
   add('Bible study', 'book', '#/bible-year', t('The whole Bible in a year'), t('All 73 books, a little each day'), '');
   allStudies().forEach(st => add('Bible study', 'book', '#/bible/' + st.id, st.ref, st.title + ' · ' + data.bible.plans[st.plan].title, [st.intro, st.understand, st.live, (st.questions || []).join(' '), ((data.scripture.passages || {})[st.refEn || st.ref] || []).map(v => v[1]).join(' ')].join(' ')));
   data.paths.firstYear.months.forEach(m => add('Guides', 'sparkle', '#/first-year', m.title, t(data.paths.firstYear.title), m.lesson + ' ' + m.practice));
+  const av = data.advent;
+  if (av) {
+    add('Guides', 'candle', '#/advent', t('Advent companion'), t('A short step for every day, the wreath and the O Antiphons'), av.intro + ' ' + av.keep.map(k => k.title + ' ' + k.body).join(' '));
+    Object.entries(av.days).forEach(([k, d]) => add('Guides', 'candle', '#/advent-day/' + k, d.title, t('Advent'), [d.think, d.pray, d.do, d.ref || ''].join(' ')));
+    add('Guides', 'sparkle', '#/antiphons', t('The O Antiphons'), t('December 17 to 23'), av.antiphons.map(x => x.latin + ' ' + x.title + ' ' + x.text).join(' '));
+    add('Guides', 'candle', '#/advent-wreath', t('The Advent wreath'), t('Advent'), av.wreath.about + ' ' + av.wreath.candles.map(c => c.name + ' ' + c.sign).join(' '));
+  }
   return items;
 }
 

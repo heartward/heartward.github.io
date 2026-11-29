@@ -16,6 +16,8 @@ export function view() {
   // The Rosary always leads; in Lent the Stations of the Cross join it at the top.
   html += '<div class="tiles">' + tile('#/rosary', 'rosary', t('Pray the Rosary'), t('Today') + ': ' + t(myst.name), 'dark wide') +
     (lent ? tile('#/stations', 'candle', t('Stations of the Cross'), t('Walk with Jesus to the cross'), 'wide') : '') + '</div>';
+  const sea = season(new Date());
+  if (sea === 'advent' || sea === 'christmas') html += '<div class="tiles" style="margin-top:10px">' + tile('#/advent', 'candle', t(sea === 'advent' ? 'Advent companion' : 'Christmas'), t(sea === 'advent' ? 'A short step for every day, the wreath and the O Antiphons' : 'The Christmas season'), 'wide') + '</div>';
   html += group(t('Every day'), [
     row('#/readings', 'book', t('Today\'s readings'), t('The Mass readings and a thought for today')),
     row('#/intentions', 'people', t('People I pray for'), open ? open + ' ' + t('intentions') : t('Names and needs to pray for')),

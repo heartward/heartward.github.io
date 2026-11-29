@@ -1,0 +1,327 @@
+{
+ "intro": "Advent is four weeks of getting ready: for Christmas, when we remember that God came to us as a child, and for the day Christ will come again. Each day has a short reading, something to think about, a prayer and one small thing to do. Light your wreath, take ten minutes, and let your heart wake up.",
+ "rcia": "If you are in RCIA, Advent is a gift. The whole Church is waiting and preparing, just as you are. Your classes may pause over Christmas, but this daily walk keeps you on the road.\n\nAdvent is also the start of a new Church year. The Church begins again, with you on the journey. Many parishes in Canada celebrate the Rite of Acceptance or the Rite of Welcome around this time, and Christmas is a good night to bring a friend to Mass.",
+ "wreath": {
+  "about": "An evergreen circle with four candles, one lit for each Sunday of Advent. The circle has no end, like God's love. The evergreens stay alive in the dead of winter, like our hope. Each week a little more light: the closer we come to Christmas, the brighter it grows.",
+  "candles": [
+   {
+    "name": "Hope",
+    "colour": "Violet",
+    "sign": "The prophets",
+    "about": "The prophets, like Isaiah, promised a Saviour for hundreds of years. The first candle is their hope, and ours: God keeps his promises.",
+    "prayer": "Lord Jesus, light of the world, we light this candle of hope. Wake us up and make us ready for your coming. Come, Lord Jesus."
+   },
+   {
+    "name": "Peace",
+    "colour": "Violet",
+    "sign": "Bethlehem",
+    "about": "The second candle remembers Bethlehem, the small town where the Prince of Peace was born, and John the Baptist, who called people to prepare the way.",
+    "prayer": "Lord Jesus, Prince of Peace, we light this candle of peace. Make straight the paths of our hearts, and give peace to our homes and our world. Come, Lord Jesus."
+   },
+   {
+    "name": "Joy",
+    "colour": "Rose",
+    "sign": "The shepherds",
+    "about": "The third Sunday is Gaudete Sunday, from the Latin for \"Rejoice!\" The candle is rose: violet brightening toward the white of Christmas. It remembers the shepherds, who heard the good news first.",
+    "prayer": "Lord Jesus, joy of every heart, we light this candle of joy. The Lord is near: let us rejoice in you always. Come, Lord Jesus."
+   },
+   {
+    "name": "Love",
+    "colour": "Violet",
+    "sign": "The angels",
+    "about": "The fourth candle remembers the angels who sang \"Glory to God in the highest\" and Mary, who said yes to God. God so loved the world that he gave his Son.",
+    "prayer": "Lord Jesus, love made flesh, we light this candle of love. With Mary, let us say yes to you, and make room for you in our hearts. Come, Lord Jesus."
+   }
+  ],
+  "christ": {
+   "name": "The Christ candle",
+   "colour": "White",
+   "about": "Many families put a white candle in the centre and light it on Christmas Eve or Christmas Day, with all four others. The waiting is over: the Light has come into the world.",
+   "prayer": "Lord Jesus, Light of the world, you have come! Glory to God in the highest, and on earth peace to people of good will. Stay with us always. Amen."
+  },
+  "blessing": "Any Christian can bless a wreath at home with a simple prayer. Gather the family or friends, make the Sign of the Cross, and read Isaiah 9:2: \"The people who walked in darkness have seen a great light.\"\n\nThen pray: \"Lord our God, we praise you for your Son, Jesus Christ, who is the light of the world. Bless this wreath and these candles. As we light them week by week, may we grow in hope, peace, joy and love, and be ready to welcome him at Christmas and when he comes again. We ask this through Christ our Lord. Amen.\"\n\nYou can also bring your wreath to Mass on the First Sunday of Advent: many parishes bless wreaths then. If you have no wreath, a single candle on the table is enough.",
+  "evening": [
+   "At supper or before bed, turn the lights down.",
+   "Light this week's candles (one more each Sunday) and say the candle's prayer.",
+   "Read today's short reading from this companion.",
+   "Sit in silence for a moment, or sing a verse of \"O Come, O Come, Emmanuel\".",
+   "Close with an Our Father, then blow out the candles."
+  ]
+ },
+ "days": {
+  "w1-0": {
+   "title": "Stay awake",
+   "refs": { "A": "Matthew 24:37-44", "B": "Mark 13:33-37", "C": "Luke 21:25-36" },
+   "think": "Advent begins with a wake-up call, not a lullaby. Jesus tells us to stay awake, because he comes at an hour we do not expect. He came once in Bethlehem, he will come again in glory, and he comes every day: in his word, in the Eucharist and in the people we meet. These four weeks are for learning to notice him.",
+   "journal": "Where in your life are you \"asleep\", just going through the motions? Where would you like to wake up?",
+   "pray": "Come, Lord Jesus. Wake my heart this Advent, so that I am ready to welcome you, today and on the last day. Amen.",
+   "do": "Tonight, light the first candle of your Advent wreath (or one candle on your table) and pray the prayer of the candle of Hope."
+  },
+  "w1-1": {
+   "title": "Only say the word",
+   "ref": "Matthew 8:5-11",
+   "think": "A Roman officer, an outsider, asks Jesus to heal his servant. He does not even ask Jesus to come: \"only say the word.\" Jesus is amazed at his faith. At every Mass, just before Communion, the whole Church repeats his words: \"Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.\" These words belong to you too, even before you receive Communion.",
+   "journal": "Who in your life needs healing? Bring them to Jesus, as the officer did.",
+   "pray": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.",
+   "do": "Learn the centurion's words by heart today, and listen for them at your next Mass."
+  },
+  "w1-2": {
+   "title": "A shoot from the stump of Jesse",
+   "ref": "Isaiah 11:1-10",
+   "think": "Jesse was the father of King David. By Isaiah's time, David's royal family looked like a tree cut down to a stump. But God promises a green shoot from the dead wood: a king filled with the Spirit of wisdom, understanding, counsel, strength, knowledge and fear of the Lord. Christians see Jesus in this shoot. God can bring new life out of what looks finished, in history and in us. These gifts of the Spirit are the ones given at Confirmation (Catechism 1831).",
+   "journal": "What in your life feels like a dead stump? Ask God for one green shoot.",
+   "pray": "Spirit of the Lord, rest on me as you rested on Jesus. Where I feel cut down, make something new grow. Amen.",
+   "do": "Draw a stump with one green shoot, and write one hope for this Advent on it. Some families make a \"Jesse tree\" and hang one Bible story on it each day."
+  },
+  "w1-3": {
+   "title": "Enough for everyone",
+   "ref": "Matthew 15:29-37",
+   "think": "Crowds bring the sick to Jesus, and he heals them. Then he feeds four thousand people with seven loaves and a few fish, and seven baskets are left over. Isaiah promised that God would one day prepare a feast for all peoples. In Jesus, that feast has begun, and the Mass is its foretaste. God is never stingy.",
+   "journal": "What are you hungry for right now, deep down?",
+   "pray": "Jesus, you see the crowd and you have compassion. Feed my hunger, and make me generous with what I have. Amen.",
+   "do": "Bring something to your local food bank, or put a little aside today for someone who will not have a full table at Christmas."
+  },
+  "w1-4": {
+   "title": "Build on rock",
+   "ref": "Matthew 7:21-27",
+   "think": "Two houses look the same until the storm comes. One is built on rock and stands; the other is built on sand and falls. Jesus says the rock is not just hearing his words but doing them. Faith grows strong through small, steady habits more than big feelings.",
+   "journal": "What small habit could be your \"rock\" this Advent?",
+   "pray": "Lord, you are my rock. Help me not only to hear your word but to live it, one small step at a time. Amen.",
+   "do": "Choose one daily habit for the rest of Advent: five minutes of prayer at the same time each day, or this companion with your morning coffee."
+  },
+  "w1-5": {
+   "title": "Do you believe I can do this?",
+   "ref": "Matthew 9:27-31",
+   "think": "Two blind men follow Jesus, shouting, \"Have mercy on us, Son of David!\" He asks them a simple question: \"Do you believe that I am able to do this?\" They say yes, and their eyes are opened. Jesus asks us the same question about whatever we bring to him.",
+   "journal": "What do you find it hard to believe Jesus can do for you?",
+   "pray": "Lord Jesus Christ, Son of God, have mercy on me. I believe; help my unbelief.",
+   "prayer": "jesus-prayer",
+   "do": "Pray the Jesus Prayer slowly ten times, breathing in on the first half and out on the second."
+  },
+  "w1-6": {
+   "title": "The harvest is plentiful",
+   "ref": "Matthew 9:35-38",
+   "think": "Jesus goes from town to town, and when he sees the crowds he is moved with compassion: they are like sheep without a shepherd. \"The harvest is plentiful, but the labourers are few.\" Every Christian is sent. Your way of telling others about Jesus may simply be your kindness and your honest story.",
+   "journal": "Who are the \"crowds\" in your life who seem tired and lost?",
+   "pray": "Lord of the harvest, send labourers into your harvest, and make me one of them in my own small way. Amen.",
+   "do": "Tell one person this week why you are learning about the Catholic faith, or invite them to come with you to Christmas Mass."
+  },
+  "w2-0": {
+   "title": "Prepare the way of the Lord",
+   "refs": { "A": "Matthew 3:1-12", "B": "Mark 1:1-8", "C": "Luke 3:1-6" },
+   "think": "John the Baptist appears in the desert, calling everyone to repent and to make the paths straight for the Lord. To repent (in Greek, metanoia) means to change your mind and turn around. It is not about feeling bad; it is about turning toward God. What is crooked, he straightens. What is low, he lifts up.",
+   "journal": "What is one \"crooked path\" in your life that you would like God to make straight?",
+   "pray": "Lord, prepare a way in my heart. Fill what is empty, lower what is proud, straighten what is crooked, and come. Amen.",
+   "do": "Light the second candle, of Peace. Find out when your parish holds its Advent penance service. If you are baptized, plan to go to Confession before Christmas; if you are preparing for Baptism, do the Evening Examen tonight."
+  },
+  "w2-1": {
+   "title": "Friends who carry you",
+   "ref": "Luke 5:17-26",
+   "think": "Some friends carry a paralyzed man to Jesus. The house is full, so they climb onto the roof, open it up and lower him down. Jesus sees their faith, and forgives and heals the man. Sometimes we come to Jesus on our own feet; sometimes others carry us. Your sponsor, your class and your parish are carrying you now.",
+   "journal": "Who has carried you toward God? Write their names and thank God for them.",
+   "pray": "Jesus, thank you for the people who have carried me to you. Let me carry someone else in my prayer today. Amen.",
+   "do": "Send a short message of thanks to someone who helped you on your way to faith."
+  },
+  "w2-2": {
+   "title": "Comfort my people",
+   "ref": "Isaiah 40:1-11",
+   "think": "After years of exile, God tells Isaiah: \"Comfort, O comfort my people. Speak tenderly to Jerusalem.\" A voice cries out to prepare a highway in the desert. Then a beautiful picture: God like a shepherd who gathers the lambs in his arms and carries them close to his heart. This is the God who is coming.",
+   "journal": "Where do you need God's comfort right now?",
+   "pray": "Good Shepherd, gather me in your arms and carry me close to your heart. Speak tenderly to me today. Amen.",
+   "do": "Listen to \"Comfort ye my people\" from Handel's Messiah, which sets these very words to music (it is performed in many Canadian cities in December)."
+  },
+  "w2-3": {
+   "title": "Come to me, all who are weary",
+   "ref": "Matthew 11:28-30",
+   "think": "December can be the busiest month of the year: shopping, parties, work deadlines, travel. Into all of that Jesus says, \"Come to me, all you that are weary and are carrying heavy burdens, and I will give you rest.\" His yoke is easy: he walks beside us and carries the heavier side.",
+   "journal": "What is heavy for you right now? Name it and give it to Jesus.",
+   "pray": "Jesus, gentle and humble of heart, I come to you tired. Take my burden and give me your rest. Amen.",
+   "do": "Take ten minutes of real rest with God today: phone off, no list, just sit with him."
+  },
+  "w2-4": {
+   "title": "Do not fear, I will help you",
+   "ref": "Isaiah 41:13-20",
+   "think": "\"I, the Lord your God, hold your right hand; it is I who say to you, Do not fear, I will help you.\" God promises to turn the desert into pools of water and to plant trees in the wilderness. Fear shrinks the heart; trust opens it. Advent is a season to put our fears into God's hand.",
+   "journal": "What are you afraid of, about your faith, your family or your future?",
+   "pray": "Lord, hold my right hand. When I am afraid, let me hear you say: Do not fear, I will help you. Amen.",
+   "do": "Write one fear on a piece of paper, pray over it, and then put it under your Advent wreath or in your Bible."
+  },
+  "w2-5": {
+   "title": "No more excuses",
+   "ref": "Matthew 11:16-19",
+   "think": "Some people rejected John the Baptist because he fasted too much, and Jesus because he ate and drank with sinners. When we do not want to change, we can always find a reason. Jesus gently points out our excuses, not to shame us but to free us.",
+   "journal": "What excuse do you use most often to keep God at a distance?",
+   "pray": "Lord, show me my excuses, and give me the courage to set them aside and follow you. Amen.",
+   "do": "Do one thing today that you have been putting off for God: a prayer, an apology, a phone call."
+  },
+  "w2-6": {
+   "title": "Elijah has already come",
+   "ref": "Matthew 17:9-13",
+   "think": "The prophet Malachi had said Elijah would return before the day of the Lord. Jesus explains that this promise came true in John the Baptist. God's promises are fulfilled, but often in ways people do not recognise. Advent trains our eyes to see God at work, even in unexpected people.",
+   "journal": "Has God ever spoken to you through someone you did not expect?",
+   "pray": "Lord, open my eyes to see you at work in the people around me. Amen.",
+   "do": "Pray the Angelus at noon or at six in the evening.",
+   "prayer": "angelus"
+  },
+  "w3-0": {
+   "title": "Rejoice! The Lord is near",
+   "refs": { "A": "Matthew 11:2-11", "B": "John 1:19-28", "C": "Luke 3:10-18" },
+   "think": "Today is Gaudete Sunday. The Mass opens with Saint Paul's words: \"Rejoice in the Lord always; again I will say, Rejoice. The Lord is near\" (Philippians 4:4-5). The priest may wear rose. Halfway through Advent, the Church reminds us that waiting for God is not gloomy: it is full of joy, because he is truly coming.",
+   "journal": "What gives you real joy, the kind that lasts after the moment is over?",
+   "pray": "Lord, you are near. Fill me with a joy that the world cannot give and cannot take away. Amen.",
+   "do": "Light the rose candle, of Joy. When the crowds asked John \"What should we do?\", he said: whoever has two coats must share. Give a warm coat, mitts or a hat to a shelter or a winter clothing drive."
+  },
+  "w3-1": {
+   "title": "A star shall come out of Jacob",
+   "ref": "Numbers 24:15-17",
+   "think": "Balaam, a foreign prophet, was hired to curse Israel, but God put a blessing in his mouth instead: \"A star shall come out of Jacob, and a sceptre shall rise out of Israel.\" Centuries later, wise men from the East followed a star to Bethlehem. God speaks even through outsiders, and he leads seekers from far away to his Son.",
+   "journal": "What \"star\" led you toward Christ?",
+   "pray": "Jesus, bright morning star, lead me as you led the wise men, until I find you and worship you. Amen.",
+   "do": "Go outside after dark tonight and look at the stars for one minute. Thank God for the light that led you here."
+  },
+  "w3-2": {
+   "title": "The son who changed his mind",
+   "ref": "Matthew 21:28-32",
+   "think": "A father asks two sons to work in his vineyard. One says no, then changes his mind and goes. The other says yes, but never goes. Jesus says the tax collectors and sinners who changed their minds are entering the kingdom ahead of the religious people who only said yes. It is never too late to turn around and go.",
+   "journal": "Where have you said \"no\" to God, and where could you still go?",
+   "pray": "Father, thank you for every second chance. Where I have said no, give me the grace to change my mind and go. Amen.",
+   "do": "Do the one thing you have been saying \"later\" to God about."
+  },
+  "w3-3": {
+   "title": "Are you the one who is to come?",
+   "ref": "Luke 7:18-23",
+   "think": "John the Baptist is in prison, and he sends messengers to ask Jesus: \"Are you the one who is to come, or are we to wait for another?\" Even the greatest prophet had questions. Jesus does not scold him. He points to what is happening: the blind see, the lame walk, the poor hear good news. Doubts honestly brought to Jesus can deepen faith.",
+   "journal": "What honest question would you like to ask Jesus today?",
+   "pray": "Jesus, when I have doubts, let me bring them to you as John did, and help me to see your answer in what you do. Amen.",
+   "do": "Write down your question and bring it to your next RCIA class, or look for it in the Faith and reason section."
+  },
+  "w3-4": {
+   "title": "My steadfast love shall not depart",
+   "ref": "Isaiah 54:5-10",
+   "think": "God speaks to his people like a husband to a wife he had left for a moment: \"With everlasting love I will have compassion on you.\" Then one of the most beautiful lines in the Bible: \"The mountains may depart and the hills be removed, but my steadfast love shall not depart from you.\" Whatever changes, God's love does not.",
+   "journal": "When have you felt that God had left you? What does this promise say to you about that time?",
+   "pray": "Lord, the mountains may move, but your love for me will not. Let me rest in that today. Amen.",
+   "do": "Learn Isaiah 54:10 by heart and say it to yourself before you sleep."
+  },
+  "w3-5": {
+   "title": "A house of prayer for all peoples",
+   "ref": "Isaiah 56:1-7",
+   "think": "God promises that foreigners who love him will be brought to his holy mountain: \"My house shall be called a house of prayer for all peoples.\" No one is a stranger in God's house. Canada's churches are full of people from every land and language, and every one of them belongs.",
+   "journal": "When have you felt like a stranger, and when have you felt at home in God's house?",
+   "pray": "Lord, make your Church a home for all peoples. Bless everyone who is far from home this Christmas. Amen.",
+   "do": "Pray for newcomers and refugees in your city. At your next Mass, greet someone you do not know."
+  },
+  "12-17": {
+   "title": "The family tree of Jesus",
+   "ref": "Matthew 1:1-17",
+   "think": "Today the last stretch of Advent begins, and the readings now follow the dates up to Christmas. Matthew opens with a long family tree: kings and shepherds, saints and sinners, and even foreign women like Ruth and Rahab. God entered a real human family, with all its mess. Nobody's past is too complicated for him.",
+   "journal": "Who is in your own \"family tree of faith\", the people who brought you closer to God?",
+   "pray": "O Wisdom of God, you entered a real family and a real history. Come into my story too, with all its tangles. Amen.",
+   "do": "Draw your own family tree of faith: the people, books or moments that led you here."
+  },
+  "12-18": {
+   "title": "Joseph, do not be afraid",
+   "ref": "Matthew 1:18-24",
+   "think": "Joseph finds that Mary is with child and plans to quietly end their engagement. An angel tells him in a dream: \"Do not be afraid to take Mary as your wife.\" The child will be called Emmanuel, God with us. Joseph says nothing in the Gospels; he simply wakes up and does what God asks. Saint Joseph is a patron of Canada.",
+   "journal": "What would you do if you were not afraid?",
+   "pray": "Saint Joseph, quiet and faithful man, pray for me, that I may trust God and do what he asks. Amen.",
+   "prayer": "jesus-mary-joseph",
+   "do": "Ask Saint Joseph today to help you with one practical worry."
+  },
+  "12-19": {
+   "title": "Your prayer has been heard",
+   "ref": "Luke 1:5-25",
+   "think": "Zechariah and Elizabeth had prayed for a child for years. Now they are old. In the temple, an angel tells Zechariah, \"Your prayer has been heard.\" He finds it hard to believe, and he is left silent until the child is born. God's timing is not ours, but no prayer is ever lost.",
+   "journal": "What have you been praying for a long time?",
+   "pray": "Lord, you hear every prayer. When I grow tired of waiting, give me the patience of Elizabeth and the faith Zechariah found. Amen.",
+   "do": "Keep ten minutes of silence today, as Zechariah did, and simply listen."
+  },
+  "12-20": {
+   "title": "Let it be with me according to your word",
+   "ref": "Luke 1:26-38",
+   "think": "The angel Gabriel greets Mary: \"Hail, full of grace, the Lord is with you.\" She is troubled, she asks a real question, and then she gives her answer: \"Here am I, the servant of the Lord; let it be with me according to your word.\" Her yes opened the door for God to become one of us. The Church remembers this moment three times a day in the Angelus.",
+   "journal": "What would it look like for you to say yes to God this Christmas?",
+   "pray": "Mary, you said yes to God with your whole life. Help me to say my own yes, today. Amen.",
+   "prayer": "angelus",
+   "do": "Pray the Angelus at noon today."
+  },
+  "12-21": {
+   "title": "Blessed are you among women",
+   "ref": "Luke 1:39-45",
+   "think": "Mary hurries through the hill country to visit her cousin Elizabeth. When Elizabeth hears Mary's greeting, the child in her womb leaps for joy, and she cries out: \"Blessed are you among women, and blessed is the fruit of your womb.\" These words became part of the Hail Mary. Mary brings Jesus to others, and joy follows. Today is also around the longest night of the year: from now on, the light grows.",
+   "journal": "Who could you \"visit\" this week and bring a little joy to?",
+   "pray": "Hail Mary, full of grace, the Lord is with you. Blessed are you among women, and blessed is the fruit of your womb, Jesus.",
+   "prayer": "hail-mary",
+   "do": "Visit or call someone who is alone this Christmas, like an elderly neighbour or a friend far from family."
+  },
+  "12-22": {
+   "title": "My soul magnifies the Lord",
+   "ref": "Luke 1:46-56",
+   "think": "Mary answers Elizabeth with a song, the Magnificat. She praises a God who looks on the lowly, lifts up the humble, fills the hungry with good things and keeps his promises. The Church sings Mary's song every evening, all over the world, at Evening Prayer.",
+   "journal": "List five things God has done for you this year.",
+   "pray": "My soul magnifies the Lord, and my spirit rejoices in God my Saviour, for he has done great things for me, and holy is his name.",
+   "prayer": "magnificat",
+   "do": "Pray the Magnificat this evening, slowly, as your own thank-you to God."
+  },
+  "12-23": {
+   "title": "His name is John",
+   "ref": "Luke 1:57-66",
+   "think": "Elizabeth's son is born. The neighbours want to name him after his father, but Zechariah writes, \"His name is John,\" which means \"God is gracious.\" At once his mouth is opened and he praises God. When we finally say yes to God's plan, our voice comes back.",
+   "journal": "What is God being gracious to you about this Christmas?",
+   "pray": "Gracious God, open my mouth to praise you. Make my home ready for Christmas, and my heart even more. Amen.",
+   "do": "Get ready for Christmas Mass: find your parish's Mass times, and invite someone to come with you. In Canada, Christmas (December 25) is a holy day of obligation."
+  },
+  "12-24": {
+   "title": "The dawn from on high",
+   "ref": "Luke 1:67-79",
+   "think": "On the last morning of Advent, Zechariah sings the Benedictus, the song the Church prays every morning: \"By the tender mercy of our God, the dawn from on high will break upon us, to give light to those who sit in darkness.\" Tonight the waiting ends. The Light is coming into the world.",
+   "journal": "What darkness would you like the light of Christ to shine into this Christmas?",
+   "pray": "Blessed be the Lord, the God of Israel, who has come to his people. Come, Lord Jesus, dawn from on high, and guide my feet into the way of peace. Amen.",
+   "do": "Tonight, light all four candles and the Christ candle, and read Luke 2:1-20 aloud before or after Christmas Mass. You might also listen to the Huron Carol, written by Saint John de Brébeuf, one of the oldest Christmas songs in Canada."
+  }
+ },
+ "feasts": {
+  "12-03": { "name": "St. Francis Xavier", "about": "A Jesuit missionary who carried the Gospel to India and Japan. He is a patron of missions: a good day to pray for everyone who has not yet heard of Christ." },
+  "12-06": { "name": "St. Nicholas", "about": "A bishop in what is now Turkey, famous for giving gifts in secret to people in need. The story of Santa Claus grew from him. Give a small gift in secret today." },
+  "12-07": { "name": "St. Ambrose", "about": "The bishop of Milan who baptized Saint Augustine at the Easter Vigil in 387. A patron for everyone preparing for Baptism." },
+  "12-08": { "name": "The Immaculate Conception of the Blessed Virgin Mary", "about": "A solemnity: Mary was preserved from original sin from the first moment of her life, to be the mother of the Saviour (Catechism 490-493). In Canada it is not a holy day of obligation, but it is a beautiful day to go to Mass." },
+  "12-09": { "name": "St. Juan Diego", "about": "An Indigenous man in Mexico to whom Our Lady appeared at Guadalupe in 1531. A humble, ordinary man whom God chose for something great." },
+  "12-12": { "name": "Our Lady of Guadalupe", "about": "Mary appeared to Juan Diego as a young Indigenous mother, expecting a child. She is the patron of the Americas, and many Canadian parishes celebrate her with Mass and songs." },
+  "12-13": { "name": "St. Lucy", "about": "A young martyr of Sicily whose name means \"light\". In the darkest days of the year, her feast is a promise that the light is coming." },
+  "12-14": { "name": "St. John of the Cross", "about": "A Spanish Carmelite and poet who wrote of the \"dark night\" of the soul. He knew that God is close even when we feel nothing." }
+ },
+ "antiphonsShort": "Seven ancient titles for Christ, sung in the last week of Advent: Wisdom, Lord, Root of Jesse, Key of David, Dawn, King and Emmanuel.",
+ "antiphonsIntro": "From December 17 to 23, the Church sings a special verse at Evening Prayer before Mary's Magnificat, and at Mass before the Gospel. Each one calls Christ by a title from the prophets and ends with \"Come!\" They are more than 1,200 years old, and they gave us the hymn \"O Come, O Come, Emmanuel\".",
+ "antiphonsSecret": "Read the first letters of the Latin titles backwards, from the last to the first: Emmanuel, Rex, Oriens, Clavis, Radix, Adonai, Sapientia. They spell ERO CRAS, Latin for \"Tomorrow I will be there.\" On December 23 the answer comes: tomorrow is Christmas Eve.",
+ "antiphons": [
+  { "date": "12-17", "latin": "O Sapientia", "title": "O Wisdom", "ref": "Isaiah 11:2-3", "text": "O Wisdom, who came forth from the mouth of the Most High, reaching from end to end and ordering all things with strength and gentleness: come, and teach us the way of understanding.", "meaning": "Jesus is the Word and Wisdom of God, through whom all things were made (John 1:1-3). We ask him to teach us how to live." },
+  { "date": "12-18", "latin": "O Adonai", "title": "O Lord", "ref": "Exodus 3:2", "text": "O Lord and Ruler of the house of Israel, who appeared to Moses in the flame of the burning bush and gave him the law on Sinai: come, and save us with your outstretched arm.", "meaning": "Adonai is the Hebrew word for \"Lord\". The God who freed his people from slavery in Egypt comes to free us." },
+  { "date": "12-19", "latin": "O Radix Jesse", "title": "O Root of Jesse", "ref": "Isaiah 11:10", "text": "O Root of Jesse, standing as a sign for the peoples, before whom kings fall silent and to whom the nations will pray: come to free us, and do not delay.", "meaning": "Jesus is the green shoot from the family of Jesse and King David, raised up like a banner for every nation to see." },
+  { "date": "12-20", "latin": "O Clavis David", "title": "O Key of David", "ref": "Isaiah 22:22", "text": "O Key of David and sceptre of the house of Israel, you open and no one can shut, you shut and no one can open: come, and lead the prisoners out of the prison house, those who sit in darkness and the shadow of death.", "meaning": "Jesus holds the key that opens heaven and unlocks every prison of sin and fear (Revelation 3:7)." },
+  { "date": "12-21", "latin": "O Oriens", "title": "O Dawn", "ref": "Isaiah 9:2", "text": "O Dawn of the East, splendour of eternal light and sun of justice: come, and shine on those who sit in darkness and the shadow of death.", "meaning": "Sung on or near the longest night of the year. Christ is the sunrise that no night can stop." },
+  { "date": "12-22", "latin": "O Rex Gentium", "title": "O King of the Nations", "ref": "Isaiah 28:16", "text": "O King of the nations and their desire, the cornerstone who makes both one: come, and save the human race, which you formed from the dust of the earth.", "meaning": "Christ is King not of one people but of all. He is the cornerstone who joins everyone into one family (Ephesians 2:14-20)." },
+  { "date": "12-23", "latin": "O Emmanuel", "title": "O Emmanuel", "ref": "Isaiah 7:14", "text": "O Emmanuel, our King and Lawgiver, the hope of the nations and their Saviour: come and save us, O Lord our God.", "meaning": "Emmanuel means \"God with us\". This is the last and deepest name: God does not save us from far away; he comes to be with us." }
+ ],
+ "keep": [
+  { "title": "Light the wreath every evening", "body": "Put your wreath on the table where you eat. Each evening, light the candles for this week, say the candle's prayer and read the day's short reading. Children love to take turns lighting and blowing out the candles.\n\nNo wreath? One candle is enough. What matters is a few minutes of light and prayer together." },
+  { "title": "Go to Confession before Christmas", "body": "Most parishes in Canada hold an Advent penance service in December, with several priests hearing confessions. If you are baptized, this is a wonderful way to prepare. If you are preparing for Baptism, you will not go to Confession yet (Baptism forgives all sins), but you can pray the Evening Examen and ask God's mercy in your own words." },
+  { "title": "Wait before you celebrate", "body": "The shops start Christmas in November, but the Church waits. Try to keep Advent as a quieter season: a little less noise, a little more prayer. Then, from December 25, celebrate fully, all through the Christmas season until the Baptism of the Lord in January.\n\nA simple sign: put up the nativity scene in Advent but leave the manger empty until Christmas Eve, and let the wise men \"travel\" across the room until Epiphany." },
+  { "title": "Give in secret", "body": "Advent is a time to share. Bring food to a food bank, support the Society of Saint Vincent de Paul or your parish's Christmas hampers, or give warm clothes to a shelter. Like Saint Nicholas, try to give without being thanked." },
+  { "title": "Read Isaiah", "body": "Isaiah is the prophet of Advent: most first readings at Mass in Advent come from his book. Read a chapter or two a day from chapters 40 to 55, the \"Book of Comfort\", in the Bible in this app." },
+  { "title": "Pray the Christmas Novena", "body": "An old custom: from the feast of Saint Andrew (November 30) until Christmas Eve, pray a short prayer fifteen times a day, asking God through the hour of Christ's birth. You will find it in Prayers." },
+  { "title": "Plan your Christmas Mass", "body": "In Canada, Christmas (December 25) and Mary, Mother of God (January 1) are the two holy days of obligation. Christmas Masses are often very full: check your parish's times early, and come a little early. It is a lovely night to bring a friend or family member, even if they have not been to church in years." }
+ ],
+ "christmas": {
+  "title": "Merry Christmas! The Word became flesh",
+  "short": "The waiting is over. Light every candle and read the story of his birth.",
+  "seasonTitle": "The Christmas season",
+  "seasonShort": "Christmas is not one day but a whole season, until the Baptism of the Lord.",
+  "body": "\"To you is born this day in the city of David a Saviour, who is the Messiah, the Lord\" (Luke 2:11). God did not stay far away. He became a little child, poor and small, so that no one would be afraid to come near.\n\nChristmas is not one day but a whole season. Keep your lights and your nativity scene up, keep singing carols, and keep lighting the Christ candle until the Baptism of the Lord.",
+  "feasts": [
+   { "name": "The Holy Family", "when": "The Sunday after Christmas (or December 30)", "about": "Jesus grew up in a real family, with Mary and Joseph. Pray for your own family today." },
+   { "name": "Mary, the Holy Mother of God", "when": "January 1, a holy day of obligation in Canada", "about": "The new year begins with Mary, who gave us Jesus. It is also the World Day of Peace." },
+   { "name": "The Epiphany of the Lord", "when": "In Canada, the Sunday between January 2 and 8", "about": "The wise men from the East find Jesus: he is the Saviour of all nations. Some families bless their doors with chalk." },
+   { "name": "The Baptism of the Lord", "when": "The Sunday or Monday after Epiphany", "about": "Jesus is baptized in the Jordan, and the Christmas season ends. A good day to remember your own Baptism, or to pray for the one ahead of you." }
+  ]
+ }
+}

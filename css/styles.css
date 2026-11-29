@@ -700,3 +700,36 @@ ol.day-list .dn { font-weight: 700; }
 .prayer-line-big { font-family: var(--serif); font-size: 1.08rem; line-height: 1.55; margin: 0 0 10px; }
 .row.static { cursor: default; }
 .day-card .day-kind { display: flex; width: fit-content; }
+
+/* ---------- Seasonal companions: Advent wreath ---------- */
+.season-card { position: relative; display: flex; gap: 12px; align-items: center; text-decoration: none; color: var(--text); margin-top: 14px; padding-inline-end: 40px; background: linear-gradient(160deg, var(--surface), rgba(122, 79, 160, .14)); border: 1px solid rgba(122, 79, 160, .28); }
+.season-card.christmas { background: linear-gradient(160deg, var(--surface), var(--accent-soft)); border-color: var(--accent-soft); }
+.season-card .sc-body { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.season-card h2 { margin: 2px 0 4px; }
+.season-card .wk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.season-card .wk-chips span { font-size: .75rem; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--surface); color: #6a3f8f; }
+.season-card .wk-chips span.ok { background: var(--ok-soft); color: var(--ok); display: inline-flex; gap: 4px; align-items: center; }
+.season-card .wk-chips span.ok svg { width: 12px; height: 12px; }
+.season-card .sc-ant { font-size: .85rem; font-weight: 600; color: #6a3f8f; }
+.season-card .chev { position: absolute; inset-inline-end: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+[dir="rtl"] .season-card .chev svg { transform: scaleX(-1); }
+svg.wreath { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto 8px; overflow: visible; }
+svg.wreath.sm { width: 86px; flex: none; margin: 0; }
+.wreath-card.mini { display: flex; gap: 12px; align-items: center; }
+.wr-c.v { fill: #7a4fa0; } .wr-c.r { fill: #d98aa6; } .wr-c.w { fill: #f4efe2; stroke: #d9cdb8; stroke-width: 1; }
+.wr-c:not(.on) { opacity: .72; }
+.wr-wick { stroke: #3b2f22; stroke-width: 1.6; }
+.wr-fire { fill: #f2b544; } .wr-core { fill: #fff6d6; }
+.wr-halo { fill: rgba(242, 181, 68, .28); }
+.wr-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: wr-flicker 2.6s ease-in-out infinite; }
+.wr-flame:nth-of-type(2n) { animation-delay: -1.1s; }
+@keyframes wr-flicker { 0%, 100% { transform: scale(1, 1); } 30% { transform: scale(.94, 1.06); } 60% { transform: scale(1.04, .96); } }
+@media (prefers-reduced-motion: reduce) { .wr-flame { animation: none; } }
+.wr-ring { fill: #2f6a4a; } .wr-ring-back { fill: #24543a; }
+.wr-leaf { fill: #3b7a57; } .wr-berry { fill: #b23a3a; }
+:root[data-theme="dark"] .season-card .wk-chips span, :root[data-theme="dark"] .season-card .sc-ant { color: #cdb3e6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .season-card .wk-chips span, :root:not([data-theme="light"]) .season-card .sc-ant { color: #cdb3e6; } }
+.antiphon { border-inline-start: 4px solid #7a4fa0; }
+.antiphon.today { box-shadow: 0 0 0 2px rgba(122, 79, 160, .35); }
+.antiphon h3 { margin: 4px 0 8px; }
+.antiphon .latin { font-style: italic; }
