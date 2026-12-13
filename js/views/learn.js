@@ -15,6 +15,7 @@ export function view() {
     tile('#/basics', 'sparkle', t('First-week basics'), t('Holy water, genuflecting and more')) +
     tile('#/questions', 'question', t('Questions'), data.faq.length + ' ' + t('answers')) +
     tile('#/glossary', 'list', t('Glossary'), data.glossary.length + ' ' + t('Catholic words explained')) +
+    tile('#/bible-words', 'people', t('Bible names and words'), ((data.words || {}).entries || []).length + ' ' + t('people, places and words from the readings')) +
     tile('#/saint-quiz', 'star', t('Find my saint'), t('A short quiz to meet your patron')) +
     tile('#/saints', 'people', t('All saints'), t('Read their stories')) +
     tile('#/calendar', 'calendar', t('Church calendar'), t('Seasons and feast days')) +

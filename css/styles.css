@@ -760,3 +760,44 @@ svg.lent-mark { width: 64px; height: 64px; }
 .pillar svg { width: 22px; height: 22px; flex: none; color: #7a4fa0; }
 .pillar span { display: flex; flex-direction: column; }
 .pillar.on { background: rgba(122, 79, 160, .14); border-color: #7a4fa0; }
+
+/* ---------- Understanding the readings: tap-to-explain names, the sheet, reading explainers ---------- */
+.scripture .bw { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-decoration: underline dotted color-mix(in srgb, var(--accent) 70%, transparent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; border-radius: 3px; }
+.scripture .bw:hover, .scripture .bw:focus-visible { background: var(--accent-soft); color: var(--accent-ink); }
+body.sheet-open { overflow: hidden; }
+.sheet-wrap { position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-end; justify-content: center; }
+.sheet-back { position: absolute; inset: 0; background: rgba(20, 18, 30, .45); animation: sheet-fade .18s ease-out; }
+.sheet { position: relative; width: min(640px, 100%); max-height: 82vh; overflow: auto; background: var(--surface); color: var(--text); border-radius: 22px 22px 0 0; padding: 22px 20px calc(22px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 30px rgba(0, 0, 0, .2); animation: sheet-up .22s ease-out; outline: none; }
+.sheet::before { content: ""; position: absolute; top: 8px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: var(--line); }
+.sheet h2 { margin: 0 0 6px; font-family: var(--serif); font-size: 1.5rem; padding-inline-end: 40px; }
+.sheet .sheet-x { position: absolute; top: 12px; inset-inline-end: 12px; }
+.sheet .aka { margin: 0 0 10px; }
+.sheet .lead-line { font-weight: 600; margin: 0 0 8px; }
+.sheet p { line-height: 1.55; }
+@keyframes sheet-up { from { transform: translateY(40px); opacity: .4; } }
+@keyframes sheet-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sheet, .sheet-back { animation: none; } }
+.ref-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ref-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); text-decoration: none; font-size: .88rem; }
+.ref-chip svg.i { width: 15px; height: 15px; color: var(--accent-ink); }
+.card.explain h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 1.25rem; }
+.card.explain .ex-gist { margin: 0; line-height: 1.55; }
+.ex-part { margin-top: 14px; }
+.ex-part h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); }
+.ex-part h4 svg.i { width: 16px; height: 16px; }
+.ex-part p { margin: 0; line-height: 1.6; }
+.ex-names { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ex-name { width: 100%; text-align: start; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
+.ex-name:hover { border-color: var(--accent); }
+.ex-name strong { font-size: .98rem; }
+blockquote.ex-line { margin: 0 0 8px; padding: 10px 14px; border-inline-start: 3px solid var(--glow); background: var(--surface-2); border-radius: 0 var(--r-sm) var(--r-sm) 0; font-family: var(--serif); font-size: 1.04rem; line-height: 1.55; }
+[dir="rtl"] blockquote.ex-line { border-radius: var(--r-sm) 0 0 var(--r-sm); }
+blockquote.ex-line cite { display: block; margin-top: 4px; font-family: var(--sans); font-style: normal; font-size: .8rem; color: var(--accent-ink); font-weight: 600; }
+details.ex-more { margin-top: 10px; }
+details.ex-more > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; font-size: .92rem; }
+details.ex-more > summary::-webkit-details-marker { display: none; }
+details.ex-more > summary svg.i { width: 16px; height: 16px; transition: transform .2s; }
+details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
+[dir="rtl"] details.ex-more > summary svg.i { transform: scaleX(-1); }
+[dir="rtl"] details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
+#wl button.row { width: 100%; background: none; border: 0; font: inherit; color: inherit; text-align: start; cursor: pointer; }

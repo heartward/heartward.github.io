@@ -1,6 +1,6 @@
 /* Offline support: serve from cache, refresh in the background so content updates arrive on the next visit.
    Every download skips the browser's own HTTP cache, so a new version never mixes in files from an older one. */
-var CACHE = 'heartward-v38';
+var CACHE = 'heartward-v39';
 var BIBLE = 'heartward-bible'; // the 73 book texts, loaded one at a time and kept across app updates
 var ART = 'heartward-art'; // paintings from Wikimedia Commons, kept across app updates
 var SHELL = [
@@ -38,6 +38,7 @@ var SHELL = [
   'js/views/daily.js',
   'js/views/reason.js',
   'js/views/season.js',
+  'js/explain.js',
   'js/speech.js',
   'content/en/calendar.json',
   'content/en/faq.json',
@@ -59,6 +60,8 @@ var SHELL = [
   'content/en/reason.json',
   'content/en/advent.json',
   'content/en/lent.json',
+  'content/en/words.json',
+  'content/en/explain.json',
   'content/es/prayers.json',
   'content/fa/sessions.json',
   'content/fa/prayers.json',
@@ -81,6 +84,8 @@ var SHELL = [
   'content/fa/daily.json',
   'content/fa/advent.json',
   'content/fa/lent.json',
+  'content/fa/words.json',
+  'content/fa/explain.json',
   'content/parish.json'
 ];
 

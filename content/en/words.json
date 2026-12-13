@@ -1,0 +1,3517 @@
+{
+ "intro": "People, places and words that come up in the readings, explained simply. In any Bible text in the app, a name with a dotted underline can be tapped. Older Catholic Bibles (the Douay-Rheims, used in this app) spell many names the old way: Elias for Elijah, Isaias for Isaiah, Holy Ghost for Holy Spirit. Both are shown.",
+ "kinds": {
+  "person": "Person",
+  "group": "People and groups",
+  "place": "Place",
+  "name": "Names of God and Jesus",
+  "word": "Word"
+ },
+ "entries": [
+  {
+   "id": "adam",
+   "kind": "person",
+   "name": "Adam",
+   "match": [
+    "Adam"
+   ],
+   "faMatch": [
+    "آدم"
+   ],
+   "short": "The first man, made by God from the earth.",
+   "about": "Genesis tells how God made Adam and Eve and placed them in a garden in friendship with him. When they disobeyed, sin and death entered the world. Saint Paul calls Jesus the \"new Adam\", who brings life where the first Adam brought death.",
+   "refs": [
+    "Genesis 2:7-25",
+    "Romans 5:12-21"
+   ],
+   "ccc": "Catechism 374-379, 396-406",
+   "see": [
+    "eve"
+   ]
+  },
+  {
+   "id": "eve",
+   "kind": "person",
+   "name": "Eve",
+   "match": [
+    "Eve"
+   ],
+   "dr": "Heva",
+   "faMatch": [
+    "حوا"
+   ],
+   "short": "The first woman, \"mother of all the living\".",
+   "about": "Eve was tempted by the serpent and ate the forbidden fruit with Adam. Right after the fall, God promised that a woman's offspring would crush the serpent's head (Genesis 3:15). The Church sees Mary as the \"new Eve\", who said yes to God where Eve said no.",
+   "refs": [
+    "Genesis 3:1-20"
+   ],
+   "ccc": "Catechism 411, 489",
+   "see": [
+    "adam",
+    "mary"
+   ]
+  },
+  {
+   "id": "noah",
+   "kind": "person",
+   "name": "Noah",
+   "match": [
+    "Noah"
+   ],
+   "dr": "Noe",
+   "faMatch": [
+    "نوح"
+   ],
+   "short": "The good man God saved from the great flood in the ark.",
+   "about": "When the world was full of violence, God told Noah to build an ark and saved his family and the animals from the flood. Afterwards God made a covenant with Noah and every living thing, with the rainbow as its sign. The Church sees the flood waters as a picture of Baptism.",
+   "refs": [
+    "Genesis 6:9-22",
+    "Genesis 9:8-17",
+    "1 Peter 3:20-21"
+   ],
+   "ccc": "Catechism 56-58, 1219",
+   "see": [
+    "covenant"
+   ]
+  },
+  {
+   "id": "abraham",
+   "kind": "person",
+   "name": "Abraham",
+   "match": [
+    "Abraham",
+    "Abram"
+   ],
+   "faMatch": [
+    "ابراهیم",
+    "ابرام"
+   ],
+   "when": "about 1800 BC",
+   "short": "The father of God's people, the model of faith.",
+   "about": "About 1800 years before Jesus, God called Abram to leave his homeland and promised him a land, many descendants and a blessing for all nations. God renamed him Abraham, \"father of many\". He trusted God even when asked to offer his son Isaac. Christians call him \"our father in faith\".",
+   "refs": [
+    "Genesis 12:1-4",
+    "Genesis 22:1-18",
+    "Romans 4:16-22"
+   ],
+   "ccc": "Catechism 59-61, 145-146",
+   "see": [
+    "isaac",
+    "covenant"
+   ]
+  },
+  {
+   "id": "sarah",
+   "kind": "person",
+   "name": "Sarah",
+   "match": [
+    "Sarah",
+    "Sarai"
+   ],
+   "dr": "Sara, Sarai",
+   "faMatch": [
+    "ساره",
+    "سارای"
+   ],
+   "short": "Abraham's wife, who had a son in her old age.",
+   "about": "Sarah could not have children, yet God promised her a son. She laughed when she heard it, and the boy was named Isaac, \"he laughs\". Her story shows that nothing is impossible for God, words the angel later repeats to Mary.",
+   "refs": [
+    "Genesis 18:1-15",
+    "Genesis 21:1-7"
+   ],
+   "see": [
+    "abraham",
+    "isaac"
+   ]
+  },
+  {
+   "id": "isaac",
+   "kind": "person",
+   "name": "Isaac",
+   "match": [
+    "Isaac"
+   ],
+   "faMatch": [
+    "اسحاق"
+   ],
+   "short": "Son of Abraham and Sarah, the child of God's promise.",
+   "about": "Isaac was born when his parents were very old. When God tested Abraham, Isaac carried the wood up the mountain for the sacrifice, and God provided a ram instead. Christians see in this a picture of Jesus, the beloved Son who carried the wood of the cross.",
+   "refs": [
+    "Genesis 22:1-18"
+   ],
+   "see": [
+    "abraham",
+    "jacob"
+   ]
+  },
+  {
+   "id": "jacob",
+   "kind": "person",
+   "name": "Jacob (Israel)",
+   "match": [
+    "Jacob"
+   ],
+   "faMatch": [
+    "یعقوب"
+   ],
+   "short": "Isaac's son, renamed Israel; his twelve sons became the twelve tribes.",
+   "about": "Jacob, grandson of Abraham, wrestled with God through a night and was given the name Israel. His twelve sons became the fathers of the twelve tribes of Israel, so \"the house of Jacob\" means the whole people. Note: in the New Testament, \"James\" is the same name as Jacob.",
+   "refs": [
+    "Genesis 28:10-22",
+    "Genesis 32:22-30"
+   ],
+   "see": [
+    "israel",
+    "judah",
+    "joseph"
+   ]
+  },
+  {
+   "id": "esau",
+   "kind": "person",
+   "name": "Esau",
+   "match": [
+    "Esau"
+   ],
+   "faMatch": [
+    "عیسو"
+   ],
+   "short": "Jacob's twin brother, father of the Edomites.",
+   "about": "Esau sold his birthright to Jacob for a bowl of stew and later lost his father's blessing to him. The two brothers were reconciled years later. His descendants were the people of Edom.",
+   "refs": [
+    "Genesis 25:19-34",
+    "Genesis 33:1-11"
+   ],
+   "see": [
+    "jacob",
+    "edom"
+   ]
+  },
+  {
+   "id": "judah",
+   "kind": "person",
+   "name": "Judah (Juda)",
+   "match": [
+    "Judah"
+   ],
+   "dr": "Juda",
+   "faMatch": [
+    "یهودا"
+   ],
+   "short": "A son of Jacob; also his tribe and the southern kingdom.",
+   "about": "Judah was one of Jacob's twelve sons. His tribe became the royal tribe of King David, and Jacob blessed him: \"the sceptre shall not depart from Judah\". Later the southern kingdom, with Jerusalem as its capital, was called Judah, and the word \"Jew\" comes from it. Jesus is called \"the Lion of the tribe of Judah\". Do not mix him up with Judas Iscariot.",
+   "refs": [
+    "Genesis 49:8-10",
+    "Revelation 5:5"
+   ],
+   "see": [
+    "david",
+    "judea",
+    "jews"
+   ]
+  },
+  {
+   "id": "joseph-ot",
+   "kind": "person",
+   "name": "Joseph, son of Jacob",
+   "match": [],
+   "short": "Jacob's favourite son, sold into Egypt, who later saved his family.",
+   "about": "His jealous brothers sold Joseph as a slave, but God was with him and he became the governor of Egypt. When famine came, he forgave his brothers and fed them. His story, with dreams, a coat and a family saved through suffering, points ahead to Jesus.",
+   "refs": [
+    "Genesis 37:1-36",
+    "Genesis 45:1-15"
+   ],
+   "see": [
+    "joseph",
+    "egypt"
+   ],
+   "tap": false
+  },
+  {
+   "id": "moses",
+   "kind": "person",
+   "name": "Moses",
+   "match": [
+    "Moses"
+   ],
+   "faMatch": [
+    "موسی"
+   ],
+   "when": "about 1250 BC",
+   "short": "The great leader who brought Israel out of slavery in Egypt.",
+   "about": "God spoke to Moses from the burning bush and sent him to free the Hebrews from Pharaoh. Moses led them through the Red Sea, received the Ten Commandments on Mount Sinai and guided them through the desert for forty years. The first five books of the Bible are called \"the Law of Moses\".",
+   "refs": [
+    "Exodus 3:1-15",
+    "Exodus 14:15-31",
+    "Exodus 20:1-17"
+   ],
+   "ccc": "Catechism 62, 2056-2063",
+   "see": [
+    "pharaoh",
+    "sinai",
+    "law",
+    "passover"
+   ]
+  },
+  {
+   "id": "aaron",
+   "kind": "person",
+   "name": "Aaron",
+   "match": [
+    "Aaron"
+   ],
+   "faMatch": [
+    "هارون"
+   ],
+   "short": "Moses' brother and Israel's first high priest.",
+   "about": "Aaron spoke for Moses before Pharaoh and became the first high priest. All of Israel's priests came from his family; Elizabeth, the mother of John the Baptist, was one of his descendants.",
+   "refs": [
+    "Exodus 28:1-4"
+   ],
+   "see": [
+    "moses",
+    "priest",
+    "levite"
+   ]
+  },
+  {
+   "id": "pharaoh",
+   "kind": "person",
+   "name": "Pharaoh",
+   "match": [
+    "Pharaoh"
+   ],
+   "dr": "Pharao",
+   "faMatch": [
+    "فرعون"
+   ],
+   "short": "The title of the kings of Egypt.",
+   "about": "\"Pharaoh\" is not a name but a title, like \"king\". The Pharaoh of the Exodus made the Hebrews slaves and refused to let them go until God sent the ten plagues.",
+   "refs": [
+    "Exodus 5:1-2"
+   ],
+   "see": [
+    "egypt",
+    "moses"
+   ]
+  },
+  {
+   "id": "joshua",
+   "kind": "person",
+   "name": "Joshua",
+   "match": [
+    "Joshua"
+   ],
+   "dr": "Josue",
+   "faMatch": [
+    "یوشع"
+   ],
+   "short": "Moses' helper, who led Israel into the promised land.",
+   "about": "After Moses died, Joshua led the people across the Jordan into Canaan. His name in Hebrew, Yehoshua, \"the Lord saves\", is the same name as Jesus.",
+   "refs": [
+    "Joshua 1:1-9",
+    "Joshua 3:14-17"
+   ],
+   "see": [
+    "moses",
+    "canaan",
+    "jesus"
+   ]
+  },
+  {
+   "id": "samuel",
+   "kind": "person",
+   "name": "Samuel",
+   "match": [
+    "Samuel"
+   ],
+   "faMatch": [
+    "سموئیل"
+   ],
+   "short": "The prophet who anointed Israel's first kings, Saul and David.",
+   "about": "Samuel was the son Hannah prayed for and gave to God at the sanctuary of Shiloh. As a boy he heard God call him in the night and answered, \"Speak, Lord, for your servant is listening.\" He anointed Saul and then David as king.",
+   "refs": [
+    "1 Samuel 3:1-10",
+    "1 Samuel 16:1-13"
+   ],
+   "see": [
+    "hannah",
+    "david",
+    "saul"
+   ]
+  },
+  {
+   "id": "hannah",
+   "kind": "person",
+   "name": "Hannah",
+   "match": [
+    "Hannah"
+   ],
+   "dr": "Anna",
+   "faMatch": [
+    "حنا"
+   ],
+   "short": "Samuel's mother, who prayed for a child and gave him back to God.",
+   "about": "Hannah wept and prayed at the sanctuary because she had no child. God heard her, and she gave her son Samuel to serve the Lord. Her song of praise (1 Samuel 2) is very like Mary's Magnificat. Do not confuse her with Anna the prophetess in Luke 2, or with Saint Anne, Mary's mother.",
+   "refs": [
+    "1 Samuel 1:9-28",
+    "1 Samuel 2:1-10"
+   ],
+   "see": [
+    "samuel",
+    "magnificat"
+   ]
+  },
+  {
+   "id": "eli",
+   "kind": "person",
+   "name": "Eli",
+   "match": [
+    "Eli"
+   ],
+   "dr": "Heli",
+   "faMatch": [
+    "عیلی"
+   ],
+   "short": "The old priest at Shiloh who taught the boy Samuel.",
+   "about": "Eli was priest at the sanctuary of Shiloh when Hannah came to pray. He helped young Samuel understand that it was God calling him.",
+   "refs": [
+    "1 Samuel 3:1-10"
+   ],
+   "see": [
+    "samuel",
+    "hannah"
+   ]
+  },
+  {
+   "id": "saul",
+   "kind": "person",
+   "name": "Saul",
+   "match": [],
+   "faMatch": [
+    "شاؤل"
+   ],
+   "short": "Israel's first king (and also the Jewish name of Saint Paul).",
+   "about": "King Saul was anointed by Samuel but did not obey God, and David was chosen in his place. In the Acts of the Apostles, \"Saul\" is also the Hebrew name of the apostle Paul before he became known by his Roman name.",
+   "refs": [
+    "1 Samuel 10:1",
+    "Acts 13:9"
+   ],
+   "see": [
+    "david",
+    "paul"
+   ]
+  },
+  {
+   "id": "david",
+   "kind": "person",
+   "name": "David",
+   "match": [
+    "David"
+   ],
+   "faMatch": [
+    "داود"
+   ],
+   "when": "about 1000 BC",
+   "short": "The shepherd boy who became Israel's greatest king, about 1000 years before Jesus.",
+   "about": "David killed Goliath, became king, made Jerusalem his capital and wrote many of the Psalms. God promised him that his family would rule forever (2 Samuel 7). That is why Jesus is called \"Son of David\": he is the promised King from David's family. David also sinned gravely and repented, so he is a model of a forgiven sinner.",
+   "refs": [
+    "1 Samuel 16:1-13",
+    "2 Samuel 7:8-16",
+    "Psalms 51:1-12"
+   ],
+   "ccc": "Catechism 439, 709",
+   "see": [
+    "jesse",
+    "son-of-david",
+    "jerusalem",
+    "bethlehem"
+   ]
+  },
+  {
+   "id": "jesse",
+   "kind": "person",
+   "name": "Jesse",
+   "match": [
+    "Jesse"
+   ],
+   "dr": "Isai, Jesse",
+   "faMatch": [
+    "یسی"
+   ],
+   "short": "King David's father, from Bethlehem.",
+   "about": "Isaiah says \"a shoot shall come out from the stump of Jesse\": when David's royal family looked like a cut-down tree, God would make a new king grow from it. Christians see that shoot as Jesus. A \"Jesse tree\" is an Advent custom that tells this family story.",
+   "refs": [
+    "Isaiah 11:1-10",
+    "1 Samuel 16:1-13"
+   ],
+   "see": [
+    "david",
+    "shoot"
+   ]
+  },
+  {
+   "id": "solomon",
+   "kind": "person",
+   "name": "Solomon",
+   "match": [
+    "Solomon"
+   ],
+   "faMatch": [
+    "سلیمان"
+   ],
+   "short": "David's son, the wise king who built the Temple in Jerusalem.",
+   "about": "Solomon asked God for wisdom rather than riches, and built the first Temple. Some books of wisdom are linked to his name (Proverbs, Song of Songs).",
+   "refs": [
+    "1 Kings 3:5-14",
+    "1 Kings 8:1-13"
+   ],
+   "see": [
+    "david",
+    "temple"
+   ]
+  },
+  {
+   "id": "elijah",
+   "kind": "person",
+   "name": "Elijah",
+   "match": [
+    "Elijah"
+   ],
+   "dr": "Elias",
+   "faMatch": [
+    "ایلیا",
+    "الیاس"
+   ],
+   "when": "about 850 BC",
+   "short": "A great prophet, about 850 years before Jesus, taken up to heaven in a chariot of fire.",
+   "about": "Elijah stood almost alone against the worship of the false god Baal and called Israel back to the one true God. He did not die in the usual way: a chariot of fire took him up to heaven. So the last prophet, Malachi, promised: \"I will send you the prophet Elijah before the great day of the Lord comes\" (Malachi 4:5).\n\nElias is simply the Greek form of the same name. Older Catholic Bibles (Douay-Rheims) use \"Elias\" everywhere; modern Bibles use \"Elijah\". In the Persian Bible he is ایلیا in the Old Testament and الیاس in the New: same man.\n\nJohn the Baptist is not Elijah come back to life. Jesus says Elijah \"has already come\" because John came \"in the spirit and power of Elijah\" (Luke 1:17): he did the work Elijah was promised to do, preparing people for the Lord. Elijah himself appears with Moses when Jesus is transfigured on the mountain.",
+   "refs": [
+    "1 Kings 18:20-39",
+    "2 Kings 2:1-12",
+    "Malachi 4:5-6",
+    "Luke 1:13-17",
+    "Matthew 17:1-13"
+   ],
+   "ccc": "Catechism 523, 696, 718, 2582-2584",
+   "see": [
+    "john-baptist",
+    "elisha",
+    "prophet",
+    "malachi"
+   ]
+  },
+  {
+   "id": "elisha",
+   "kind": "person",
+   "name": "Elisha",
+   "match": [
+    "Elisha"
+   ],
+   "dr": "Eliseus",
+   "faMatch": [
+    "الیشع"
+   ],
+   "short": "Elijah's follower, who received \"a double share\" of his spirit.",
+   "about": "When Elijah was taken up, Elisha picked up his cloak and carried on his work. He healed Naaman the Syrian of leprosy, a story Jesus recalls (Luke 4:27). Don't mix him up with Elijah: the names look alike.",
+   "refs": [
+    "2 Kings 2:9-15",
+    "2 Kings 5:1-14"
+   ],
+   "see": [
+    "elijah"
+   ]
+  },
+  {
+   "id": "isaiah",
+   "kind": "person",
+   "name": "Isaiah",
+   "match": [
+    "Isaiah"
+   ],
+   "dr": "Isaias",
+   "faMatch": [
+    "اشعیا"
+   ],
+   "when": "about 740-700 BC",
+   "short": "The great prophet of Advent, about 700 years before Jesus.",
+   "about": "Isaiah spoke in Jerusalem to kings who were afraid of their enemies, calling them to trust God. His book is full of promises: a virgin shall bear a son called Emmanuel, a shoot from the stump of Jesse, a voice crying in the wilderness, a suffering servant who carries our sins. That is why the Church reads Isaiah almost every day of Advent. Some chapters (40 to 66) speak to the people later, in and after exile in Babylon.",
+   "refs": [
+    "Isaiah 6:1-8",
+    "Isaiah 7:10-14",
+    "Isaiah 9:2-7",
+    "Isaiah 53:1-12"
+   ],
+   "see": [
+    "prophet",
+    "emmanuel",
+    "shoot",
+    "exile"
+   ]
+  },
+  {
+   "id": "jeremiah",
+   "kind": "person",
+   "name": "Jeremiah",
+   "match": [
+    "Jeremiah"
+   ],
+   "dr": "Jeremias",
+   "faMatch": [
+    "ارمیا"
+   ],
+   "when": "about 627-580 BC",
+   "short": "The prophet who lived through the fall of Jerusalem in 587 BC.",
+   "about": "Jeremiah warned that Jerusalem would fall if the people did not turn back to God, and he suffered a great deal for saying so. He also promised a \"new covenant\" written on hearts and a righteous Branch from David's family.",
+   "refs": [
+    "Jeremiah 1:4-10",
+    "Jeremiah 31:31-34",
+    "Jeremiah 33:14-16"
+   ],
+   "see": [
+    "prophet",
+    "exile",
+    "covenant"
+   ]
+  },
+  {
+   "id": "ezekiel",
+   "kind": "person",
+   "name": "Ezekiel",
+   "match": [
+    "Ezekiel"
+   ],
+   "dr": "Ezechiel",
+   "faMatch": [
+    "حزقیال"
+   ],
+   "short": "A priest and prophet among the exiles in Babylon.",
+   "about": "Ezekiel saw visions of God's glory in a foreign land and promised that God would give his people \"a new heart and a new spirit\" and bring dry bones back to life.",
+   "refs": [
+    "Ezekiel 36:24-28",
+    "Ezekiel 37:1-14"
+   ],
+   "see": [
+    "prophet",
+    "exile"
+   ]
+  },
+  {
+   "id": "daniel",
+   "kind": "person",
+   "name": "Daniel",
+   "match": [
+    "Daniel"
+   ],
+   "faMatch": [
+    "دانیال"
+   ],
+   "short": "A faithful young Jew in Babylon, saved from the lions' den.",
+   "about": "Daniel refused to stop praying to God and was thrown to the lions, but God kept him safe. In a vision he saw \"one like a son of man\" coming on the clouds and receiving an everlasting kingdom; Jesus takes this title for himself.",
+   "refs": [
+    "Daniel 6:10-23",
+    "Daniel 7:13-14"
+   ],
+   "see": [
+    "son-of-man",
+    "babylon"
+   ]
+  },
+  {
+   "id": "jonah",
+   "kind": "person",
+   "name": "Jonah",
+   "match": [
+    "Jonah"
+   ],
+   "dr": "Jonas",
+   "faMatch": [
+    "یونس"
+   ],
+   "short": "The prophet who ran from God and was swallowed by a great fish.",
+   "about": "God sent Jonah to Nineveh, Israel's enemy. He ran the other way, spent three days in the belly of a fish, then preached and the whole city repented. Jesus calls his three days in the tomb \"the sign of Jonah\".",
+   "refs": [
+    "Jonah 1:1-17",
+    "Jonah 3:1-10",
+    "Matthew 12:38-41"
+   ],
+   "see": [
+    "prophet"
+   ]
+  },
+  {
+   "id": "hosea",
+   "kind": "person",
+   "name": "Hosea",
+   "match": [
+    "Hosea"
+   ],
+   "dr": "Osee",
+   "faMatch": [
+    "هوشع"
+   ],
+   "short": "A prophet who compared God's love to a faithful husband's.",
+   "about": "Hosea's wife was unfaithful, yet he took her back. Through this, God showed that he keeps loving his people even when they turn away.",
+   "refs": [
+    "Hosea 2:14-20",
+    "Hosea 11:1-4"
+   ],
+   "see": [
+    "prophet"
+   ]
+  },
+  {
+   "id": "micah",
+   "kind": "person",
+   "name": "Micah",
+   "match": [
+    "Micah"
+   ],
+   "dr": "Micheas",
+   "faMatch": [
+    "میکاه"
+   ],
+   "short": "A prophet who foretold that the Messiah would come from Bethlehem.",
+   "about": "Micah, a country prophet in Isaiah's time, promised that a ruler of Israel would come from little Bethlehem. When the wise men ask where the Messiah is to be born, the scribes quote him. He also wrote: \"do justice, love kindness, and walk humbly with your God.\"",
+   "refs": [
+    "Micah 5:2-5",
+    "Micah 6:8",
+    "Matthew 2:1-6"
+   ],
+   "see": [
+    "bethlehem",
+    "prophet"
+   ]
+  },
+  {
+   "id": "zephaniah",
+   "kind": "person",
+   "name": "Zephaniah",
+   "match": [
+    "Zephaniah"
+   ],
+   "dr": "Sophonias",
+   "faMatch": [
+    "صفنیا"
+   ],
+   "short": "A prophet who called Jerusalem to rejoice because God is in her midst.",
+   "about": "Zephaniah warned of the \"day of the Lord\", but ended with joy: \"Sing aloud, O daughter Zion... the Lord, your God, is in your midst.\" The Church reads this on Gaudete Sunday and sees it fulfilled in Mary, who carries God within her.",
+   "refs": [
+    "Zephaniah 3:14-18"
+   ],
+   "see": [
+    "zion",
+    "day-of-the-lord",
+    "prophet"
+   ]
+  },
+  {
+   "id": "malachi",
+   "kind": "person",
+   "name": "Malachi",
+   "match": [
+    "Malachi"
+   ],
+   "dr": "Malachias",
+   "faMatch": [
+    "ملاکی"
+   ],
+   "when": "about 450 BC",
+   "short": "The last book of the Old Testament prophets.",
+   "about": "Malachi promised that God would send a messenger to prepare his way, and that Elijah would come \"before the great and terrible day of the Lord\". After him, no prophet spoke for about 400 years, until John the Baptist. Note: in Catholic and Persian Bibles the Elijah promise is Malachi 4:5-6; some Bibles number it Malachi 3:23-24.",
+   "refs": [
+    "Malachi 3:1-4",
+    "Malachi 4:5-6"
+   ],
+   "see": [
+    "elijah",
+    "john-baptist",
+    "prophet"
+   ]
+  },
+  {
+   "id": "zechariah",
+   "kind": "person",
+   "name": "Zechariah",
+   "match": [
+    "Zechariah",
+    "Zachary"
+   ],
+   "dr": "Zacharias, Zachary",
+   "faMatch": [
+    "زکریا"
+   ],
+   "short": "Two men: John the Baptist's father, and an Old Testament prophet.",
+   "about": "In Luke, Zechariah is an old priest, husband of Elizabeth. The angel Gabriel told him in the Temple that he would have a son, John. He doubted, could not speak until the boy was born, then sang the Benedictus (\"Blessed be the Lord, the God of Israel\"), prayed every morning by the Church.\n\nIn the Old Testament, Zechariah is also a prophet (about 520 BC) who saw the king coming \"humble and riding on a donkey\" (Zechariah 9:9).",
+   "refs": [
+    "Luke 1:5-25",
+    "Luke 1:57-79",
+    "Zechariah 9:9-10"
+   ],
+   "see": [
+    "elizabeth",
+    "john-baptist",
+    "gabriel"
+   ]
+  },
+  {
+   "id": "ahaz",
+   "kind": "person",
+   "name": "Ahaz",
+   "match": [
+    "Ahaz"
+   ],
+   "dr": "Achaz",
+   "faMatch": [
+    "آحاز"
+   ],
+   "short": "A king of Judah who refused to trust God, about 735 BC.",
+   "about": "Enemy armies were marching on Jerusalem. Isaiah told King Ahaz to ask God for a sign, but Ahaz refused. God gave a sign anyway: \"the virgin shall conceive and bear a son, and shall name him Emmanuel.\"",
+   "refs": [
+    "Isaiah 7:1-14"
+   ],
+   "see": [
+    "isaiah",
+    "emmanuel"
+   ]
+  },
+  {
+   "id": "hezekiah",
+   "kind": "person",
+   "name": "Hezekiah",
+   "match": [
+    "Hezekiah"
+   ],
+   "dr": "Ezechias",
+   "faMatch": [
+    "حزقیا"
+   ],
+   "short": "A good king of Judah, son of Ahaz, who trusted God.",
+   "about": "Hezekiah prayed when the Assyrian army surrounded Jerusalem, and the city was saved. Isaiah was his adviser.",
+   "refs": [
+    "2 Kings 19:14-20"
+   ],
+   "see": [
+    "isaiah",
+    "assyria"
+   ]
+  },
+  {
+   "id": "nebuchadnezzar",
+   "kind": "person",
+   "name": "Nebuchadnezzar",
+   "match": [
+    "Nebuchadnezzar"
+   ],
+   "dr": "Nabuchodonosor",
+   "faMatch": [
+    "نبوکدنصر"
+   ],
+   "short": "The king of Babylon who destroyed Jerusalem in 587 BC.",
+   "about": "He burned the Temple and took the people into exile in Babylon.",
+   "refs": [
+    "2 Kings 25:8-12"
+   ],
+   "see": [
+    "babylon",
+    "exile"
+   ]
+  },
+  {
+   "id": "cyrus",
+   "kind": "person",
+   "name": "Cyrus",
+   "match": [
+    "Cyrus"
+   ],
+   "faMatch": [
+    "کورش"
+   ],
+   "short": "The Persian king who let the Jews go home from exile in 538 BC.",
+   "about": "Cyrus the Great conquered Babylon and allowed the exiles to return and rebuild the Temple. Isaiah even calls him God's \"anointed\": God used a foreign king to save his people.",
+   "refs": [
+    "Isaiah 45:1-6",
+    "Ezra 1:1-4"
+   ],
+   "see": [
+    "exile",
+    "babylon"
+   ]
+  },
+  {
+   "id": "balaam",
+   "kind": "person",
+   "name": "Balaam",
+   "match": [
+    "Balaam"
+   ],
+   "faMatch": [
+    "بلعام"
+   ],
+   "short": "A foreign seer hired to curse Israel, who blessed it instead.",
+   "about": "The king of Moab paid Balaam to curse Israel, but God put a blessing in his mouth: \"a star shall come out of Jacob\". Christians link this star with the star that led the wise men to Jesus.",
+   "refs": [
+    "Numbers 24:15-17"
+   ],
+   "see": [
+    "star",
+    "jacob"
+   ]
+  },
+  {
+   "id": "manoah",
+   "kind": "person",
+   "name": "Manoah",
+   "match": [
+    "Manoah"
+   ],
+   "dr": "Manue",
+   "faMatch": [
+    "مانوح"
+   ],
+   "short": "Samson's father; an angel announced his son's birth.",
+   "about": "Manoah's wife could not have children until an angel promised a son, Samson, who would be set apart for God. The Church reads this before Christmas beside the announcement of John the Baptist's birth.",
+   "refs": [
+    "Judges 13:2-25"
+   ],
+   "see": [
+    "samson"
+   ]
+  },
+  {
+   "id": "samson",
+   "kind": "person",
+   "name": "Samson",
+   "match": [
+    "Samson"
+   ],
+   "faMatch": [
+    "شمشون"
+   ],
+   "short": "A strong judge of Israel, set apart for God from birth.",
+   "about": "Samson was a Nazirite: he never cut his hair, as a sign that he belonged to God. His great strength came from God.",
+   "refs": [
+    "Judges 13:24-25"
+   ],
+   "see": [
+    "manoah"
+   ]
+  },
+  {
+   "id": "job",
+   "kind": "person",
+   "name": "Job",
+   "match": [
+    "Job"
+   ],
+   "faMatch": [
+    "ایوب"
+   ],
+   "short": "A good man who lost everything and wrestled with why the innocent suffer.",
+   "about": "The book of Job is a long poem about suffering. Job holds on to God, argues with him honestly, and finally meets him.",
+   "refs": [
+    "Job 1:13-22",
+    "Job 38:1-11"
+   ]
+  },
+  {
+   "id": "ruth",
+   "kind": "person",
+   "name": "Ruth",
+   "match": [
+    "Ruth"
+   ],
+   "faMatch": [
+    "روت"
+   ],
+   "short": "A foreign woman who chose Israel's God and became King David's great-grandmother.",
+   "about": "Ruth, from Moab, stayed faithful to her mother-in-law Naomi: \"your people shall be my people, and your God my God.\" She married Boaz of Bethlehem and is named in Jesus' family tree.",
+   "refs": [
+    "Ruth 1:16-17",
+    "Matthew 1:5"
+   ],
+   "see": [
+    "david",
+    "bethlehem"
+   ]
+  },
+  {
+   "id": "melchizedek",
+   "kind": "person",
+   "name": "Melchizedek",
+   "match": [
+    "Melchizedek"
+   ],
+   "dr": "Melchisedech",
+   "faMatch": [
+    "ملکیصدق"
+   ],
+   "short": "A mysterious priest-king who offered bread and wine.",
+   "about": "He blessed Abraham and offered bread and wine. The Letter to the Hebrews calls Jesus \"a priest forever according to the order of Melchizedek\", and the Mass remembers him in the first Eucharistic Prayer.",
+   "refs": [
+    "Genesis 14:18-20",
+    "Hebrews 7:1-3"
+   ],
+   "ccc": "Catechism 1333, 1544",
+   "see": [
+    "priest"
+   ]
+  },
+  {
+   "id": "jesus",
+   "kind": "person",
+   "name": "Jesus",
+   "match": [],
+   "short": "The Son of God who became man; his name means \"God saves\".",
+   "about": "Jesus is the same name as Joshua (Yehoshua, \"the Lord saves\"). The angel told Joseph to give him this name \"for he will save his people from their sins\". \"Christ\" is not his surname but his title: the Anointed One, the Messiah.",
+   "refs": [
+    "Matthew 1:21",
+    "Philippians 2:5-11"
+   ],
+   "ccc": "Catechism 430-435",
+   "see": [
+    "christ",
+    "son-of-man",
+    "son-of-god",
+    "emmanuel"
+   ],
+   "tap": false
+  },
+  {
+   "id": "mary",
+   "kind": "person",
+   "name": "Mary",
+   "match": [
+    "Mary"
+   ],
+   "faMatch": [
+    "مریم"
+   ],
+   "short": "The mother of Jesus (and the name of several other women in the Gospels).",
+   "about": "Mary, a young woman of Nazareth engaged to Joseph, said yes when the angel Gabriel asked her to be the mother of God's Son. Catholics honour her as the Mother of God and our mother.\n\nThe Gospels have several Marys: Mary Magdalene, the first witness of the Resurrection; Mary of Bethany, sister of Martha and Lazarus; and Mary the wife of Clopas.",
+   "refs": [
+    "Luke 1:26-38",
+    "John 19:25-27"
+   ],
+   "ccc": "Catechism 484-507, 963-972",
+   "see": [
+    "joseph",
+    "gabriel",
+    "elizabeth",
+    "magnificat"
+   ]
+  },
+  {
+   "id": "joseph",
+   "kind": "person",
+   "name": "Joseph",
+   "match": [
+    "Joseph"
+   ],
+   "faMatch": [
+    "یوسف"
+   ],
+   "short": "Saint Joseph, Mary's husband (and, in Genesis, Jacob's son).",
+   "about": "In the Gospels, Joseph is the carpenter of Nazareth, from King David's family, engaged to Mary. When he learned she was with child, an angel told him in a dream not to be afraid. He took Mary home, named the child Jesus and protected the Holy Family. He is a patron saint of Canada.\n\nIn Genesis, a different Joseph, son of Jacob, was sold into Egypt by his brothers and later saved them from famine.",
+   "refs": [
+    "Matthew 1:18-25",
+    "Matthew 2:13-15",
+    "Genesis 45:1-15"
+   ],
+   "ccc": "Catechism 437, 497, 532",
+   "see": [
+    "mary",
+    "david"
+   ]
+  },
+  {
+   "id": "john-baptist",
+   "kind": "person",
+   "name": "John the Baptist",
+   "match": [
+    "John the Baptist"
+   ],
+   "faMatch": [
+    "یحیی تعمید‌دهنده",
+    "یحیی"
+   ],
+   "short": "Jesus' cousin, the last prophet, who prepared the way for him.",
+   "about": "John was born to Zechariah and Elizabeth in their old age. He lived in the desert, wore camel hair, ate locusts and wild honey, and baptized people in the Jordan River as a sign that they were turning back to God. He pointed to Jesus and said, \"Behold the Lamb of God.\"\n\nJesus says John is the \"Elijah who is to come\": not Elijah reborn, but the one who came \"in the spirit and power of Elijah\" to prepare the way. Herod had him beheaded. In the Gospel of John, \"John\" alone usually means the Baptist; the apostle John writes about himself as \"the disciple whom Jesus loved\".",
+   "refs": [
+    "Luke 1:13-17",
+    "Matthew 3:1-12",
+    "John 1:19-34",
+    "Matthew 11:7-15"
+   ],
+   "ccc": "Catechism 523, 717-720",
+   "see": [
+    "elijah",
+    "zechariah",
+    "elizabeth",
+    "baptism",
+    "repent"
+   ]
+  },
+  {
+   "id": "elizabeth",
+   "kind": "person",
+   "name": "Elizabeth",
+   "match": [
+    "Elizabeth"
+   ],
+   "dr": "Elizabeth",
+   "faMatch": [
+    "الیصابات"
+   ],
+   "short": "Mary's relative, mother of John the Baptist.",
+   "about": "Elizabeth was old and had no children. When she was six months pregnant, Mary came to visit; John leapt in her womb and Elizabeth cried out, \"Blessed are you among women, and blessed is the fruit of your womb!\" These words are part of the Hail Mary.",
+   "refs": [
+    "Luke 1:39-45"
+   ],
+   "see": [
+    "zechariah",
+    "john-baptist",
+    "mary"
+   ]
+  },
+  {
+   "id": "gabriel",
+   "kind": "person",
+   "name": "Gabriel",
+   "match": [
+    "Gabriel"
+   ],
+   "faMatch": [
+    "جبرائیل"
+   ],
+   "short": "The archangel who brought God's great announcements.",
+   "about": "His name means \"God is my strength\". He announced John's birth to Zechariah and Jesus' birth to Mary. His greeting, \"Hail, full of grace, the Lord is with you\", begins the Hail Mary.",
+   "refs": [
+    "Luke 1:19",
+    "Luke 1:26-38"
+   ],
+   "ccc": "Catechism 328-336",
+   "see": [
+    "angel",
+    "mary"
+   ]
+  },
+  {
+   "id": "peter",
+   "kind": "person",
+   "name": "Peter",
+   "match": [
+    "Peter",
+    "Simon Peter",
+    "Cephas"
+   ],
+   "faMatch": [
+    "پطرس",
+    "کیفا"
+   ],
+   "short": "The leader of the twelve apostles, the first Pope.",
+   "about": "Simon was a fisherman from Galilee. Jesus named him Peter (\"Rock\", Cephas in Aramaic) and said, \"on this rock I will build my Church.\" Peter denied Jesus three times, was forgiven, and led the Church until he died a martyr in Rome.",
+   "refs": [
+    "Matthew 16:13-19",
+    "John 21:15-19"
+   ],
+   "ccc": "Catechism 552-553, 881",
+   "see": [
+    "apostle"
+   ]
+  },
+  {
+   "id": "andrew",
+   "kind": "person",
+   "name": "Andrew",
+   "match": [
+    "Andrew"
+   ],
+   "faMatch": [
+    "اندریاس"
+   ],
+   "short": "Peter's brother, the first apostle Jesus called.",
+   "about": "Andrew had been a disciple of John the Baptist. He brought his brother Simon Peter to Jesus. His feast on November 30 is near the start of Advent.",
+   "refs": [
+    "John 1:35-42"
+   ],
+   "see": [
+    "peter",
+    "apostle"
+   ]
+  },
+  {
+   "id": "james",
+   "kind": "person",
+   "name": "James",
+   "match": [
+    "James"
+   ],
+   "short": "Two apostles (and a relative of Jesus) share this name, the same name as Jacob.",
+   "about": "James son of Zebedee, brother of John, was one of the three closest to Jesus and the first apostle martyred. James son of Alphaeus is another apostle. \"James the brother of the Lord\", a relative of Jesus, led the Church in Jerusalem and is linked with the Letter of James.",
+   "refs": [
+    "Mark 1:19-20",
+    "Acts 12:1-2",
+    "Galatians 1:19"
+   ],
+   "see": [
+    "apostle",
+    "brethren",
+    "jacob"
+   ]
+  },
+  {
+   "id": "john-apostle",
+   "kind": "person",
+   "name": "John the apostle",
+   "match": [],
+   "short": "One of the Twelve, \"the disciple whom Jesus loved\".",
+   "about": "A fisherman, brother of James. He stood at the foot of the cross, where Jesus gave him Mary as his mother. The Gospel of John, three letters and the book of Revelation bear his name. In the Gospels, check which John is meant: the Baptist or the apostle.",
+   "refs": [
+    "John 19:25-27",
+    "John 21:20-24"
+   ],
+   "see": [
+    "john-baptist",
+    "apostle"
+   ],
+   "tap": false
+  },
+  {
+   "id": "matthew-apostle",
+   "kind": "person",
+   "name": "Matthew",
+   "match": [],
+   "short": "A tax collector who became an apostle; the first Gospel bears his name.",
+   "about": "Jesus called Matthew (also called Levi) from his tax booth. His Gospel often shows how Jesus fulfils the Old Testament.",
+   "refs": [
+    "Matthew 9:9-13"
+   ],
+   "see": [
+    "tax-collector",
+    "apostle"
+   ],
+   "tap": false
+  },
+  {
+   "id": "thomas",
+   "kind": "person",
+   "name": "Thomas",
+   "match": [
+    "Thomas"
+   ],
+   "faMatch": [
+    "توما"
+   ],
+   "short": "The apostle who doubted, then said \"My Lord and my God!\"",
+   "about": "Thomas was absent when the risen Jesus first appeared and said he would not believe without touching the wounds. A week later he did see, and made one of the greatest professions of faith in the Bible.",
+   "refs": [
+    "John 20:24-29"
+   ],
+   "see": [
+    "apostle"
+   ]
+  },
+  {
+   "id": "judas",
+   "kind": "person",
+   "name": "Judas Iscariot",
+   "match": [
+    "Judas Iscariot",
+    "Iscariot"
+   ],
+   "faMatch": [
+    "یهودای اسخریوطی",
+    "اسخریوطی"
+   ],
+   "short": "The apostle who betrayed Jesus for thirty pieces of silver.",
+   "about": "Judas was one of the Twelve and kept the money bag. He handed Jesus over to the chief priests. Do not mix him up with Saint Jude (Judas Thaddeus), another apostle, or with Judah (Juda), son of Jacob.",
+   "refs": [
+    "Matthew 26:14-16",
+    "Matthew 27:3-5"
+   ],
+   "see": [
+    "apostle",
+    "judah"
+   ]
+  },
+  {
+   "id": "paul",
+   "kind": "person",
+   "name": "Paul",
+   "match": [
+    "Paul"
+   ],
+   "faMatch": [
+    "پولس"
+   ],
+   "short": "The persecutor who met the risen Jesus and became the great missionary apostle.",
+   "about": "Saul of Tarsus hunted Christians until Jesus appeared to him on the road to Damascus. As Paul, he carried the Gospel to the Gentiles across the Roman Empire and wrote 13 of the letters in the New Testament (Romans, Corinthians and others). He died a martyr in Rome.",
+   "refs": [
+    "Acts 9:1-19",
+    "1 Corinthians 15:3-10"
+   ],
+   "see": [
+    "gentiles",
+    "apostle"
+   ]
+  },
+  {
+   "id": "herod",
+   "kind": "person",
+   "name": "Herod",
+   "match": [
+    "Herod"
+   ],
+   "faMatch": [
+    "هیرودیس"
+   ],
+   "short": "Several kings of the same family; be careful which one.",
+   "about": "Herod the Great was king when Jesus was born; he rebuilt the Temple and ordered the killing of the baby boys of Bethlehem. His son Herod Antipas ruled Galilee in Jesus' adult life; he had John the Baptist beheaded and mocked Jesus before his death. A grandson, Herod Agrippa, killed the apostle James. They ruled under Rome.",
+   "refs": [
+    "Matthew 2:1-18",
+    "Mark 6:14-29"
+   ],
+   "see": [
+    "rome",
+    "john-baptist"
+   ]
+  },
+  {
+   "id": "pilate",
+   "kind": "person",
+   "name": "Pontius Pilate",
+   "match": [
+    "Pilate"
+   ],
+   "faMatch": [
+    "پیلاطس"
+   ],
+   "short": "The Roman governor who sentenced Jesus to death.",
+   "about": "Pilate governed Judea for Rome from AD 26 to 36. He found no crime in Jesus but gave in to the crowd. He is named in the Creed so that we remember Jesus truly lived and died at a real moment in history.",
+   "refs": [
+    "John 18:28-40",
+    "John 19:1-16"
+   ],
+   "ccc": "Catechism 595-598",
+   "see": [
+    "rome"
+   ]
+  },
+  {
+   "id": "caesar",
+   "kind": "person",
+   "name": "Caesar",
+   "match": [
+    "Caesar",
+    "Augustus"
+   ],
+   "faMatch": [
+    "قیصر",
+    "اغسطس"
+   ],
+   "short": "The title of the Roman emperor.",
+   "about": "Caesar Augustus was emperor when Jesus was born; his census brought Joseph and Mary to Bethlehem. Tiberius was emperor when Jesus preached. \"Render to Caesar what is Caesar's, and to God what is God's.\"",
+   "refs": [
+    "Luke 2:1-7",
+    "Matthew 22:15-21"
+   ],
+   "see": [
+    "rome"
+   ]
+  },
+  {
+   "id": "lazarus",
+   "kind": "person",
+   "name": "Lazarus",
+   "match": [
+    "Lazarus"
+   ],
+   "faMatch": [
+    "ایلعازر"
+   ],
+   "short": "Jesus' friend from Bethany, raised from the dead.",
+   "about": "Lazarus, brother of Martha and Mary, had been dead four days when Jesus called him out of the tomb. (Another Lazarus is the poor man in Jesus' parable of the rich man.)",
+   "refs": [
+    "John 11:1-44"
+   ],
+   "see": [
+    "bethany"
+   ]
+  },
+  {
+   "id": "nicodemus",
+   "kind": "person",
+   "name": "Nicodemus",
+   "match": [
+    "Nicodemus"
+   ],
+   "faMatch": [
+    "نیقودیموس"
+   ],
+   "short": "A Pharisee who came to Jesus by night.",
+   "about": "Jesus told him one must be \"born of water and the Spirit\", words the Church applies to Baptism. Nicodemus later helped bury Jesus.",
+   "refs": [
+    "John 3:1-17"
+   ],
+   "see": [
+    "pharisees",
+    "baptism"
+   ]
+  },
+  {
+   "id": "zacchaeus",
+   "kind": "person",
+   "name": "Zacchaeus",
+   "match": [
+    "Zacchaeus"
+   ],
+   "dr": "Zacheus",
+   "faMatch": [
+    "زکی"
+   ],
+   "short": "A rich chief tax collector who climbed a tree to see Jesus.",
+   "about": "Jesus invited himself to his house, and Zacchaeus gave half his goods to the poor and repaid four times what he had stolen.",
+   "refs": [
+    "Luke 19:1-10"
+   ],
+   "see": [
+    "tax-collector"
+   ]
+  },
+  {
+   "id": "caiaphas",
+   "kind": "person",
+   "name": "Caiaphas",
+   "match": [
+    "Caiaphas"
+   ],
+   "dr": "Caiphas",
+   "faMatch": [
+    "قیافا"
+   ],
+   "short": "The high priest who handed Jesus over to Pilate.",
+   "about": "He said it was better for one man to die for the people than for the whole nation to perish, not knowing how true it was.",
+   "refs": [
+    "John 11:49-52",
+    "Matthew 26:57-66"
+   ],
+   "see": [
+    "priest",
+    "pilate"
+   ]
+  },
+  {
+   "id": "mary-magdalene",
+   "kind": "person",
+   "name": "Mary Magdalene",
+   "match": [
+    "Mary Magdalene",
+    "Magdalene"
+   ],
+   "faMatch": [
+    "مریم مجدلیه",
+    "مجدلیه"
+   ],
+   "short": "A disciple from Magdala, the first to meet the risen Jesus.",
+   "about": "Jesus freed her from seven demons. She stayed at the cross and on Easter morning he called her by name in the garden. She was sent to tell the apostles, so she is called \"apostle to the apostles\".",
+   "refs": [
+    "John 20:11-18"
+   ],
+   "see": [
+    "mary"
+   ]
+  },
+  {
+   "id": "timothy",
+   "kind": "person",
+   "name": "Timothy",
+   "match": [
+    "Timothy"
+   ],
+   "faMatch": [
+    "تیموتاوس"
+   ],
+   "short": "Paul's young helper, later a bishop.",
+   "about": "Two of Paul's letters are written to him.",
+   "refs": [
+    "2 Timothy 1:3-7"
+   ],
+   "see": [
+    "paul"
+   ]
+  },
+  {
+   "id": "israel",
+   "kind": "group",
+   "name": "Israel",
+   "match": [
+    "Israel",
+    "Israelites"
+   ],
+   "faMatch": [
+    "اسرائیل"
+   ],
+   "short": "God's chosen people (and a name of their ancestor Jacob).",
+   "about": "\"Israel\" can mean Jacob himself, the twelve tribes descended from him, the northern kingdom after the split (about 930 BC), or the whole people of God. The Church calls herself the \"new Israel\", gathered by Jesus around twelve apostles like the twelve tribes.",
+   "refs": [
+    "Genesis 32:28",
+    "Exodus 19:3-6"
+   ],
+   "ccc": "Catechism 62-64, 877",
+   "see": [
+    "jacob",
+    "jews",
+    "covenant"
+   ]
+  },
+  {
+   "id": "jews",
+   "kind": "group",
+   "name": "Jews",
+   "match": [
+    "Jews"
+   ],
+   "faMatch": [
+    "یهودیان",
+    "یهود"
+   ],
+   "short": "The people of Israel, named after the tribe of Judah.",
+   "about": "Jesus, Mary, Joseph and all the apostles were Jews. In John's Gospel, \"the Jews\" often means the religious leaders in Jerusalem who opposed Jesus, not the Jewish people as a whole. The Church firmly rejects any blame of the Jewish people for Jesus' death.",
+   "refs": [
+    "Romans 11:1-2",
+    "Romans 11:28-29"
+   ],
+   "ccc": "Catechism 597, 839-840",
+   "see": [
+    "judah",
+    "israel"
+   ]
+  },
+  {
+   "id": "gentiles",
+   "kind": "group",
+   "name": "Gentiles (the nations)",
+   "match": [
+    "Gentiles",
+    "nations"
+   ],
+   "faMatch": [
+    "امت‌ها",
+    "امتها"
+   ],
+   "short": "Everyone who is not Jewish.",
+   "about": "The prophets promised that one day all nations would come to the God of Israel. Jesus sent his apostles to \"make disciples of all nations\", which is why the Gospel reached Rome, Persia, Canada and you.",
+   "refs": [
+    "Isaiah 2:2-4",
+    "Isaiah 60:1-6",
+    "Matthew 28:19-20"
+   ],
+   "ccc": "Catechism 528, 543",
+   "see": [
+    "paul"
+   ]
+  },
+  {
+   "id": "pharisees",
+   "kind": "group",
+   "name": "Pharisees",
+   "match": [
+    "Pharisees",
+    "Pharisee"
+   ],
+   "faMatch": [
+    "فریسیان",
+    "فریسی"
+   ],
+   "short": "A strict, respected movement of Jews devoted to keeping God's law.",
+   "about": "The Pharisees wanted every part of life to be holy and kept many traditions about the Sabbath, washing and food. Jesus agreed with much of what they believed (like the resurrection of the dead) but challenged those who kept the rules while missing mercy and love. Some Pharisees, like Nicodemus and Saint Paul, followed him.",
+   "refs": [
+    "Matthew 23:1-12",
+    "Luke 18:9-14"
+   ],
+   "ccc": "Catechism 579",
+   "see": [
+    "scribes",
+    "sadducees",
+    "law"
+   ]
+  },
+  {
+   "id": "sadducees",
+   "kind": "group",
+   "name": "Sadducees",
+   "match": [
+    "Sadducees"
+   ],
+   "faMatch": [
+    "صدوقیان"
+   ],
+   "short": "The priestly upper class in Jerusalem, who did not believe in the resurrection.",
+   "about": "They ran the Temple and worked closely with the Romans. They accepted only the five books of Moses.",
+   "refs": [
+    "Mark 12:18-27"
+   ],
+   "see": [
+    "pharisees",
+    "priest"
+   ]
+  },
+  {
+   "id": "scribes",
+   "kind": "group",
+   "name": "Scribes",
+   "match": [
+    "scribes",
+    "scribe"
+   ],
+   "faMatch": [
+    "کاتبان",
+    "کاتب"
+   ],
+   "short": "Experts in the Law of Moses: the Bible scholars of Jesus' day.",
+   "about": "People went to the scribes to know what Scripture meant. When the disciples ask why \"the scribes say Elijah must come first\", they mean the teachers who read Malachi's promise.",
+   "refs": [
+    "Mark 12:28-34"
+   ],
+   "see": [
+    "pharisees",
+    "law"
+   ]
+  },
+  {
+   "id": "chief-priests",
+   "kind": "group",
+   "name": "Chief priests and elders",
+   "match": [
+    "chief priests",
+    "ancients",
+    "elders"
+   ],
+   "dr": "ancients",
+   "faMatch": [
+    "روسای کهنه",
+    "مشایخ"
+   ],
+   "short": "The leaders in Jerusalem who ran the Temple and the council (Sanhedrin).",
+   "about": "The high priest and his circle, with the \"elders\" (older leaders of the people; the Douay-Rheims calls them \"ancients\"), formed the Sanhedrin, the council that judged Jesus.",
+   "refs": [
+    "Mark 14:53-65"
+   ],
+   "see": [
+    "priest",
+    "temple",
+    "caiaphas"
+   ]
+  },
+  {
+   "id": "tax-collector",
+   "kind": "group",
+   "name": "Tax collectors (publicans)",
+   "match": [
+    "tax collectors",
+    "tax collector",
+    "publicans",
+    "publican"
+   ],
+   "dr": "publicans",
+   "faMatch": [
+    "باجگیران",
+    "باجگیر"
+   ],
+   "short": "Jews who collected taxes for Rome, often by cheating; seen as traitors.",
+   "about": "Everyone despised them, which is why people were shocked when Jesus ate with them and called one, Matthew, to be an apostle. Old Bibles call them \"publicans\".",
+   "refs": [
+    "Luke 18:9-14",
+    "Luke 19:1-10",
+    "Matthew 9:9-13"
+   ],
+   "see": [
+    "zacchaeus",
+    "matthew-apostle"
+   ]
+  },
+  {
+   "id": "samaritans",
+   "kind": "group",
+   "name": "Samaritans",
+   "match": [
+    "Samaritans",
+    "Samaritan"
+   ],
+   "faMatch": [
+    "سامریان",
+    "سامری"
+   ],
+   "short": "A people living between Judea and Galilee, at odds with the Jews.",
+   "about": "They worshipped the God of Israel but on their own mountain, and the two peoples avoided each other. So it was startling when Jesus made a Samaritan the hero of a parable and spoke with a Samaritan woman at a well.",
+   "refs": [
+    "Luke 10:25-37",
+    "John 4:5-26"
+   ],
+   "see": [
+    "samaria"
+   ]
+  },
+  {
+   "id": "levite",
+   "kind": "group",
+   "name": "Levites",
+   "match": [
+    "Levites",
+    "Levite"
+   ],
+   "faMatch": [
+    "لاویان",
+    "لاوی"
+   ],
+   "short": "The tribe of Levi, set apart to serve in the Temple.",
+   "about": "Priests came from the family of Aaron, within the tribe of Levi; the other Levites helped with worship, music and the care of the Temple.",
+   "refs": [
+    "Numbers 3:5-10"
+   ],
+   "see": [
+    "priest",
+    "aaron"
+   ]
+  },
+  {
+   "id": "apostle",
+   "kind": "group",
+   "name": "Apostles (the Twelve)",
+   "match": [
+    "apostles",
+    "apostle",
+    "the twelve"
+   ],
+   "faMatch": [
+    "رسولان",
+    "رسول"
+   ],
+   "short": "The twelve men Jesus chose and sent out; \"apostle\" means \"one who is sent\".",
+   "about": "Jesus chose twelve, like the twelve tribes of Israel, to be with him and to be sent out to preach. The bishops of the Church are their successors. A \"disciple\" is anyone who follows Jesus and learns from him.",
+   "refs": [
+    "Mark 3:13-19",
+    "Matthew 10:1-8"
+   ],
+   "ccc": "Catechism 551, 858-862",
+   "see": [
+    "peter",
+    "disciple"
+   ]
+  },
+  {
+   "id": "disciple",
+   "kind": "group",
+   "name": "Disciples",
+   "match": [
+    "disciples",
+    "disciple"
+   ],
+   "faMatch": [
+    "شاگردان"
+   ],
+   "short": "Followers and learners of Jesus.",
+   "about": "A disciple is a student who follows a teacher and lives like him. The apostles were disciples, but so were many others, women and men. Every baptized Christian is called to be a disciple.",
+   "refs": [
+    "Luke 9:23-24"
+   ],
+   "see": [
+    "apostle"
+   ]
+  },
+  {
+   "id": "centurion",
+   "kind": "group",
+   "name": "Centurion",
+   "match": [
+    "centurion"
+   ],
+   "faMatch": [
+    "یوزباشی"
+   ],
+   "short": "A Roman army officer in charge of about 100 soldiers.",
+   "about": "A foreigner and part of the occupying army, yet the centurion in Capernaum had such faith that Jesus was amazed. His words, \"Lord, I am not worthy...\", are said at every Mass before Communion.",
+   "refs": [
+    "Matthew 8:5-13"
+   ],
+   "see": [
+    "rome",
+    "capernaum"
+   ]
+  },
+  {
+   "id": "wise-men",
+   "kind": "group",
+   "name": "The wise men (Magi)",
+   "match": [
+    "wise men",
+    "Magi",
+    "magi"
+   ],
+   "faMatch": [
+    "مجوسی",
+    "مجوسیان",
+    "مجوس"
+   ],
+   "short": "Learned star-watchers from the East who came to worship the newborn Jesus.",
+   "about": "Matthew says they came \"from the East\", probably from Persia or nearby. Their gifts of gold, frankincense and myrrh honour Jesus as king, God and the one who would die for us. The Church celebrates them at the Epiphany.",
+   "refs": [
+    "Matthew 2:1-12"
+   ],
+   "ccc": "Catechism 528",
+   "see": [
+    "star",
+    "herod"
+   ]
+  },
+  {
+   "id": "shepherds",
+   "kind": "group",
+   "name": "Shepherds",
+   "match": [
+    "shepherds"
+   ],
+   "faMatch": [
+    "شبانان"
+   ],
+   "short": "Poor, often looked-down-on workers, the first to hear of Jesus' birth.",
+   "about": "God sent the angels to the shepherds near Bethlehem first. David had been a shepherd there too, and God calls himself the shepherd of his people. Jesus says, \"I am the good shepherd.\"",
+   "refs": [
+    "Luke 2:8-20",
+    "John 10:11-16"
+   ],
+   "see": [
+    "david",
+    "bethlehem"
+   ]
+  },
+  {
+   "id": "jerusalem",
+   "kind": "place",
+   "name": "Jerusalem",
+   "match": [
+    "Jerusalem"
+   ],
+   "faMatch": [
+    "اورشلیم"
+   ],
+   "short": "The holy city, King David's capital, where the Temple stood.",
+   "about": "Jerusalem sits on hills in Judea. The Temple there was the one place of sacrifice to God. The prophets speak of the city as a woman, \"daughter Zion\", to be comforted. Jesus died and rose there, and the Church was born there at Pentecost.",
+   "refs": [
+    "Psalms 122:1-9",
+    "Isaiah 40:1-2"
+   ],
+   "see": [
+    "zion",
+    "temple",
+    "david"
+   ]
+  },
+  {
+   "id": "zion",
+   "kind": "place",
+   "name": "Zion (Sion)",
+   "match": [
+    "Zion"
+   ],
+   "dr": "Sion",
+   "faMatch": [
+    "صهیون"
+   ],
+   "short": "The hill of Jerusalem; often a poetic name for the city and God's people.",
+   "about": "\"Daughter Zion\" or \"Mount Zion\" means Jerusalem and its people as God loves them. When a reading says \"Rejoice, daughter Zion!\", it is speaking to God's people, and the Church hears it also as words to Mary and to us.",
+   "refs": [
+    "Zephaniah 3:14-18",
+    "Isaiah 2:3"
+   ],
+   "see": [
+    "jerusalem"
+   ]
+  },
+  {
+   "id": "temple",
+   "kind": "place",
+   "name": "The Temple",
+   "match": [
+    "Temple",
+    "temple"
+   ],
+   "faMatch": [
+    "هیکل"
+   ],
+   "short": "God's house in Jerusalem, the centre of Israel's worship.",
+   "about": "Solomon built the first Temple; the Babylonians destroyed it in 587 BC. It was rebuilt after the exile and enlarged by Herod. Jesus prayed and taught there, and called his own body a temple. The Romans destroyed it in AD 70. Now each church, and each Christian, is a temple of the Holy Spirit.",
+   "refs": [
+    "1 Kings 8:10-13",
+    "John 2:13-22",
+    "1 Corinthians 3:16"
+   ],
+   "ccc": "Catechism 583-586",
+   "see": [
+    "jerusalem",
+    "solomon",
+    "tabernacle"
+   ]
+  },
+  {
+   "id": "bethlehem",
+   "kind": "place",
+   "name": "Bethlehem",
+   "match": [
+    "Bethlehem"
+   ],
+   "faMatch": [
+    "بیت لحم"
+   ],
+   "short": "A small town near Jerusalem, King David's home and Jesus' birthplace.",
+   "about": "Its name means \"house of bread\", fitting for the birthplace of the one who gives himself as the Bread of Life. The prophet Micah foretold that the Messiah would come from there.",
+   "refs": [
+    "Micah 5:2",
+    "Luke 2:1-7"
+   ],
+   "see": [
+    "david",
+    "micah"
+   ]
+  },
+  {
+   "id": "nazareth",
+   "kind": "place",
+   "name": "Nazareth",
+   "match": [
+    "Nazareth"
+   ],
+   "faMatch": [
+    "ناصره"
+   ],
+   "short": "A tiny village in Galilee where Jesus grew up.",
+   "about": "So unimportant that Nathanael asked, \"Can anything good come out of Nazareth?\" There the angel came to Mary, and Jesus lived quietly for about thirty years.",
+   "refs": [
+    "Luke 1:26-27",
+    "John 1:45-46"
+   ],
+   "see": [
+    "galilee"
+   ]
+  },
+  {
+   "id": "galilee",
+   "kind": "place",
+   "name": "Galilee",
+   "match": [
+    "Galilee"
+   ],
+   "faMatch": [
+    "جلیل"
+   ],
+   "short": "The northern region around a big lake, where Jesus did most of his preaching.",
+   "about": "A region of farmers and fishermen, with many non-Jews living nearby. Most apostles came from there. The \"Sea of Galilee\" is really a large freshwater lake.",
+   "refs": [
+    "Matthew 4:12-23"
+   ],
+   "see": [
+    "nazareth",
+    "capernaum"
+   ]
+  },
+  {
+   "id": "judea",
+   "kind": "place",
+   "name": "Judea",
+   "match": [
+    "Judea",
+    "Judaea"
+   ],
+   "faMatch": [
+    "یهودیه"
+   ],
+   "short": "The southern region around Jerusalem.",
+   "about": "The land of the old tribe of Judah. In Jesus' time a Roman governor ruled it.",
+   "refs": [
+    "Luke 1:65"
+   ],
+   "see": [
+    "judah",
+    "jerusalem"
+   ]
+  },
+  {
+   "id": "samaria",
+   "kind": "place",
+   "name": "Samaria",
+   "match": [
+    "Samaria"
+   ],
+   "faMatch": [
+    "سامره"
+   ],
+   "short": "The central region between Judea and Galilee, and its old capital.",
+   "about": "Once capital of the northern kingdom of Israel. In Jesus' time it was the land of the Samaritans.",
+   "refs": [
+    "John 4:3-9"
+   ],
+   "see": [
+    "samaritans"
+   ]
+  },
+  {
+   "id": "jordan",
+   "kind": "place",
+   "name": "Jordan River",
+   "match": [
+    "Jordan"
+   ],
+   "faMatch": [
+    "اردن"
+   ],
+   "short": "The river where John baptized and where Jesus was baptized.",
+   "about": "Israel crossed the Jordan into the promised land under Joshua. Elijah was taken up near it. John baptized there, and there the Spirit came down on Jesus like a dove.",
+   "refs": [
+    "Joshua 3:14-17",
+    "Mark 1:4-11"
+   ],
+   "see": [
+    "john-baptist",
+    "baptism"
+   ]
+  },
+  {
+   "id": "egypt",
+   "kind": "place",
+   "name": "Egypt",
+   "match": [
+    "Egypt"
+   ],
+   "faMatch": [
+    "مصر"
+   ],
+   "short": "The great empire where Israel was enslaved, and later a refuge for the Holy Family.",
+   "about": "God freed his people from slavery in Egypt in the Exodus, the great rescue that the Passover remembers. Joseph and Mary fled there with the baby Jesus to escape Herod.",
+   "refs": [
+    "Exodus 12:40-42",
+    "Matthew 2:13-15"
+   ],
+   "see": [
+    "moses",
+    "pharaoh",
+    "passover"
+   ]
+  },
+  {
+   "id": "babylon",
+   "kind": "place",
+   "name": "Babylon",
+   "match": [
+    "Babylon"
+   ],
+   "faMatch": [
+    "بابل"
+   ],
+   "short": "The empire (in today's Iraq) that destroyed Jerusalem and took its people into exile.",
+   "about": "After 587 BC many Jews lived as exiles in Babylon. Many readings of Advent are words of comfort to them: God will bring you home. In the New Testament, \"Babylon\" can be a code word for Rome.",
+   "refs": [
+    "Psalms 137:1-6",
+    "Isaiah 40:1-11"
+   ],
+   "see": [
+    "exile",
+    "nebuchadnezzar",
+    "cyrus"
+   ]
+  },
+  {
+   "id": "assyria",
+   "kind": "place",
+   "name": "Assyria",
+   "match": [
+    "Assyria",
+    "Assyrians"
+   ],
+   "faMatch": [
+    "آشور"
+   ],
+   "short": "A cruel empire that destroyed the northern kingdom of Israel in 722 BC.",
+   "about": "Its capital was Nineveh, the city Jonah was sent to.",
+   "refs": [
+    "2 Kings 17:5-6"
+   ],
+   "see": [
+    "jonah"
+   ]
+  },
+  {
+   "id": "sinai",
+   "kind": "place",
+   "name": "Mount Sinai (Horeb)",
+   "match": [
+    "Sinai",
+    "Horeb"
+   ],
+   "faMatch": [
+    "سینا",
+    "حوریب"
+   ],
+   "short": "The mountain where God gave Moses the Ten Commandments.",
+   "about": "Horeb is another name for it. Elijah also met God there, in a \"still small voice\".",
+   "refs": [
+    "Exodus 19:16-20",
+    "1 Kings 19:9-13"
+   ],
+   "see": [
+    "moses",
+    "law"
+   ]
+  },
+  {
+   "id": "carmel",
+   "kind": "place",
+   "name": "Mount Carmel",
+   "match": [
+    "Carmel"
+   ],
+   "faMatch": [
+    "کرمل"
+   ],
+   "short": "A green mountain by the sea where Elijah defeated the prophets of Baal.",
+   "about": "Its name means \"garden\". The Carmelite order takes its name from it.",
+   "refs": [
+    "1 Kings 18:20-39"
+   ],
+   "see": [
+    "elijah"
+   ]
+  },
+  {
+   "id": "lebanon",
+   "kind": "place",
+   "name": "Lebanon",
+   "match": [
+    "Lebanon"
+   ],
+   "dr": "Libanus",
+   "faMatch": [
+    "لبنان"
+   ],
+   "short": "The mountain land north of Israel, famous for its cedars.",
+   "about": "In the Bible, Lebanon and its tall cedars are a picture of glory and fruitfulness.",
+   "refs": [
+    "Isaiah 35:2"
+   ]
+  },
+  {
+   "id": "capernaum",
+   "kind": "place",
+   "name": "Capernaum",
+   "match": [
+    "Capernaum"
+   ],
+   "dr": "Capharnaum",
+   "faMatch": [
+    "کفرناحوم"
+   ],
+   "short": "A fishing town on the Sea of Galilee, Jesus' base for his preaching.",
+   "about": "Peter's house was there; Jesus healed many people there, including the centurion's servant.",
+   "refs": [
+    "Mark 1:21-34"
+   ],
+   "see": [
+    "galilee",
+    "centurion"
+   ]
+  },
+  {
+   "id": "bethany",
+   "kind": "place",
+   "name": "Bethany",
+   "match": [
+    "Bethany"
+   ],
+   "dr": "Bethania",
+   "faMatch": [
+    "بیت عنیا"
+   ],
+   "short": "A village near Jerusalem, home of Martha, Mary and Lazarus.",
+   "about": "Jesus often stayed with his friends there. (John 1:28 mentions a different Bethany \"beyond the Jordan\", where John baptized.)",
+   "refs": [
+    "John 11:1-44"
+   ],
+   "see": [
+    "lazarus"
+   ]
+  },
+  {
+   "id": "emmaus",
+   "kind": "place",
+   "name": "Emmaus",
+   "match": [
+    "Emmaus"
+   ],
+   "faMatch": [
+    "عمواس"
+   ],
+   "short": "A village about 11 km from Jerusalem, where two disciples recognized the risen Jesus.",
+   "about": "On Easter Sunday Jesus walked with two sad disciples, explained the Scriptures, and was recognized \"in the breaking of the bread\". Heartward takes its journey from this story.",
+   "refs": [
+    "Luke 24:13-35"
+   ]
+  },
+  {
+   "id": "rome",
+   "kind": "place",
+   "name": "Rome",
+   "match": [
+    "Rome",
+    "Romans"
+   ],
+   "faMatch": [
+    "روم",
+    "رومیان"
+   ],
+   "short": "The capital of the empire that ruled the land of Jesus.",
+   "about": "Rome conquered Judea in 63 BC; its governors, soldiers and taxes were everywhere in Jesus' time. Peter and Paul died as martyrs in Rome, which is why the Pope is Bishop of Rome.",
+   "refs": [
+    "Acts 28:14-16"
+   ],
+   "see": [
+    "caesar",
+    "pilate"
+   ]
+  },
+  {
+   "id": "edom",
+   "kind": "place",
+   "name": "Edom",
+   "match": [
+    "Edom"
+   ],
+   "faMatch": [
+    "ادوم"
+   ],
+   "short": "A neighbouring people descended from Esau, often hostile to Israel.",
+   "about": "",
+   "refs": [
+    "Genesis 36:1"
+   ],
+   "see": [
+    "esau"
+   ]
+  },
+  {
+   "id": "moab",
+   "kind": "place",
+   "name": "Moab",
+   "match": [
+    "Moab"
+   ],
+   "faMatch": [
+    "موآب"
+   ],
+   "short": "A neighbouring kingdom east of the Dead Sea; Ruth came from there.",
+   "about": "",
+   "refs": [
+    "Ruth 1:1-4"
+   ],
+   "see": [
+    "ruth",
+    "balaam"
+   ]
+  },
+  {
+   "id": "canaan",
+   "kind": "place",
+   "name": "Canaan",
+   "match": [
+    "Canaan"
+   ],
+   "dr": "Chanaan",
+   "faMatch": [
+    "کنعان"
+   ],
+   "short": "The land God promised to Abraham, later called Israel.",
+   "about": "The Canaanites lived there before Israel. \"The promised land\" is a picture of heaven, our true home.",
+   "refs": [
+    "Genesis 12:5-7"
+   ],
+   "see": [
+    "abraham",
+    "joshua"
+   ]
+  },
+  {
+   "id": "tyre-sidon",
+   "kind": "place",
+   "name": "Tyre and Sidon",
+   "match": [
+    "Tyre",
+    "Sidon"
+   ],
+   "faMatch": [
+    "صور",
+    "صیدون"
+   ],
+   "short": "Rich port cities on the coast north of Israel (in today's Lebanon), outside the Jewish land.",
+   "about": "",
+   "refs": [
+    "Matthew 15:21-28"
+   ],
+   "see": [
+    "gentiles"
+   ]
+  },
+  {
+   "id": "nineveh",
+   "kind": "place",
+   "name": "Nineveh",
+   "match": [
+    "Nineveh"
+   ],
+   "dr": "Ninive",
+   "faMatch": [
+    "نینوا"
+   ],
+   "short": "The capital of Assyria, which repented at Jonah's preaching.",
+   "about": "",
+   "refs": [
+    "Jonah 3:1-10"
+   ],
+   "see": [
+    "jonah",
+    "assyria"
+   ]
+  },
+  {
+   "id": "wilderness",
+   "kind": "place",
+   "name": "The wilderness (desert)",
+   "match": [
+    "wilderness",
+    "desert"
+   ],
+   "dr": "desert",
+   "faMatch": [
+    "بیابان",
+    "صحرا"
+   ],
+   "short": "The dry land where God tests, purifies and meets his people.",
+   "about": "Israel spent forty years in the wilderness after Egypt; Jesus fasted forty days there; John the Baptist preached there. In the Bible the desert is a place of hunger and danger, but also of closeness to God.",
+   "refs": [
+    "Isaiah 40:3",
+    "Hosea 2:14",
+    "Mark 1:12-13"
+   ],
+   "see": [
+    "john-baptist"
+   ]
+  },
+  {
+   "id": "lord",
+   "kind": "name",
+   "name": "The LORD",
+   "match": [
+    "LORD",
+    "Lord of hosts",
+    "LORD of hosts"
+   ],
+   "faMatch": [
+    "یهوه",
+    "یهوه صبایوت"
+   ],
+   "short": "God's holy name, written \"the LORD\" in capitals.",
+   "about": "In Hebrew, God revealed his name to Moses as four letters, YHWH (\"I AM\"). Out of reverence, Jews did not say it aloud but said \"the Lord\" instead; Catholic Bibles and the Mass do the same, and the Church asks us not to pronounce the name. The Persian Bible (Old Persian Version) writes it out as یهوه; read it as \"the Lord\" (خداوند).\n\n\"Lord of hosts\" means Lord of the armies of heaven: the angels and the stars.",
+   "refs": [
+    "Exodus 3:13-15"
+   ],
+   "ccc": "Catechism 203-213, 446",
+   "see": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "christ",
+   "kind": "name",
+   "name": "Christ (Messiah)",
+   "match": [
+    "Christ",
+    "Messiah",
+    "Messias"
+   ],
+   "dr": "Messias",
+   "faMatch": [
+    "مسیح"
+   ],
+   "short": "Not a surname: a title meaning \"the Anointed One\".",
+   "about": "In Israel, kings, priests and prophets were anointed with oil when God chose them. The prophets promised one great Anointed One (Messiah in Hebrew, Christ in Greek) from David's family, who would save God's people. \"Jesus Christ\" means \"Jesus, the Messiah\". At Confirmation, Christians too are anointed.",
+   "refs": [
+    "Luke 4:16-21",
+    "Matthew 16:13-17"
+   ],
+   "ccc": "Catechism 436-440",
+   "see": [
+    "son-of-david",
+    "anoint"
+   ]
+  },
+  {
+   "id": "emmanuel",
+   "kind": "name",
+   "name": "Emmanuel",
+   "match": [
+    "Emmanuel",
+    "Immanuel"
+   ],
+   "faMatch": [
+    "عمانوئیل"
+   ],
+   "short": "A name meaning \"God with us\".",
+   "about": "Isaiah promised a child with this name as a sign to King Ahaz. Matthew says the promise came true in Jesus: God himself came to be with us. We sing \"O come, O come, Emmanuel\" in Advent.",
+   "refs": [
+    "Isaiah 7:10-14",
+    "Matthew 1:22-23"
+   ],
+   "see": [
+    "isaiah",
+    "ahaz"
+   ]
+  },
+  {
+   "id": "son-of-man",
+   "kind": "name",
+   "name": "Son of Man",
+   "match": [
+    "Son of Man",
+    "Son of man"
+   ],
+   "faMatch": [
+    "پسر انسان"
+   ],
+   "short": "The title Jesus most often used for himself.",
+   "about": "It can simply mean \"a human being\", but it points to Daniel's vision of \"one like a son of man\" who comes on the clouds and receives an everlasting kingdom from God. Jesus used it to say he is truly human and also the heavenly King who will come again, and that he must suffer first.",
+   "refs": [
+    "Daniel 7:13-14",
+    "Mark 8:31",
+    "Mark 14:61-62"
+   ],
+   "ccc": "Catechism 440",
+   "see": [
+    "daniel",
+    "christ"
+   ]
+  },
+  {
+   "id": "son-of-david",
+   "kind": "name",
+   "name": "Son of David",
+   "match": [
+    "Son of David",
+    "son of David"
+   ],
+   "faMatch": [
+    "پسر داود",
+    "پسر داودا"
+   ],
+   "short": "A title of the Messiah, the promised King from David's family.",
+   "about": "When blind men call Jesus \"Son of David\", they are saying: you are the King God promised. Joseph, Jesus' legal father, was from David's family.",
+   "refs": [
+    "2 Samuel 7:12-16",
+    "Matthew 9:27"
+   ],
+   "ccc": "Catechism 439",
+   "see": [
+    "david",
+    "christ"
+   ]
+  },
+  {
+   "id": "son-of-god",
+   "kind": "name",
+   "name": "Son of God",
+   "match": [
+    "Son of God"
+   ],
+   "faMatch": [
+    "پسر خدا"
+   ],
+   "short": "Jesus is the eternal Son of the Father, God himself.",
+   "about": "In the Old Testament, kings or the whole people could be called God's \"son\". Jesus is Son of God in a unique way: equal to the Father, \"God from God, Light from Light\", as we say in the Creed.",
+   "refs": [
+    "Matthew 3:16-17",
+    "John 1:1-14"
+   ],
+   "ccc": "Catechism 441-445",
+   "see": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "lamb-of-god",
+   "kind": "name",
+   "name": "Lamb of God",
+   "match": [
+    "Lamb of God"
+   ],
+   "faMatch": [
+    "بره خدا"
+   ],
+   "short": "John the Baptist's name for Jesus, the sacrifice that takes away sin.",
+   "about": "Lambs were sacrificed at Passover, and Isaiah spoke of the servant \"like a lamb led to the slaughter\". At Mass the priest holds up the Host and says, \"Behold the Lamb of God, behold him who takes away the sins of the world.\"",
+   "refs": [
+    "John 1:29-36",
+    "Isaiah 53:7",
+    "Exodus 12:1-13"
+   ],
+   "ccc": "Catechism 608",
+   "see": [
+    "passover",
+    "john-baptist"
+   ]
+  },
+  {
+   "id": "holy-spirit",
+   "kind": "name",
+   "name": "Holy Spirit (Holy Ghost)",
+   "match": [
+    "Holy Spirit",
+    "Holy Ghost",
+    "Spirit of the Lord",
+    "Paraclete"
+   ],
+   "dr": "Holy Ghost",
+   "faMatch": [
+    "روح‌القدس",
+    "روح القدس",
+    "روح خداوند"
+   ],
+   "short": "The third Person of the Trinity, God's own breath and love.",
+   "about": "\"Ghost\" is just an old English word for spirit: \"Holy Ghost\" in older Bibles is the Holy Spirit. Jesus calls him the Paraclete (Helper, Advocate). He overshadowed Mary, came down on Jesus at his baptism and on the apostles at Pentecost, and is given in Baptism and Confirmation.",
+   "refs": [
+    "Isaiah 11:2",
+    "Luke 1:35",
+    "John 14:16-17",
+    "Acts 2:1-4"
+   ],
+   "ccc": "Catechism 683-747",
+   "see": [
+    "pentecost",
+    "baptism"
+   ]
+  },
+  {
+   "id": "prophet",
+   "kind": "word",
+   "name": "Prophet",
+   "match": [
+    "prophet",
+    "prophets",
+    "the Law and the Prophets"
+   ],
+   "faMatch": [
+    "نبی",
+    "انبیا"
+   ],
+   "short": "Someone God sends to speak his word, not mainly a fortune-teller.",
+   "about": "Prophets like Isaiah, Jeremiah and Elijah called kings and people back to God, warned of what sin would bring, and kept hope alive with God's promises. Some of these promises point far ahead, to Jesus. \"The Law and the Prophets\" means the whole Old Testament.",
+   "refs": [
+    "Jeremiah 1:4-10",
+    "Hebrews 1:1-2"
+   ],
+   "ccc": "Catechism 64, 702",
+   "see": [
+    "isaiah",
+    "elijah",
+    "john-baptist"
+   ]
+  },
+  {
+   "id": "law",
+   "kind": "word",
+   "name": "The Law (Torah)",
+   "match": [
+    "the law",
+    "the Law",
+    "law of Moses",
+    "Law of Moses"
+   ],
+   "faMatch": [
+    "شریعت"
+   ],
+   "short": "God's teaching given through Moses; also the first five books of the Bible.",
+   "about": "The Law is not just rules: it is Israel's guide for living in covenant with God, including the Ten Commandments. Jesus said he came not to abolish the Law but to fulfil it, and summed it up in love of God and neighbour.",
+   "refs": [
+    "Exodus 20:1-17",
+    "Matthew 5:17-19",
+    "Matthew 22:34-40"
+   ],
+   "ccc": "Catechism 1961-1964",
+   "see": [
+    "moses",
+    "sinai",
+    "scribes"
+   ]
+  },
+  {
+   "id": "covenant",
+   "kind": "word",
+   "name": "Covenant",
+   "match": [
+    "covenant",
+    "testament"
+   ],
+   "dr": "testament",
+   "faMatch": [
+    "عهد",
+    "میثاق"
+   ],
+   "short": "A sacred, lasting bond between God and his people, like a family bond.",
+   "about": "A covenant is more than a contract: it makes people family. God made covenants with Noah, Abraham, Moses and David. Jesus made the \"new and eternal covenant\" in his blood at the Last Supper, words the priest says at every Mass. \"Old Testament\" and \"New Testament\" mean old and new covenant.",
+   "refs": [
+    "Genesis 17:1-8",
+    "Jeremiah 31:31-34",
+    "Luke 22:19-20"
+   ],
+   "ccc": "Catechism 56-64, 1965",
+   "see": [
+    "abraham",
+    "moses",
+    "david"
+   ]
+  },
+  {
+   "id": "day-of-the-lord",
+   "kind": "word",
+   "name": "The day of the Lord",
+   "match": [
+    "day of the Lord"
+   ],
+   "faMatch": [
+    "روز خداوند"
+   ],
+   "short": "The day God comes to judge and to set everything right.",
+   "about": "The prophets spoke of a coming \"day\" when God would act: terrible for evil, joyful for those who wait for him. Christians see it in Jesus' first coming and await its fullness at his second coming. Advent looks at both.",
+   "refs": [
+    "Malachi 4:5",
+    "Zephaniah 3:14-17",
+    "2 Peter 3:8-13"
+   ],
+   "ccc": "Catechism 524, 1038-1041",
+   "see": [
+    "second-coming"
+   ]
+  },
+  {
+   "id": "second-coming",
+   "kind": "word",
+   "name": "The coming of the Son of Man",
+   "match": [
+    "coming of the Son of Man",
+    "second coming"
+   ],
+   "short": "Jesus' return in glory at the end of time.",
+   "about": "In the first part of Advent, until December 16, the readings are mostly about Christ's second coming: \"Stay awake, for you do not know the day.\" The last part, from December 17, prepares for his first coming at Christmas.",
+   "refs": [
+    "Matthew 24:37-44",
+    "Mark 13:33-37"
+   ],
+   "ccc": "Catechism 668-682",
+   "see": [
+    "son-of-man",
+    "day-of-the-lord"
+   ]
+  },
+  {
+   "id": "kingdom",
+   "kind": "word",
+   "name": "Kingdom of God (of heaven)",
+   "match": [
+    "kingdom of God",
+    "kingdom of heaven",
+    "kingdom of heaven"
+   ],
+   "faMatch": [
+    "ملکوت خدا",
+    "ملکوت آسمان"
+   ],
+   "short": "God reigning as King, in hearts now and fully at the end.",
+   "about": "\"Kingdom of heaven\" (Matthew) and \"kingdom of God\" (Mark, Luke) mean the same: Jews often said \"heaven\" instead of \"God\" out of respect. It is not a place on a map but God's rule, which Jesus brings near and which the Church seeds on earth.",
+   "refs": [
+    "Mark 1:14-15",
+    "Matthew 13:31-33"
+   ],
+   "ccc": "Catechism 541-546"
+  },
+  {
+   "id": "repent",
+   "kind": "word",
+   "name": "Repent (do penance)",
+   "match": [
+    "repent",
+    "repentance",
+    "do penance",
+    "penance"
+   ],
+   "dr": "do penance",
+   "faMatch": [
+    "توبه"
+   ],
+   "short": "To turn around: to change your mind and heart and come back to God.",
+   "about": "The Greek word, metanoia, means a change of mind. Older Catholic Bibles translate it \"do penance\", which can sound like only doing hard things. It means turning back to God from the heart, with the actions that show it. John's \"baptism of repentance\" was a sign of this turning.",
+   "refs": [
+    "Mark 1:4",
+    "Joel 2:12-13",
+    "Luke 15:11-24"
+   ],
+   "ccc": "Catechism 1430-1433",
+   "see": [
+    "john-baptist",
+    "baptism"
+   ]
+  },
+  {
+   "id": "baptism",
+   "kind": "word",
+   "name": "Baptism",
+   "match": [
+    "baptism",
+    "baptize",
+    "baptized",
+    "baptizing"
+   ],
+   "faMatch": [
+    "تعمید"
+   ],
+   "short": "A washing with water; for Christians, the sacrament of new birth.",
+   "about": "John's baptism in the Jordan was a sign of repentance only. Christian Baptism, which Jesus gave his Church, truly washes away sin, gives the Holy Spirit and makes us children of God. This is the sacrament RCIA prepares you for at the Easter Vigil.",
+   "refs": [
+    "Matthew 3:11",
+    "Matthew 28:19",
+    "John 3:5",
+    "Romans 6:3-4"
+   ],
+   "ccc": "Catechism 1213-1216, 1262-1270",
+   "see": [
+    "john-baptist",
+    "repent",
+    "jordan"
+   ]
+  },
+  {
+   "id": "sabbath",
+   "kind": "word",
+   "name": "Sabbath",
+   "match": [
+    "sabbath",
+    "Sabbath"
+   ],
+   "faMatch": [
+    "سبت"
+   ],
+   "short": "The seventh day (Saturday), Israel's day of rest and worship.",
+   "about": "God rested on the seventh day of creation, and the Law made it holy. Christians celebrate Sunday, the day of the Resurrection, as the Lord's Day.",
+   "refs": [
+    "Exodus 20:8-11",
+    "Mark 2:23-28"
+   ],
+   "ccc": "Catechism 2168-2176"
+  },
+  {
+   "id": "passover",
+   "kind": "word",
+   "name": "Passover (Pasch)",
+   "match": [
+    "Passover",
+    "pasch",
+    "Pasch",
+    "phase"
+   ],
+   "dr": "Pasch, phase",
+   "faMatch": [
+    "فصح"
+   ],
+   "short": "The feast remembering God freeing Israel from Egypt.",
+   "about": "On that night, each family sacrificed a lamb and put its blood on the doorposts, and death \"passed over\" them. Jesus died at Passover time and gave the Eucharist at the Passover meal: he is the true Passover Lamb. Easter is called the Paschal mystery for this reason.",
+   "refs": [
+    "Exodus 12:1-14",
+    "Luke 22:7-20",
+    "1 Corinthians 5:7"
+   ],
+   "ccc": "Catechism 1340, 1363-1364",
+   "see": [
+    "lamb-of-god",
+    "egypt"
+   ]
+  },
+  {
+   "id": "pentecost",
+   "kind": "word",
+   "name": "Pentecost",
+   "match": [
+    "Pentecost"
+   ],
+   "faMatch": [
+    "پنطیکاست"
+   ],
+   "short": "A Jewish harvest feast fifty days after Passover; the day the Holy Spirit came.",
+   "about": "",
+   "refs": [
+    "Acts 2:1-13"
+   ],
+   "ccc": "Catechism 731-732",
+   "see": [
+    "holy-spirit"
+   ]
+  },
+  {
+   "id": "tabernacle",
+   "kind": "word",
+   "name": "Tabernacle (tent of meeting)",
+   "match": [
+    "tabernacle",
+    "tent of meeting"
+   ],
+   "faMatch": [
+    "خیمه اجتماع",
+    "مسکن"
+   ],
+   "short": "The tent where God dwelt among Israel in the desert.",
+   "about": "Before the Temple, God's presence rested on a holy tent. John says the Word became flesh and \"pitched his tent\" among us. In a Catholic church the tabernacle is where the Eucharist is kept.",
+   "refs": [
+    "Exodus 40:34-38",
+    "John 1:14"
+   ],
+   "ccc": "Catechism 1183, 1379",
+   "see": [
+    "temple",
+    "ark"
+   ]
+  },
+  {
+   "id": "ark",
+   "kind": "word",
+   "name": "Ark of the covenant",
+   "match": [
+    "ark of the covenant",
+    "ark of the testimony"
+   ],
+   "faMatch": [
+    "تابوت عهد",
+    "تابوت شهادت"
+   ],
+   "short": "The gold-covered chest holding the tablets of the Law, God's throne on earth.",
+   "about": "Not Noah's ark: this \"ark\" is a sacred box. David danced before it; it leapt with joy into Jerusalem. Christians call Mary the \"Ark of the New Covenant\", because she carried God himself (Luke 1:39-45 echoes 2 Samuel 6).",
+   "refs": [
+    "2 Samuel 6:1-15",
+    "Revelation 11:19"
+   ],
+   "ccc": "Catechism 2676",
+   "see": [
+    "tabernacle",
+    "mary"
+   ]
+  },
+  {
+   "id": "sacrifice",
+   "kind": "word",
+   "name": "Sacrifice (holocaust, burnt offering)",
+   "match": [
+    "sacrifice",
+    "sacrifices",
+    "holocaust",
+    "holocausts",
+    "burnt offering",
+    "burnt offerings"
+   ],
+   "dr": "holocaust",
+   "faMatch": [
+    "قربانی",
+    "قربانی سوختنی"
+   ],
+   "short": "A gift offered to God, often an animal, as worship, thanks or to make up for sin.",
+   "about": "In older Bibles, a \"holocaust\" is a sacrifice burned whole on the altar (it has nothing to do with the 20th-century genocide). All the sacrifices of the Temple point to Jesus, who offered himself once for all; the Mass makes that one sacrifice present.",
+   "refs": [
+    "Leviticus 1:1-9",
+    "Hebrews 10:5-10"
+   ],
+   "ccc": "Catechism 613-614, 1366-1367",
+   "see": [
+    "passover",
+    "priest",
+    "temple"
+   ]
+  },
+  {
+   "id": "priest",
+   "kind": "word",
+   "name": "Priest (high priest)",
+   "match": [
+    "priest",
+    "priests",
+    "high priest"
+   ],
+   "faMatch": [
+    "کاهن",
+    "کهنه",
+    "رئیس کهنه"
+   ],
+   "short": "In Israel, a man of Aaron's family who offered sacrifices in the Temple.",
+   "about": "Priests served in turns at the Temple; Zechariah was on duty when the angel came. The high priest led them all. The Letter to the Hebrews calls Jesus our great High Priest.",
+   "refs": [
+    "Luke 1:8-10",
+    "Hebrews 4:14-16"
+   ],
+   "ccc": "Catechism 1539-1545",
+   "see": [
+    "aaron",
+    "levite",
+    "temple"
+   ]
+  },
+  {
+   "id": "leper",
+   "kind": "word",
+   "name": "Leprosy, lepers",
+   "match": [
+    "leper",
+    "lepers",
+    "leprosy"
+   ],
+   "faMatch": [
+    "ابرص",
+    "برص",
+    "جذام"
+   ],
+   "short": "A skin disease that made people \"unclean\" and cut off from others.",
+   "about": "The Bible's \"leprosy\" covers several skin diseases. The sick had to live apart and could not worship. When Jesus touches and heals lepers, he brings them back into the community and to God.",
+   "refs": [
+    "Mark 1:40-45"
+   ]
+  },
+  {
+   "id": "demon",
+   "kind": "word",
+   "name": "Demons, unclean spirits",
+   "match": [
+    "demon",
+    "demons",
+    "devils",
+    "unclean spirit",
+    "unclean spirits"
+   ],
+   "dr": "devils",
+   "faMatch": [
+    "دیو",
+    "دیوها",
+    "روح پلید",
+    "ارواح پلید"
+   ],
+   "short": "Fallen angels who oppose God and harm people.",
+   "about": "Jesus freed many people from them, showing that God's kingdom is stronger than evil.",
+   "refs": [
+    "Mark 1:23-27"
+   ],
+   "ccc": "Catechism 391-395, 550",
+   "see": [
+    "satan"
+   ]
+  },
+  {
+   "id": "satan",
+   "kind": "word",
+   "name": "Satan, the devil",
+   "match": [
+    "Satan",
+    "devil",
+    "Beelzebub",
+    "Beelzebul"
+   ],
+   "faMatch": [
+    "شیطان",
+    "ابلیس",
+    "بعلزبول"
+   ],
+   "short": "The fallen angel, \"the accuser\", enemy of God and of us.",
+   "about": "Satan means \"adversary\". He tempted Jesus in the desert and failed. He is real but not God's equal: Jesus has already defeated him by the cross.",
+   "refs": [
+    "Matthew 4:1-11",
+    "1 Peter 5:8-9"
+   ],
+   "ccc": "Catechism 391-395, 2851-2852",
+   "see": [
+    "demon"
+   ]
+  },
+  {
+   "id": "angel",
+   "kind": "word",
+   "name": "Angel",
+   "match": [
+    "angel",
+    "angels",
+    "angel of the Lord"
+   ],
+   "faMatch": [
+    "فرشته",
+    "فرشتگان",
+    "فرشته خداوند"
+   ],
+   "short": "A spiritual being created by God, whose name means \"messenger\".",
+   "about": "Angels worship God and carry his messages. \"Messenger\" and \"angel\" are the same word in Greek, so when old Bibles say \"I send my angel before thy face\" it means a messenger, here John the Baptist.",
+   "refs": [
+    "Luke 1:26-28",
+    "Matthew 11:10"
+   ],
+   "ccc": "Catechism 328-336",
+   "see": [
+    "gabriel"
+   ]
+  },
+  {
+   "id": "amen",
+   "kind": "word",
+   "name": "Amen (\"Amen I say to you\")",
+   "match": [
+    "Amen",
+    "Verily",
+    "Truly I tell you",
+    "truly I tell you"
+   ],
+   "faMatch": [
+    "آمین",
+    "هر آینه"
+   ],
+   "short": "A Hebrew word meaning \"so it is\" or \"truly\".",
+   "about": "We say it at the end of prayers to make them our own. When Jesus begins \"Amen, I say to you\" (or \"Truly I tell you\"), he is stressing something very important, on his own authority.",
+   "refs": [
+    "John 3:3-5"
+   ],
+   "ccc": "Catechism 1061-1065"
+  },
+  {
+   "id": "hosanna",
+   "kind": "word",
+   "name": "Hosanna",
+   "match": [
+    "Hosanna"
+   ],
+   "faMatch": [
+    "هوشیعانا"
+   ],
+   "short": "A Hebrew cry: \"Save us, please!\", which became a shout of praise.",
+   "about": "The crowds shouted it on Palm Sunday, and we sing it at every Mass in the Holy, Holy.",
+   "refs": [
+    "Matthew 21:9"
+   ]
+  },
+  {
+   "id": "alleluia",
+   "kind": "word",
+   "name": "Alleluia",
+   "match": [
+    "Alleluia",
+    "Hallelujah"
+   ],
+   "faMatch": [
+    "هللویاه"
+   ],
+   "short": "A Hebrew shout: \"Praise the Lord!\"",
+   "about": "It is sung before the Gospel at Mass, except during Lent.",
+   "refs": [
+    "Psalms 150:1-6"
+   ]
+  },
+  {
+   "id": "rabbi",
+   "kind": "word",
+   "name": "Rabbi",
+   "match": [
+    "Rabbi",
+    "Rabboni",
+    "Master"
+   ],
+   "faMatch": [
+    "ربی",
+    "ربونی",
+    "استاد"
+   ],
+   "short": "Hebrew for \"my teacher\".",
+   "about": "People called Jesus Rabbi because he taught like the great teachers of the Law. Old Bibles often put \"Master\".",
+   "refs": [
+    "John 1:38",
+    "John 20:16"
+   ],
+   "see": [
+    "disciple"
+   ]
+  },
+  {
+   "id": "gospel",
+   "kind": "word",
+   "name": "Gospel",
+   "match": [
+    "gospel",
+    "Gospel",
+    "good tidings",
+    "good news"
+   ],
+   "faMatch": [
+    "انجیل",
+    "بشارت",
+    "مژده"
+   ],
+   "short": "The \"good news\" of Jesus; also the four books that tell his life.",
+   "about": "The Gospels of Matthew, Mark, Luke and John are the heart of the Bible. At Mass we stand for the Gospel because Christ himself speaks.",
+   "refs": [
+    "Mark 1:1",
+    "Mark 1:14-15"
+   ],
+   "ccc": "Catechism 124-127"
+  },
+  {
+   "id": "parable",
+   "kind": "word",
+   "name": "Parable",
+   "match": [
+    "parable",
+    "parables"
+   ],
+   "faMatch": [
+    "مثل"
+   ],
+   "short": "A short story Jesus told to teach about God's kingdom.",
+   "about": "Parables use everyday things (seeds, sheep, coins, banquets) and often end with a surprise that makes you think. They are not just nice stories: they invite a decision.",
+   "refs": [
+    "Matthew 13:1-9",
+    "Luke 15:1-7"
+   ],
+   "ccc": "Catechism 546",
+   "see": [
+    "kingdom"
+   ]
+  },
+  {
+   "id": "grace",
+   "kind": "word",
+   "name": "Grace (full of grace)",
+   "match": [
+    "grace",
+    "full of grace"
+   ],
+   "faMatch": [
+    "فیض",
+    "نعمت",
+    "پر از فیض"
+   ],
+   "short": "God's free gift of his own life and favour.",
+   "about": "Grace is not earned. \"Full of grace\" means Mary was filled with God's life from the very first moment, which is what the Immaculate Conception celebrates.",
+   "refs": [
+    "Luke 1:28",
+    "Ephesians 2:8-9"
+   ],
+   "ccc": "Catechism 1996-2005",
+   "see": [
+    "mary"
+   ]
+  },
+  {
+   "id": "righteous",
+   "kind": "word",
+   "name": "Righteous, justice",
+   "match": [
+    "righteous",
+    "righteousness",
+    "justice",
+    "just man"
+   ],
+   "dr": "just, justice",
+   "faMatch": [
+    "عادل",
+    "عدالت",
+    "مرد صالح"
+   ],
+   "short": "Being in right relationship with God and others.",
+   "about": "Bible \"justice\" or \"righteousness\" means more than courts: it is living rightly before God. Old Bibles call Joseph \"a just man\", meaning good and faithful. A \"righteous Branch\" is a king who will rule rightly.",
+   "refs": [
+    "Matthew 1:19",
+    "Jeremiah 33:15"
+   ],
+   "see": [
+    "joseph"
+   ]
+  },
+  {
+   "id": "glory",
+   "kind": "word",
+   "name": "Glory",
+   "match": [
+    "glory"
+   ],
+   "faMatch": [
+    "جلال"
+   ],
+   "short": "God's visible greatness, his \"weight\" and brightness.",
+   "about": "In the desert God's glory filled the tent as a cloud; at Christmas \"the glory of the Lord shone around\" the shepherds. In Jesus we see God's glory with a human face.",
+   "refs": [
+    "Exodus 40:34-35",
+    "Luke 2:9",
+    "John 1:14"
+   ]
+  },
+  {
+   "id": "anoint",
+   "kind": "word",
+   "name": "Anoint, anointed",
+   "match": [
+    "anoint",
+    "anointed"
+   ],
+   "faMatch": [
+    "مسح"
+   ],
+   "short": "To pour holy oil on someone as a sign that God chooses and strengthens them.",
+   "about": "Kings, priests and prophets were anointed. The Messiah is \"the Anointed One\". In the Church, oil is used in Baptism, Confirmation, Holy Orders and the Anointing of the Sick.",
+   "refs": [
+    "1 Samuel 16:13",
+    "Isaiah 61:1",
+    "Luke 4:18"
+   ],
+   "ccc": "Catechism 695, 1293-1296",
+   "see": [
+    "christ"
+   ]
+  },
+  {
+   "id": "shoot",
+   "kind": "word",
+   "name": "Shoot, branch, root of Jesse",
+   "match": [
+    "shoot",
+    "Branch",
+    "branch",
+    "root of Jesse",
+    "rod out of the root of Jesse",
+    "stump of Jesse"
+   ],
+   "dr": "rod, flower",
+   "faMatch": [
+    "نهال",
+    "شاخه"
+   ],
+   "short": "A picture of the Messiah as new growth from David's cut-down family tree.",
+   "about": "After the kings of David's line lost their throne, the family looked like a dead stump. Isaiah and Jeremiah promised that a new shoot would grow from it: a king full of God's Spirit. Christians see this shoot in Jesus. The Douay-Rheims says \"a rod... and a flower\".",
+   "refs": [
+    "Isaiah 11:1-10",
+    "Jeremiah 23:5-6",
+    "Jeremiah 33:14-16"
+   ],
+   "see": [
+    "jesse",
+    "david",
+    "christ"
+   ]
+  },
+  {
+   "id": "star",
+   "kind": "word",
+   "name": "The star",
+   "match": [
+    "star"
+   ],
+   "faMatch": [
+    "ستاره"
+   ],
+   "short": "A sign of a coming king, which led the wise men to Jesus.",
+   "about": "Balaam foresaw \"a star out of Jacob\", a royal sign. The wise men followed a star to Bethlehem. Jesus calls himself \"the bright morning star\".",
+   "refs": [
+    "Numbers 24:17",
+    "Matthew 2:1-10",
+    "Revelation 22:16"
+   ],
+   "see": [
+    "balaam",
+    "wise-men"
+   ]
+  },
+  {
+   "id": "exile",
+   "kind": "word",
+   "name": "The exile",
+   "match": [
+    "exile",
+    "captivity"
+   ],
+   "dr": "captivity",
+   "faMatch": [
+    "اسیری",
+    "جلای وطن"
+   ],
+   "short": "The time (587 to 538 BC) when the people of Judah were taken away to Babylon.",
+   "about": "Losing their land, king and Temple was the great disaster of Israel's history. Prophets like Jeremiah, Ezekiel and the second part of Isaiah explained it as the result of unfaithfulness and promised a return. Many Advent readings speak to these exiles: \"Comfort, comfort my people.\"",
+   "refs": [
+    "Psalms 137:1-6",
+    "Isaiah 40:1-2",
+    "Jeremiah 29:10-14"
+   ],
+   "see": [
+    "babylon",
+    "cyrus"
+   ]
+  },
+  {
+   "id": "remnant",
+   "kind": "word",
+   "name": "Remnant",
+   "match": [
+    "remnant"
+   ],
+   "faMatch": [
+    "بقیه"
+   ],
+   "short": "The small faithful group God keeps when most turn away.",
+   "about": "The prophets promised that even after disaster, a \"remnant\" would stay faithful and be the seed of a new people.",
+   "refs": [
+    "Zephaniah 3:12-13",
+    "Isaiah 10:20-22"
+   ]
+  },
+  {
+   "id": "virgin",
+   "kind": "word",
+   "name": "Virgin",
+   "match": [
+    "virgin"
+   ],
+   "faMatch": [
+    "باکره"
+   ],
+   "short": "A young woman who has not had relations with a man.",
+   "about": "Isaiah 7:14 says \"the virgin (or young woman) shall conceive\". Matthew reads it in the Greek Bible as \"virgin\" and sees it fulfilled in Mary, who conceived Jesus by the Holy Spirit and remained a virgin.",
+   "refs": [
+    "Isaiah 7:14",
+    "Matthew 1:18-23",
+    "Luke 1:34-35"
+   ],
+   "ccc": "Catechism 496-507",
+   "see": [
+    "mary",
+    "emmanuel"
+   ]
+  },
+  {
+   "id": "magnificat",
+   "kind": "word",
+   "name": "Magnificat",
+   "match": [
+    "magnify",
+    "magnifies",
+    "doth magnify"
+   ],
+   "faMatch": [
+    "تمجید"
+   ],
+   "short": "Mary's song of praise: \"My soul magnifies the Lord.\"",
+   "about": "\"Magnify\" means to make great, to praise. The Church sings Mary's song every evening at Vespers.",
+   "refs": [
+    "Luke 1:46-55"
+   ],
+   "ccc": "Catechism 2619, 2675",
+   "see": [
+    "mary",
+    "hannah"
+   ]
+  },
+  {
+   "id": "handmaid",
+   "kind": "word",
+   "name": "Handmaid (servant)",
+   "match": [
+    "handmaid",
+    "servant of the Lord"
+   ],
+   "faMatch": [
+    "کنیز"
+   ],
+   "short": "A female servant.",
+   "about": "Mary calls herself \"the handmaid of the Lord\": she freely puts herself at God's service.",
+   "refs": [
+    "Luke 1:38"
+   ],
+   "see": [
+    "mary"
+   ]
+  },
+  {
+   "id": "brethren",
+   "kind": "word",
+   "name": "Brethren, \"brothers of Jesus\"",
+   "match": [
+    "brethren",
+    "brothers"
+   ],
+   "dr": "brethren",
+   "faMatch": [
+    "برادران"
+   ],
+   "short": "An old word for brothers, which in the Bible also means cousins, relatives or fellow believers.",
+   "about": "Hebrew and Aramaic had no word for \"cousin\", so relatives were called brothers. Catholics believe Mary remained a virgin: the \"brothers of Jesus\" are relatives (James and Joses, for example, are sons of another Mary). Paul calls all Christians \"brethren\".",
+   "refs": [
+    "Mark 6:3",
+    "Matthew 27:56"
+   ],
+   "ccc": "Catechism 500",
+   "see": [
+    "james",
+    "mary"
+   ]
+  },
+  {
+   "id": "begot",
+   "kind": "word",
+   "name": "Begot (begat)",
+   "match": [
+    "begot",
+    "begat",
+    "was the father of"
+   ],
+   "dr": "begot",
+   "faMatch": [
+    "آورد"
+   ],
+   "short": "Old English for \"fathered\", \"was the father of\".",
+   "about": "\"Abraham begot Isaac\" means Abraham was Isaac's father. Jesus' family tree in Matthew uses this word again and again, then changes at Joseph: \"Joseph the husband of Mary, of whom was born Jesus.\" Jesus had no human father.",
+   "refs": [
+    "Matthew 1:1-17"
+   ]
+  },
+  {
+   "id": "thee-thou",
+   "kind": "word",
+   "name": "Thee, thou, ye, saith",
+   "match": [
+    "thee",
+    "thou",
+    "thy",
+    "thine",
+    "ye",
+    "saith",
+    "hath",
+    "doth"
+   ],
+   "dr": "thee, thou, ye, saith",
+   "short": "Old English words used in the Douay-Rheims Bible.",
+   "about": "Thou and thee = you (one person); thy and thine = your; ye = you (many people); saith = says; hath = has; doth = does. They sound formal, but in their day they were the ordinary, close way to speak to one person.",
+   "tap": false
+  },
+  {
+   "id": "behold",
+   "kind": "word",
+   "name": "Behold, lo",
+   "match": [
+    "Behold",
+    "behold",
+    "Lo"
+   ],
+   "faMatch": [
+    "اینک"
+   ],
+   "short": "\"Look!\" or \"Here is...\": a word that says: pay attention.",
+   "about": "",
+   "tap": false
+  },
+  {
+   "id": "generation",
+   "kind": "word",
+   "name": "This generation",
+   "match": [
+    "this generation",
+    "brood of vipers",
+    "generation of vipers"
+   ],
+   "faMatch": [
+    "این طایفه",
+    "افعی‌زادگان"
+   ],
+   "short": "The people of Jesus' own time, especially those who refused to listen.",
+   "about": "John and Jesus spoke strongly (\"brood of vipers\") to wake up people who felt safe in their religion without changing their lives.",
+   "refs": [
+    "Matthew 3:7-10",
+    "Matthew 11:16-19"
+   ],
+   "see": [
+    "pharisees"
+   ]
+  },
+  {
+   "id": "fruit",
+   "kind": "word",
+   "name": "Fruit, harvest",
+   "match": [
+    "bear fruit",
+    "good fruit",
+    "harvest"
+   ],
+   "faMatch": [
+    "ثمر",
+    "میوه",
+    "حصاد"
+   ],
+   "short": "Pictures for the good actions a changed heart produces, and for God gathering his people.",
+   "about": "John says, \"Bear fruit worthy of repentance\": show your new heart in deeds. \"The harvest is plentiful\" means many people are ready for God.",
+   "refs": [
+    "Matthew 3:8-10",
+    "Galatians 5:22-23",
+    "Matthew 9:37-38"
+   ],
+   "see": [
+    "repent"
+   ]
+  },
+  {
+   "id": "yoke",
+   "kind": "word",
+   "name": "Yoke",
+   "match": [
+    "yoke"
+   ],
+   "faMatch": [
+    "یوغ"
+   ],
+   "short": "A wooden bar joining two oxen to pull together.",
+   "about": "Teachers spoke of their teaching as a \"yoke\". Jesus says his yoke is easy: following him is like walking beside a friend who carries the weight with you.",
+   "refs": [
+    "Matthew 11:28-30"
+   ]
+  },
+  {
+   "id": "bridegroom",
+   "kind": "word",
+   "name": "Bridegroom, wedding feast",
+   "match": [
+    "bridegroom",
+    "wedding feast",
+    "marriage feast",
+    "banquet"
+   ],
+   "faMatch": [
+    "داماد",
+    "عروسی",
+    "ضیافت"
+   ],
+   "short": "A picture of God's love for his people and of heaven's joy.",
+   "about": "The prophets compare God to a husband and his people to a bride. Jesus calls himself the bridegroom, and heaven is pictured as a great wedding feast. Isaiah's feast \"of rich food\" on the mountain is the same hope.",
+   "refs": [
+    "Isaiah 25:6-9",
+    "Isaiah 62:4-5",
+    "Matthew 22:1-14"
+   ]
+  },
+  {
+   "id": "lectionary",
+   "kind": "word",
+   "name": "Lectionary",
+   "match": [],
+   "short": "The book of readings used at Mass.",
+   "about": "Sunday readings follow a three-year cycle (Years A, B and C, mainly with Matthew, Mark and Luke); weekdays follow a two-year cycle for the first reading. In Canada, the Lectionary uses the NRSV translation. In 2026-2027 we are in Year B.",
+   "ccc": "Catechism 1154",
+   "tap": false
+  }
+ ]
+}

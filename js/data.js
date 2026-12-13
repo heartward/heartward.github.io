@@ -40,7 +40,21 @@ export async function loadData() {
   data.parish = parish || {};
   data.bibleEn = base[FILES.indexOf('bible')]; // English study titles stay searchable in Persian
   data.passagesFa = passagesFa; // study passages from the Old Persian Version
+  // Bible names and words, and reading explainers: the Persian files have the same shape, keyed by id.
+  const [words, explain, wordsFa, explainFa] = await Promise.all(['words', 'explain'].map(f => get('content/en/' + f + '.json').catch(() => null))
+    .concat(['words', 'explain'].map(f => lang === 'fa' ? get('content/fa/' + f + '.json').catch(() => null) : null)));
+  if (words && wordsFa) words.entries = words.entries.map(e => Object.assign({}, e, (wordsFa.entries || {})[e.id]));
+  data.words = words && wordsFa ? Object.assign({}, words, { intro: wordsFa.intro || words.intro, kinds: Object.assign({}, words.kinds, wordsFa.kinds) }) : words;
+  data.explain = explain && explainFa ? merge(explain, explainFa) : explain;
   return data;
+}
+
+// Lay a translation of the same shape over the English: objects by key, lists by position, ids and refs kept.
+function merge(en, tr) {
+  if (tr == null) return en;
+  if (Array.isArray(en)) return en.map((v, i) => merge(v, Array.isArray(tr) ? tr[i] : undefined));
+  if (en && typeof en === 'object') { const o = {}; for (const k of Object.keys(en)) o[k] = ['id', 'ref', 'read', 'v', 'names', 'see', 'kind'].includes(k) ? en[k] : merge(en[k], tr[k]); return o; }
+  return typeof tr === 'string' && tr ? tr : en;
 }
 
 // A parish can reorder or hide sessions by listing ids in content/parish.json ("order": [...]).

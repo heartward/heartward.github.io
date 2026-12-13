@@ -5,6 +5,8 @@ import { icon } from '../icons.js';
 import { esc, t, toast, back, head, fmtDate, parseISO, safeUrl } from '../ui.js';
 import { listenButton, bindListen, sentences, speak, stop as stopSpeech, canSpeak } from '../speech.js';
 import { riteDates } from './extras.js';
+import { adventMass } from './season.js';
+import { explainCard, bindExplain, guideHtml } from '../explain.js';
 
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
 const M = () => data.more;
@@ -56,14 +58,21 @@ export function intentions() {
 
 // ---------- Today's readings ----------
 export function readings() {
-  const d = new Date(), R = M().readings;
+  const d = new Date(), R = M().readings, mass = adventMass(d);
   const thought = R.thoughts[dayOfYear(d) % R.thoughts.length];
-  const html = back('#/', t('Today')) + head(t('Mass readings'), fmtDate(d), R.intro) +
+  let html = back('#/', t('Today')) + head(t('Mass readings'), fmtDate(d), R.intro) +
     '<section class="card"><a class="btn block" href="' + esc(safeUrl(readingsUrl(d))) + '" target="_blank" rel="noopener">' + icon('book') + esc(t('Open today\'s readings')) + icon('external') + '</a>' +
-    '<p class="small muted" style="margin:10px 0 0">' + esc(t('Opens the readings from the Canadian Lectionary on Living with Christ (needs internet). They are the readings you hear at Mass in Canada.')) + '</p></section>' +
-    '<section class="card reflection-card"><div class="eyebrow">' + esc(t('A thought for today')) + '</div><p style="margin:6px 0 0;font-family:var(--serif);font-size:1.1rem">' + esc(thought) + '</p></section>' +
+    '<p class="small muted" style="margin:10px 0 0">' + esc(t('Opens the readings from the Canadian Lectionary on Living with Christ (needs internet). They are the readings you hear at Mass in Canada.')) + '</p></section>';
+  if (mass) {
+    html += '<div class="section-title"><h2>' + esc(mass.feast ? t('Today\'s readings explained: the Immaculate Conception') : t('Today\'s readings, explained simply')) + '</h2></div>' +
+      '<p class="small muted" style="margin:-4px 2px 10px">' + esc(t('Read this before or after the readings. Tap "Explain it simply" for who is who, a hard line explained, and why it matters. In any Bible text in the app, tap an underlined name to see who it is.')) + '</p>' +
+      mass.ids.map(id => explainCard(id)).join('');
+  }
+  html += '<section class="card reflection-card"><div class="eyebrow">' + esc(t('A thought for today')) + '</div><p style="margin:6px 0 0;font-family:var(--serif);font-size:1.1rem">' + esc(thought) + '</p></section>' +
+    '<div class="section-title"><h2>' + esc(t('How to read the readings')) + '</h2></div>' + guideHtml(!mass) +
+    '<a class="card row" href="#/bible-words"><span class="lead">' + icon('list') + '</span><span class="grow"><span class="title">' + esc(t('Bible names and words')) + '</span><span class="sub">' + esc(t('Who is Elijah? What is a Pharisee? Old names like Elias and Isaias')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>' +
     '<a class="card row" href="#/examen"><span class="lead">' + icon('moon') + '</span><span class="grow"><span class="title">' + esc(t('Evening Examen')) + '</span><span class="sub">' + esc(t('Look back on the day with God tonight')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
-  return { html, title: t('Today\'s readings') };
+  return { html, title: t('Today\'s readings'), bind: bindExplain };
 }
 
 // ---------- Evening Examen ----------
