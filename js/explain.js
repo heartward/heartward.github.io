@@ -48,6 +48,7 @@ function matcher(fa) {
     // The Douay-Rheims spellings (Elias, Isaias, Holy Ghost) are matched too, when they are names.
     const dr = !fa && e.dr ? e.dr.split(/,\s*/).filter(x => /^[A-Z]/.test(x)) : [];
     (fa ? e.faMatch || [] : (e.match || []).concat(dr)).forEach(a => {
+      if (map.has(a) && dr.includes(a)) return; // an old spelling never takes a name another entry lists
       map.set(a, e.id);
       // A lower-case word may also start a sentence.
       if (!fa && /^[a-z]/.test(a)) map.set(a[0].toUpperCase() + a.slice(1), e.id);
@@ -172,7 +173,7 @@ export function explainCard(id, opts = {}) {
   });
   body += '<div class="ex-part"><h4>' + icon('heart') + esc(t('Why it matters')) + '</h4><p>' + esc(r.why) + '</p>' + (r.ccc ? '<p class="small" style="margin:6px 0 0">' + esc(t('To go deeper')) + ': ' + esc(r.ccc) + '</p>' : '') + '</div>';
   if (r.see && r.see.length) body += '<div class="ex-part"><h4>' + icon('link') + esc(t('Read it with')) + '</h4><div class="ref-chips">' + r.see.map(refLink).join('') + '</div></div>';
-  const top = '<div class="eyebrow">' + esc(kind) + ' · <span class="keep-ref">' + esc(refShow(r.ref)) + '</span></div><h3>' + esc(r.title) + '</h3><p class="ex-gist">' + esc(r.gist) + '</p>';
+  const top = '<div class="eyebrow">' + (r.at ? esc(t(r.at)) + ' · ' : '') + esc(kind) + ' · <span class="keep-ref">' + esc(refShow(r.ref)) + '</span></div><h3>' + esc(r.title) + '</h3><p class="ex-gist">' + esc(r.gist) + '</p>';
   const read = r.read && readHref(r.read) && opts.readLink !== false ? '<a class="btn ghost sm" href="' + readHref(r.read) + '">' + icon('book') + esc(t('Read it in the app')) + '</a>' : '';
   if (opts.open) return '<section class="card explain">' + top + body + (read ? '<div class="btn-row" style="margin:8px 0 0">' + read + '</div>' : '') + '</section>';
   return '<section class="card explain">' + top + '<details class="ex-more"><summary>' + esc(t('Explain it simply')) + icon('chevron') + '</summary>' + body + '</details>' + (read ? '<div class="btn-row" style="margin:8px 0 0">' + read + '</div>' : '') + '</section>';

@@ -5,7 +5,7 @@ import { icon } from '../icons.js';
 import { esc, t, toast, back, head, fmtDate, parseISO, safeUrl } from '../ui.js';
 import { listenButton, bindListen, sentences, speak, stop as stopSpeech, canSpeak } from '../speech.js';
 import { riteDates } from './extras.js';
-import { adventMass } from './season.js';
+import { adventMass, christmasMass, massDayName } from './season.js';
 import { explainCard, bindExplain, guideHtml } from '../explain.js';
 
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
@@ -58,13 +58,14 @@ export function intentions() {
 
 // ---------- Today's readings ----------
 export function readings() {
-  const d = new Date(), R = M().readings, mass = adventMass(d);
+  const d = new Date(), R = M().readings, mass = adventMass(d) || christmasMass(d), feast = massDayName(mass);
   const thought = R.thoughts[dayOfYear(d) % R.thoughts.length];
   let html = back('#/', t('Today')) + head(t('Mass readings'), fmtDate(d), R.intro) +
     '<section class="card"><a class="btn block" href="' + esc(safeUrl(readingsUrl(d))) + '" target="_blank" rel="noopener">' + icon('book') + esc(t('Open today\'s readings')) + icon('external') + '</a>' +
     '<p class="small muted" style="margin:10px 0 0">' + esc(t('Opens the readings from the Canadian Lectionary on Living with Christ (needs internet). They are the readings you hear at Mass in Canada.')) + '</p></section>';
   if (mass) {
     html += '<div class="section-title"><h2>' + esc(mass.feast ? t('Today\'s readings explained: the Immaculate Conception') : t('Today\'s readings, explained simply')) + '</h2></div>' +
+      (feast ? '<p class="eyebrow" style="margin:-2px 2px 8px">' + esc(feast) + '</p>' : '') +
       '<p class="small muted" style="margin:-4px 2px 10px">' + esc(t('Read this before or after the readings. Tap "Explain it simply" for who is who, a hard line explained, and why it matters. In any Bible text in the app, tap an underlined name to see who it is.')) + '</p>' +
       mass.ids.map(id => explainCard(id)).join('');
   }
