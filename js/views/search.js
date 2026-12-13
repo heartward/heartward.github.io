@@ -21,6 +21,7 @@ function index() {
   data.reason.topics.forEach(x => add('Faith and reason', 'question', '#/reason/' + x.id, x.q, x.short, [...x.steps, ...x.objections.flatMap(o => [o.o, o.r]), x.think].join(' ')));
   data.faq.forEach(f => add('Questions', 'question', '#/questions', f.q, f.a, ''));
   data.glossary.forEach(g => add('Words', 'list', '#/glossary', g.term, g.def, ''));
+  ((data.words || {}).entries || []).forEach(w => add('Words', 'people', '#/bible-words', w.name + (w.dr ? ' (' + w.dr + ')' : ''), w.short, [w.about, (w.match || []).join(' '), (w.faMatch || []).join(' ')].join(' ')));
   data.saints.saints.forEach(s => add('Saints', 'star', '#/saint/' + s.id, s.name, t('Patron of') + ' ' + s.patron, s.story + ' ' + s.tags.join(' ')));
   const g = data.guides;
   g.mass.parts.forEach(p => add('Guides', 'church', '#/mass', p.name, g.mass.title, p.about));

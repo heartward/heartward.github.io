@@ -9,6 +9,7 @@ import { moveable } from '../liturgy.js';
 import { readingsUrl } from './week.js';
 import { passage, nrsvUrl } from './bible.js';
 import { listenButton, bindListen, sentences } from '../speech.js';
+import { massReadings, reading, explainCard, bindExplain } from '../explain.js';
 
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
 const A = () => data.advent || { days: {}, antiphons: [], wreath: { candles: [] }, keep: [], feasts: {} };
@@ -50,6 +51,23 @@ function feastOn(d) {
   if (k === '12-08' && d.getDay() === 0) return null;
   if (k === '12-09' && d.getDay() === 1) return f['12-08'] ? Object.assign({ moved: true }, f['12-08']) : f[k] || null;
   return f[k] || null;
+}
+
+// The Mass readings of a day of Advent, as explainer ids (content/en/explain.json). The Immaculate Conception
+// (December 8, or Monday 9 when the 8th is a Sunday) has its own readings, and so does the Fourth Sunday.
+export function adventMass(now = new Date()) {
+  const info = adventInfo(now);
+  if (!info || info.phase !== 'advent') return null;
+  const d = info.date, k = md(d), wd = d.getDay();
+  const key = (k === '12-08' && wd !== 0) || (k === '12-09' && wd === 1) ? '12-08' : info.week === 4 && wd === 0 ? 'sun4' : info.key;
+  const ids = massReadings('advent', key, info.cycle);
+  return ids && ids.length ? { ids, key, cycle: info.cycle, sunday: wd === 0, feast: key === '12-08' } : null;
+}
+// The explainer for the passage a day's step reads: the reading of that day's Mass from the same book and chapter.
+function stepReading(key, cycle, refEn) {
+  const ids = massReadings('advent', key, cycle) || [], m = /^(.+?)\s+(\d+)/.exec(refEn || '');
+  if (!m) return null;
+  return ids.find(id => { const r = reading(id), n = r && /^(.+?)\s+(\d+)/.exec(r.read || r.ref); return n && n[1] === m[1] && n[2] === m[2]; }) || null;
 }
 
 const yearKey = y => 'advent-' + y;
@@ -184,6 +202,8 @@ export function day(key, yStr) {
   html += step('book', t('Read'), '<p class="small muted" style="margin:0 0 6px"><strong>' + esc(refShow(ref)) + '</strong>' + (e.refs ? ' · ' + esc(t('Sunday Gospel, Year')) + ' ' + cyc : '') + '</p>' +
     '<div id="aread"><p class="muted">' + esc(t('Opening…')) + '</p></div>' +
     '<div class="btn-row" style="margin:10px 0 0">' + listenButton('alisten', t('Listen'), 'soft sm') + ext(nrsvUrl(refEn), t('Read in the NRSV')) + '</div>');
+  const main = stepReading(key, cyc, refEn);
+  if (main) html += explainCard(main, { open: true, readLink: false });
   html += step('sparkle', t('Think'), '<p style="margin:0 0 10px">' + esc(e.think) + '</p>' +
     '<label class="field" style="margin:0"><span>' + esc(e.journal) + ' <span class="saved-hint" id="asaved"></span></span><textarea id="anote" placeholder="' + esc(t('A few honest lines are enough.')) + '">' + esc(r.note || '') + '</textarea></label>' +
     '<p class="small muted" style="margin:6px 0 0">' + esc(t('Saved only on this device.')) + '</p>');
@@ -192,6 +212,9 @@ export function day(key, yStr) {
   html += step('candle', t('Pray'), pray);
   html += step('check', t('Do'), '<p style="margin:0">' + esc(e.do) + '</p>');
 
+  const mass = adventMass(it.date), others = mass ? mass.ids.filter(id => id !== main) : [];
+  if (others.length) html += '<div class="section-title"><h2>' + esc(mass.feast ? t('At Mass today: the Immaculate Conception') : sunday ? t('At Mass this Sunday') : t('At Mass today')) + '</h2></div>' +
+    '<p class="small muted" style="margin:-4px 2px 8px">' + esc(t('The other readings of the day, explained simply.')) + '</p>' + others.map(id => explainCard(id)).join('');
   html += '<ul class="list card tight" style="margin-top:14px">' +
     '<li><a class="row" href="' + esc(readingsUrl(it.date)) + '" target="_blank" rel="noopener"><span class="lead">' + icon('church') + '</span><span class="grow"><span class="title">' + esc(sunday ? t('This Sunday\'s Mass readings for Canada') : t('Today\'s Mass readings for Canada')) + '</span><span class="sub">' + esc(t('From the Canadian Lectionary, on Living with Christ')) + '</span></span><span class="chev">' + icon('external') + '</span></a></li></ul>';
 
@@ -209,6 +232,7 @@ export function day(key, yStr) {
         said = [refShow(ref) + '.', ...p.said];
       }).catch(() => { const el = root.querySelector('#aread'); if (el) el.innerHTML = '<p>' + esc(t('This reading needs the internet the first time. Open it in your Bible, or connect once.')) + '</p>'; });
       bindListen(root, 'alisten', () => said);
+      bindExplain(root);
       const ta = root.querySelector('#anote'); let timer;
       ta.oninput = () => { clearTimeout(timer); timer = setTimeout(() => { setRec(y, key, { note: ta.value.trim() ? ta.value : '', prompt: e.journal }); save(); root.querySelector('#asaved').textContent = t('Saved'); }, 400); };
       root.querySelector('#adone').onclick = () => {

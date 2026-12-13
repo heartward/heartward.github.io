@@ -1,0 +1,2197 @@
+{
+ "guide": [
+  {
+   "title": "What you hear at Mass, in order",
+   "body": "On a weekday there are two readings and a psalm: a first reading (usually from the Old Testament), a psalm sung or said as our answer, and the Gospel. On Sundays and big feasts there is also a second reading, usually from one of the apostles' letters.\n\nThe first reading is chosen to go with the Gospel. If the first reading puzzles you, look at the Gospel: it usually shows what the old promise was pointing to. In Advent, Isaiah promises, and Jesus fulfils."
+  },
+  {
+   "title": "Why the names look different (Elias, Isaias...)",
+   "body": "Bible names come from Hebrew, but many reached us through Greek and Latin. Older Catholic Bibles like the Douay-Rheims, which this app uses because it is free to share, keep the Greek and Latin forms: Elias (Elijah), Isaias (Isaiah), Eliseus (Elisha), Noe (Noah), Josue (Joshua), Sion (Zion). Modern Bibles and the readings at Mass in Canada use the Hebrew forms. They are the same people.\n\nThe Persian Bible does the same: Elijah is ایلیا in the Old Testament and الیاس in the New Testament. Tap any underlined name to check who it is."
+  },
+  {
+   "title": "How to read a reference like Matthew 17:9a, 10-13",
+   "body": "The book comes first, then the chapter, then the verses after the colon. A dash means \"through\", a comma means \"and also\", so 10-13 is verses 10 through 13. A letter after a verse means only part of it: 9a is the first half of verse 9, 9b the second half.\n\nWhen chapters run on, a long dash joins them: 9:35—10:8 means from chapter 9, verse 35, to chapter 10, verse 8."
+  },
+  {
+   "title": "Four questions that open any reading",
+   "body": "1. Who is speaking, and to whom? (A prophet to frightened people? Jesus to his disciples? Paul to a young church?)\n\n2. What was happening then? Most Old Testament promises were first spoken to people in danger, in war or in exile, so they are words of hope.\n\n3. How does it point to Jesus? The early Christians read the whole Old Testament as leading to him.\n\n4. What does it say to me today? Pick one line to carry with you, and pray it back to God in your own words."
+  },
+  {
+   "title": "When something still does not make sense",
+   "body": "That is normal. Saint Augustine and Saint Jerome found parts of the Bible hard too. Read the Gospel of the day twice, read the explanation in the app, and tap the names. Then bring your question to your RCIA class, your sponsor or a priest: questions are welcome, and they often lead to the best conversations.\n\nThe Church reads Scripture as a family: we do not have to work it all out alone (Catechism 109-119)."
+  },
+  {
+   "title": "Why the readings change every day",
+   "body": "The Church reads through most of the Bible in a cycle. Sundays follow three years: Year A (mostly Matthew), Year B (Mark, with John) and Year C (Luke). Advent 2026 begins Year B. On weekdays the first reading follows a two-year cycle (Year I and Year II), and the Gospels are read through in order.\n\nIn Canada, the Lectionary uses the New Revised Standard Version (NRSV), so the words you hear at Mass may differ a little from the older Douay-Rheims shown in the app. The meaning is the same."
+  }
+ ],
+ "advent": {
+  "w1-0": {
+   "A": [
+    "is2-1",
+    "rom13-11",
+    "mt24-37"
+   ],
+   "B": [
+    "is63-16",
+    "1cor1-3",
+    "mk13-33"
+   ],
+   "C": [
+    "jer33-14",
+    "1th3-12",
+    "lk21-25"
+   ]
+  },
+  "w1-1": {
+   "A": [
+    "is4-2",
+    "mt8-5"
+   ],
+   "B": [
+    "is2-1",
+    "mt8-5"
+   ],
+   "C": [
+    "is2-1",
+    "mt8-5"
+   ]
+  },
+  "w1-2": [
+   "is11-1",
+   "lk10-21"
+  ],
+  "w1-3": [
+   "is25-6",
+   "mt15-29"
+  ],
+  "w1-4": [
+   "is26-1",
+   "mt7-21"
+  ],
+  "w1-5": [
+   "is29-17",
+   "mt9-27"
+  ],
+  "w1-6": [
+   "is30-19",
+   "mt9-35"
+  ],
+  "w2-0": {
+   "A": [
+    "is11-1s",
+    "rom15-4",
+    "mt3-1"
+   ],
+   "B": [
+    "is40-1s",
+    "2pt3-8",
+    "mk1-1"
+   ],
+   "C": [
+    "bar5-1",
+    "phil1-4",
+    "lk3-1"
+   ]
+  },
+  "w2-1": [
+   "is35-1",
+   "lk5-17"
+  ],
+  "w2-2": [
+   "is40-1",
+   "mt18-12"
+  ],
+  "w2-3": [
+   "is40-25",
+   "mt11-28"
+  ],
+  "w2-4": [
+   "is41-13",
+   "mt11-11"
+  ],
+  "w2-5": [
+   "is48-17",
+   "mt11-16"
+  ],
+  "w2-6": [
+   "sir48-1",
+   "mt17-9"
+  ],
+  "w3-0": {
+   "A": [
+    "is35-1s",
+    "jas5-7",
+    "mt11-2"
+   ],
+   "B": [
+    "is61-1",
+    "1th5-16",
+    "jn1-6"
+   ],
+   "C": [
+    "zep3-14",
+    "phil4-4",
+    "lk3-10"
+   ]
+  },
+  "w3-1": [
+   "num24-2",
+   "mt21-23"
+  ],
+  "w3-2": [
+   "zep3-1",
+   "mt21-28"
+  ],
+  "w3-3": [
+   "is45-6",
+   "lk7-18"
+  ],
+  "w3-4": [
+   "is54-1",
+   "lk7-24"
+  ],
+  "w3-5": [
+   "is56-1",
+   "jn5-33"
+  ],
+  "sun4": {
+   "A": [
+    "is7-10",
+    "rom1-1",
+    "mt1-18"
+   ],
+   "B": [
+    "2sm7-1",
+    "rom16-25",
+    "lk1-26"
+   ],
+   "C": [
+    "mic5-2",
+    "heb10-5",
+    "lk1-39"
+   ]
+  },
+  "12-17": [
+   "gn49-2",
+   "mt1-1"
+  ],
+  "12-18": [
+   "jer23-5",
+   "mt1-18w"
+  ],
+  "12-19": [
+   "jgs13-2",
+   "lk1-5"
+  ],
+  "12-20": [
+   "is7-10w",
+   "lk1-26w"
+  ],
+  "12-21": [
+   "song2-8",
+   "zep3-14w",
+   "lk1-39w"
+  ],
+  "12-22": [
+   "1sm1-24",
+   "lk1-46"
+  ],
+  "12-23": [
+   "mal3-1",
+   "lk1-57"
+  ],
+  "12-24": [
+   "2sm7-1w",
+   "lk1-67"
+  ],
+  "12-08": [
+   "gn3-9",
+   "eph1-3",
+   "lk1-26ic"
+  ]
+ },
+ "readings": {
+  "is2-1": {
+   "kind": "first",
+   "ref": "Isaiah 2:1-5",
+   "read": "Isaiah 2:1-5",
+   "title": "All nations will stream to God's mountain",
+   "gist": "Isaiah sees a day when people from every nation come to learn God's ways, and weapons are turned into farm tools.",
+   "story": "Isaiah lived in Jerusalem about 700 years before Jesus, in a time of war and fear. Here he sees a vision of \"the days to come\": the hill of the Temple raised higher than every mountain, and all peoples walking up to it to be taught by God. When they live by his word, they stop making war: swords are beaten into ploughs.",
+   "names": [
+    "isaiah",
+    "zion",
+    "jerusalem",
+    "gentiles"
+   ],
+   "why": "This is the first reading of the whole Church year (Year A). Advent begins with hope: God wants to gather all peoples, not only one nation, and his word brings real peace. The Church sees this beginning in Jesus, the Prince of Peace, and in a Church open to every nation, including newcomers like you.",
+   "lines": [
+    {
+     "v": "Isaiah 2:4",
+     "means": "Swords beaten into ploughshares (the blades of a plough) and spears into sickles or pruning hooks: tools for killing become tools for growing food. When people truly listen to God, war gives way to peace."
+    }
+   ],
+   "ccc": "Catechism 543, 2304-2305",
+   "see": [
+    "Micah 4:1-4",
+    "Matthew 28:19-20"
+   ]
+  },
+  "is4-2": {
+   "kind": "first",
+   "ref": "Isaiah 4:2-6",
+   "read": "Isaiah 4:2-6",
+   "title": "The branch of the Lord will be beautiful",
+   "gist": "After a time of cleansing, God will protect the survivors of Jerusalem like a cloud by day and fire by night.",
+   "story": "This reading replaces Isaiah 2 on Monday when Isaiah 2 was already read on Sunday. Isaiah promises that after judgment has washed Jerusalem clean, a \"branch of the Lord\" will flourish, and God will cover his people with the cloud and fire that once guided Israel through the desert.",
+   "names": [
+    "isaiah",
+    "shoot",
+    "zion",
+    "remnant"
+   ],
+   "why": "God's judgment is not the end of the story: it makes room for new life and his protecting presence. The \"branch\" is a hint of the Messiah.",
+   "see": [
+    "Exodus 13:21-22"
+   ]
+  },
+  "mt8-5": {
+   "kind": "gospel",
+   "ref": "Matthew 8:5-11",
+   "read": "Matthew 8:5-13",
+   "title": "\"Lord, I am not worthy\"",
+   "gist": "A Roman officer asks Jesus to heal his servant from a distance, and Jesus praises his faith.",
+   "story": "In Capernaum, a centurion, a foreign soldier of the occupying army, begs Jesus to heal his paralysed servant. When Jesus offers to come, the man says there is no need: as an officer, he knows how a word of command works, and Jesus only has to say the word. Jesus is amazed: he has not found such faith even in Israel.",
+   "names": [
+    "centurion",
+    "capernaum",
+    "abraham",
+    "kingdom"
+   ],
+   "why": "We repeat this man's words before Communion at every Mass: \"Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.\" Jesus says that people \"from east and west\" will sit at the feast of God's kingdom: faith, not background, is what counts.",
+   "lines": [
+    {
+     "v": "Matthew 8:11",
+     "means": "The great feast with Abraham, Isaac and Jacob is a picture of heaven. Jesus says outsiders who believe will be welcomed there, a message of hope for every newcomer."
+    }
+   ],
+   "ccc": "Catechism 1386",
+   "see": [
+    "Isaiah 2:2-3"
+   ]
+  },
+  "is11-1": {
+   "kind": "first",
+   "ref": "Isaiah 11:1-10",
+   "read": "Isaiah 11:1-10",
+   "title": "A shoot from the stump of Jesse",
+   "gist": "From David's fallen royal family, God will raise a new king full of the Spirit, who brings justice and peace to all creation.",
+   "story": "Jesse was King David's father. Isaiah pictures David's family as a tree cut down to a stump, because its kings had failed. Yet a fresh shoot will grow: a king on whom the Spirit of the Lord rests, who judges the poor fairly. Under him even enemies in nature make peace: the wolf with the lamb, a child playing by a snake's hole.",
+   "names": [
+    "jesse",
+    "shoot",
+    "david",
+    "holy-spirit",
+    "gentiles"
+   ],
+   "why": "Christians see this king in Jesus, born of David's family. The list of the Spirit's gifts here (wisdom, understanding, counsel, strength, knowledge, fear of the Lord, and piety in the Greek Bible) is where the seven gifts of the Holy Spirit come from, the gifts you will receive at Confirmation.",
+   "lines": [
+    {
+     "v": "Isaiah 11:1",
+     "means": "The Douay-Rheims says \"a rod out of the root of Jesse, and a flower\". The meaning is the same: new life growing from a family that looked dead."
+    },
+    {
+     "v": "Isaiah 11:6",
+     "means": "Not a lesson about zoo animals: it is a poem about the peace the Messiah brings, so complete that even natural enemies live together."
+    }
+   ],
+   "ccc": "Catechism 436, 712, 1831",
+   "see": [
+    "Jeremiah 23:5-6",
+    "Romans 15:12"
+   ]
+  },
+  "lk10-21": {
+   "kind": "gospel",
+   "ref": "Luke 10:21-24",
+   "read": "Luke 10:21-24",
+   "title": "Hidden from the wise, shown to little ones",
+   "gist": "Jesus rejoices in the Holy Spirit that God shows himself to simple, humble people.",
+   "story": "Jesus has just sent out seventy-two disciples, and they come back full of joy. Jesus prays aloud, thanking the Father that the truth has been hidden from the proud and revealed to \"infants\". Then he tells the disciples how blessed they are: prophets and kings longed to see what they are seeing.",
+   "names": [
+    "holy-spirit",
+    "prophet",
+    "disciple"
+   ],
+   "why": "You do not need to be an expert to know God. He gives himself to anyone who comes with an open, childlike heart. And we too are blessed: we know the Jesus whom the prophets of Advent longed for.",
+   "ccc": "Catechism 2603",
+   "see": [
+    "Matthew 11:25-30"
+   ]
+  },
+  "is25-6": {
+   "kind": "first",
+   "ref": "Isaiah 25:6-10a",
+   "read": "Isaiah 25:6-10",
+   "title": "A feast for all peoples on the mountain",
+   "gist": "God promises a rich banquet for every nation, and that he will destroy death and wipe away every tear.",
+   "story": "Isaiah pictures God as a host preparing a feast of the best food and wine on his mountain for all peoples. He will remove the \"shroud\" (the veil of mourning) over the nations and swallow up death forever.",
+   "names": [
+    "isaiah",
+    "bridegroom",
+    "gentiles"
+   ],
+   "why": "This is one of the clearest Old Testament promises that death will be defeated. The Church sees it begin in the Eucharist, the meal Jesus gives us, and fulfilled in heaven, which the Bible calls a wedding feast. That is why it is paired with Jesus feeding the crowds.",
+   "lines": [
+    {
+     "v": "Isaiah 25:8",
+     "means": "\"He shall cast death down headlong for ever\" (modern Bibles: \"swallow up death forever\") \"and wipe away tears from every face.\" Saint Paul and the book of Revelation quote this about the Resurrection and heaven."
+    }
+   ],
+   "ccc": "Catechism 1335, 1402-1405",
+   "see": [
+    "Revelation 21:3-4",
+    "1 Corinthians 15:54-55"
+   ]
+  },
+  "mt15-29": {
+   "kind": "gospel",
+   "ref": "Matthew 15:29-37",
+   "read": "Matthew 15:29-37",
+   "title": "Enough for everyone",
+   "gist": "Jesus heals many sick people on a mountain and feeds four thousand with seven loaves and a few fish.",
+   "story": "Beside the Sea of Galilee crowds bring the lame, the blind and the mute, and Jesus heals them. After three days with him the people are hungry, and Jesus has compassion on them. He gives thanks, breaks seven loaves, and his disciples hand out food until everyone is full, with seven baskets left over.",
+   "names": [
+    "galilee",
+    "disciple"
+   ],
+   "why": "Isaiah's promised feast on the mountain comes true in Jesus. The words \"took, gave thanks, broke, gave\" are the words of the Last Supper: the miracle points to the Eucharist, where Jesus still feeds us with himself.",
+   "ccc": "Catechism 1335",
+   "see": [
+    "Isaiah 25:6-10"
+   ]
+  },
+  "is26-1": {
+   "kind": "first",
+   "ref": "Isaiah 26:1-6",
+   "read": "Isaiah 26:1-6",
+   "title": "Trust in the Lord, the everlasting rock",
+   "gist": "A victory song: God makes his city strong and brings down the proud, so trust him forever.",
+   "story": "Isaiah writes a song for \"that day\": God's city has walls of salvation, its gates open for the faithful nation, while the proud city of the oppressors is levelled, and the poor walk over it.",
+   "names": [
+    "isaiah",
+    "righteous"
+   ],
+   "why": "Paired with Jesus' parable of the house on rock: the only safe foundation in life is God himself. \"Those of steadfast mind you keep in peace, because they trust in you.\"",
+   "lines": [
+    {
+     "v": "Isaiah 26:4",
+     "means": "Modern Bibles end this verse \"for in the Lord God you have an everlasting rock\". Calling God a rock means he is solid, safe, never moving: you can build your whole life on him."
+    }
+   ],
+   "see": [
+    "Matthew 7:24-27"
+   ]
+  },
+  "mt7-21": {
+   "kind": "gospel",
+   "ref": "Matthew 7:21, 24-27",
+   "read": "Matthew 7:21-27",
+   "title": "Build your house on rock",
+   "gist": "Saying \"Lord, Lord\" is not enough: whoever hears Jesus' words and does them builds on rock.",
+   "story": "These are the last words of the Sermon on the Mount. Jesus compares two builders: one digs down to rock, the other builds on sand. When storms and floods come, only the first house stands.",
+   "names": [
+    "kingdom"
+   ],
+   "why": "Faith shows itself in how we live. Hearing the readings is the start; letting them change our choices is building on rock, so that when life's storms come, we stand.",
+   "ccc": "Catechism 2611, 2826",
+   "see": [
+    "James 1:22-25"
+   ]
+  },
+  "is29-17": {
+   "kind": "first",
+   "ref": "Isaiah 29:17-24",
+   "read": "Isaiah 29:17-24",
+   "title": "The deaf shall hear and the blind shall see",
+   "gist": "In a short while God will turn everything around: the deaf will hear, the blind see, and the humble rejoice.",
+   "story": "Isaiah promises a reversal: Lebanon's forest becomes a garden, people who could not hear or see God's word now understand it, the poor find joy, and the bullies disappear.",
+   "names": [
+    "isaiah",
+    "lebanon",
+    "jacob"
+   ],
+   "why": "Paired with Jesus healing two blind men: Jesus is the one who makes this promise come true, physically and spiritually. We ask him to open our own eyes and ears to God's word.",
+   "see": [
+    "Matthew 11:4-5"
+   ]
+  },
+  "mt9-27": {
+   "kind": "gospel",
+   "ref": "Matthew 9:27-31",
+   "read": "Matthew 9:27-31",
+   "title": "\"Do you believe I can do this?\"",
+   "gist": "Two blind men follow Jesus crying \"Son of David, have mercy on us,\" and he heals them according to their faith.",
+   "story": "By calling Jesus \"Son of David\", the blind men are calling him the promised King, the Messiah. Jesus asks them first, \"Do you believe that I am able to do this?\" They say yes, and he touches their eyes. He tells them to keep quiet, because he does not want to be followed only as a wonder-worker.",
+   "names": [
+    "son-of-david",
+    "christ"
+   ],
+   "why": "Their cry, \"Have mercy on us\", is the Kyrie we pray at Mass (\"Lord, have mercy\"). Jesus still asks each of us his question: do you believe I can do this?",
+   "ccc": "Catechism 439, 548, 2616",
+   "see": [
+    "Isaiah 29:18"
+   ]
+  },
+  "is30-19": {
+   "kind": "first",
+   "ref": "Isaiah 30:19-21, 23-26",
+   "read": "Isaiah 30:19-26",
+   "title": "This is the way, walk in it",
+   "gist": "God will hear his people's cry, guide them like a teacher at their side, and send rain and healing.",
+   "story": "Isaiah comforts the people of Jerusalem: you will weep no more. God your teacher will not hide, and when you turn to the right or the left, you will hear a voice behind you: \"This is the way; walk in it.\" The land will be fruitful and God will bind up his people's wounds.",
+   "names": [
+    "isaiah",
+    "zion"
+   ],
+   "why": "God does not leave us to guess our way. Paired with Jesus, who has compassion on the crowds \"like sheep without a shepherd\" and sends out the apostles to teach and heal.",
+   "lines": [
+    {
+     "v": "Isaiah 30:21",
+     "means": "A gentle voice \"behind you\" telling you the way: a picture of God guiding a person who is learning to walk with him, like you on your RCIA journey."
+    }
+   ],
+   "see": [
+    "Psalms 32:8"
+   ]
+  },
+  "mt9-35": {
+   "kind": "gospel",
+   "ref": "Matthew 9:35—10:1, 5a, 6-8",
+   "read": "Matthew 9:35-38",
+   "title": "The harvest is plentiful",
+   "gist": "Jesus sees the crowds as sheep without a shepherd, asks us to pray for workers, and sends out the Twelve.",
+   "story": "Jesus goes through towns teaching and healing. Seeing the crowds harassed and helpless, his heart goes out to them. He tells the disciples to pray to the Lord of the harvest to send labourers, then he calls the twelve apostles and sends them to preach that the kingdom is near, heal the sick and give freely.",
+   "names": [
+    "apostle",
+    "fruit",
+    "kingdom",
+    "shepherds"
+   ],
+   "why": "The \"harvest\" means people ready to come to God. Jesus works through people: first the apostles, now every Christian. \"You received without payment; give without payment.\"",
+   "ccc": "Catechism 551, 765",
+   "see": [
+    "Isaiah 30:19-21"
+   ]
+  },
+  "is63-16": {
+   "kind": "first",
+   "ref": "Isaiah 63:16b-17, 19b; 64:2-7",
+   "read": "Isaiah 63:16-19",
+   "title": "Oh, that you would tear open the heavens!",
+   "gist": "The people admit their sins and beg God, their Father and potter, to come down and save them.",
+   "story": "This is a prayer from after the exile. The people feel far from God: \"We have all become like one who is unclean.\" Yet they call God \"our Father\" and \"our Redeemer\" and cry out, \"Oh, that you would tear open the heavens and come down!\" They end: \"We are the clay, and you are our potter.\"",
+   "names": [
+    "isaiah",
+    "exile",
+    "righteous"
+   ],
+   "why": "This is the first reading of the Church year in Year B. It is Advent's cry in a sentence: we cannot fix ourselves, so come, Lord. Christians believe God answered by truly coming down at Christmas.",
+   "ccc": "Catechism 2559",
+   "see": [
+    "Mark 1:9-11"
+   ]
+  },
+  "1cor1-3": {
+   "kind": "second",
+   "ref": "1 Corinthians 1:3-9",
+   "read": "1 Corinthians 1:3-9",
+   "title": "You lack no gift as you wait",
+   "gist": "Paul thanks God for all the gifts given to the Christians of Corinth while they wait for Christ.",
+   "story": "Paul writes to a lively but quarrelsome young church in the Greek city of Corinth. Before he corrects them, he thanks God: they have been made rich in every kind of speech and knowledge, and God will keep them strong to the end, \"on the day of our Lord Jesus Christ\".",
+   "names": [
+    "paul",
+    "grace",
+    "day-of-the-lord"
+   ],
+   "why": "Advent waiting is not empty: God gives us what we need to stay faithful until Christ comes. \"God is faithful.\""
+  },
+  "mk13-33": {
+   "kind": "gospel",
+   "ref": "Mark 13:33-37",
+   "read": "Mark 13:33-37",
+   "title": "Stay awake!",
+   "gist": "Jesus tells his disciples to keep watch, because no one knows when the master of the house will return.",
+   "story": "Just before his Passion, Jesus speaks about the end of time. He compares himself to a man who goes on a journey and leaves each servant a task, telling the doorkeeper to stay awake. The master may come in the evening, at midnight, at cockcrow or at dawn.",
+   "names": [
+    "second-coming",
+    "son-of-man"
+   ],
+   "why": "Advent opens by looking at Christ's second coming, not only at Christmas. \"Stay awake\" does not mean living in fear: it means living each day faithfully, doing the work given to us, ready to welcome him.",
+   "ccc": "Catechism 672-673, 2849",
+   "see": [
+    "Matthew 24:42-44"
+   ]
+  },
+  "jer33-14": {
+   "kind": "first",
+   "ref": "Jeremiah 33:14-16",
+   "read": "Jeremiah 33:14-16",
+   "title": "A righteous Branch for David",
+   "gist": "God promises to keep his word: a good king from David's family will bring justice, and Jerusalem will be safe.",
+   "story": "Jeremiah spoke while Jerusalem was about to fall to Babylon. Even then he says: \"The days are surely coming\" when God will raise up a righteous Branch from David's family tree, and the city will be called \"The Lord is our righteousness.\"",
+   "names": [
+    "jeremiah",
+    "shoot",
+    "david",
+    "righteous",
+    "judah"
+   ],
+   "why": "This is the first reading of the Church year in Year C. In the darkest moment, God keeps a promise alive. Christians see the Branch in Jesus.",
+   "see": [
+    "Isaiah 11:1-5",
+    "Jeremiah 23:5-6"
+   ]
+  },
+  "1th3-12": {
+   "kind": "second",
+   "ref": "1 Thessalonians 3:12—4:2",
+   "read": "1 Thessalonians 3:12-13",
+   "title": "Abound in love",
+   "gist": "Paul prays that the Christians will grow in love and be holy when Jesus comes.",
+   "story": "This is part of the oldest book of the New Testament, written about AD 50 to new Christians in Thessalonica, in Greece. Paul prays that their love will overflow, and that they will be blameless when Jesus comes \"with all his saints\".",
+   "names": [
+    "paul",
+    "second-coming"
+   ],
+   "why": "The best way to prepare for Christ's coming is to grow in love, day by day."
+  },
+  "lk21-25": {
+   "kind": "gospel",
+   "ref": "Luke 21:25-28, 34-36",
+   "read": "Luke 21:25-36",
+   "title": "Stand up and raise your heads",
+   "gist": "Jesus speaks of signs at the end of time and tells his disciples not to be afraid but to stay alert and pray.",
+   "story": "Jesus describes great signs in the sun, moon and stars, and nations in distress. Then \"they will see the Son of Man coming in a cloud with power and great glory.\" For believers this is not a moment of terror: \"stand up and raise your heads, because your redemption is drawing near.\" He warns against hearts weighed down by partying, drunkenness and the worries of life.",
+   "names": [
+    "son-of-man",
+    "second-coming",
+    "glory"
+   ],
+   "why": "Christians look to the future with hope, not dread. The best preparation is a heart that is awake: praying, sober and free from being crushed by worry.",
+   "ccc": "Catechism 668-677",
+   "see": [
+    "Daniel 7:13-14"
+   ]
+  },
+  "mt24-37": {
+   "kind": "gospel",
+   "ref": "Matthew 24:37-44",
+   "read": "Matthew 24:37-44",
+   "title": "As in the days of Noah",
+   "gist": "The Son of Man will come at an unexpected hour, so be ready.",
+   "story": "Jesus compares his return to the flood in Noah's day: people were eating, drinking and marrying, busy with ordinary life, and did not notice until it came. Two people will be working side by side; one will be taken and one left. A homeowner who knew when a thief was coming would stay awake.",
+   "names": [
+    "noah",
+    "son-of-man",
+    "second-coming"
+   ],
+   "why": "Ordinary life is good, but it is not everything. Jesus asks us not to sleepwalk through life but to be ready for him at any moment, which also means ready to meet him in prayer and in others today.",
+   "lines": [
+    {
+     "v": "Matthew 24:40",
+     "means": "\"One will be taken and one left\" is not about a secret \"rapture\". It simply means that the Lord's coming will reveal who was ready, even between people who seemed alike."
+    }
+   ],
+   "ccc": "Catechism 673, 1036",
+   "see": [
+    "Genesis 6:5-8"
+   ]
+  },
+  "rom13-11": {
+   "kind": "second",
+   "ref": "Romans 13:11-14a",
+   "read": "Romans 13:11-14",
+   "title": "Wake up, the day is near",
+   "gist": "Paul says it is time to wake from sleep and put on the Lord Jesus Christ like armour of light.",
+   "story": "\"The night is far gone, the day is near.\" Paul tells the Christians of Rome to leave behind the \"works of darkness\" (wild parties, drunkenness, quarrels and jealousy) and to \"put on the Lord Jesus Christ.\"",
+   "names": [
+    "paul",
+    "rome"
+   ],
+   "why": "These verses changed Saint Augustine's life: reading them in a garden, he finally turned to Christ. Advent is a time to \"wake up\"."
+  },
+  "rom15-4": {
+   "kind": "second",
+   "ref": "Romans 15:4-9",
+   "read": "Romans 15:4-9",
+   "title": "Welcome one another as Christ welcomed you",
+   "gist": "The Scriptures were written to give us hope; Christ came for Jews and Gentiles alike.",
+   "story": "Paul tells the church in Rome, made of Jewish and non-Jewish believers, to live in harmony: Christ served the Jews to keep God's promises, and he welcomed the Gentiles so that they too would praise God for his mercy.",
+   "names": [
+    "paul",
+    "gentiles",
+    "jews"
+   ],
+   "why": "The Old Testament is not old news: \"whatever was written in former days was written for our instruction... so that we might have hope.\" And the Church is meant to be a home for every people.",
+   "see": [
+    "Isaiah 11:10"
+   ]
+  },
+  "mt3-1": {
+   "kind": "gospel",
+   "ref": "Matthew 3:1-12",
+   "read": "Matthew 3:1-12",
+   "title": "A voice crying in the wilderness",
+   "gist": "John the Baptist calls everyone to repent, and announces someone mightier who will baptize with the Holy Spirit and fire.",
+   "story": "John appears in the desert of Judea dressed like Elijah, in camel hair and a leather belt. Crowds come to confess their sins and be baptized in the Jordan. When Pharisees and Sadducees come, he warns them not to rely on being Abraham's children: change your lives and bear good fruit. He is only preparing the way for one far greater.",
+   "names": [
+    "john-baptist",
+    "wilderness",
+    "repent",
+    "baptism",
+    "pharisees",
+    "sadducees",
+    "fruit",
+    "kingdom"
+   ],
+   "why": "Every Advent the Church sends us to John the Baptist. He tells us how to prepare: honestly face our sins and turn back to God. Jesus, whom he announced, baptizes with the Holy Spirit, the Baptism you are preparing for.",
+   "lines": [
+    {
+     "v": "Matthew 3:3",
+     "means": "Matthew quotes Isaiah 40:3. In old times, before a king visited, roads were levelled and straightened. John is that road crew: he prepares hearts for the King."
+    },
+    {
+     "v": "Matthew 3:9",
+     "means": "\"God is able from these stones to raise up children to Abraham.\" Belonging to God's people by birth is not enough; what counts is a changed heart."
+    }
+   ],
+   "ccc": "Catechism 523, 535, 717-720",
+   "see": [
+    "Isaiah 40:3-5",
+    "Malachi 4:5-6"
+   ]
+  },
+  "2pt3-8": {
+   "kind": "second",
+   "ref": "2 Peter 3:8-14",
+   "read": "2 Peter 3:8-14",
+   "title": "With the Lord one day is like a thousand years",
+   "gist": "If Christ seems slow to return, it is because God is patient and wants everyone to repent.",
+   "story": "Some people mocked the early Christians: \"Where is his coming?\" Peter answers: God does not count time like us. He is not slow but patient, \"not wanting any to perish\". The day of the Lord will come like a thief, so live holy lives and wait for \"new heavens and a new earth\".",
+   "names": [
+    "peter",
+    "day-of-the-lord",
+    "repent"
+   ],
+   "why": "God's \"delay\" is mercy: time for us, and for those we love, to turn to him.",
+   "ccc": "Catechism 1042-1043"
+  },
+  "mk1-1": {
+   "kind": "gospel",
+   "ref": "Mark 1:1-8",
+   "read": "Mark 1:1-8",
+   "title": "The beginning of the Good News",
+   "gist": "Mark opens his Gospel with John the Baptist preparing the way for Jesus, as the prophets foretold.",
+   "story": "Mark's first line is like a title: \"The beginning of the good news of Jesus Christ, the Son of God.\" He quotes the prophets about a messenger sent ahead, then shows John in the wilderness baptizing people who confess their sins. John says that someone more powerful is coming, whose sandal he is not worthy to untie, who will baptize with the Holy Spirit.",
+   "names": [
+    "gospel",
+    "john-baptist",
+    "wilderness",
+    "repent",
+    "baptism",
+    "holy-spirit",
+    "jordan"
+   ],
+   "why": "Untying sandals was a slave's job; John says he is not worthy even of that. True greatness is humility before Jesus. This is Mark's Gospel, read most Sundays this year (Year B).",
+   "lines": [
+    {
+     "v": "Mark 1:2",
+     "means": "Mark joins two prophecies, from Malachi 3:1 and Isaiah 40:3. \"Messenger\" is the same word as \"angel\", which is why the Douay-Rheims says \"I send my angel before thy face\"."
+    }
+   ],
+   "ccc": "Catechism 515, 523",
+   "see": [
+    "Isaiah 40:3",
+    "Malachi 3:1"
+   ]
+  },
+  "bar5-1": {
+   "kind": "first",
+   "ref": "Baruch 5:1-9",
+   "read": "Baruch 5:1-9",
+   "title": "Jerusalem, take off your mourning clothes",
+   "gist": "God tells Jerusalem to dress in glory, because her exiled children are coming home.",
+   "story": "Baruch was Jeremiah's secretary. This poem speaks to Jerusalem as a grieving mother whose children were taken to Babylon. God tells her to put on the robe of righteousness and the crown of glory and to look east: her children are coming back, carried like royalty, while God levels the mountains and fills the valleys to make their road easy.",
+   "names": [
+    "jerusalem",
+    "exile",
+    "glory",
+    "righteous"
+   ],
+   "why": "Baruch is one of the books in Catholic Bibles that some others do not include. Its hope is ours: God brings home those who are far away, and he smooths the road.",
+   "see": [
+    "Isaiah 40:3-5",
+    "Luke 3:4-6"
+   ]
+  },
+  "phil1-4": {
+   "kind": "second",
+   "ref": "Philippians 1:4-6, 8-11",
+   "read": "Philippians 1:3-11",
+   "title": "God will finish the good work he began in you",
+   "gist": "Paul prays with joy for the Philippians, sure that God will complete what he started in them.",
+   "story": "Paul writes from prison to a church he loves. He is confident that \"the one who began a good work among you will bring it to completion by the day of Jesus Christ,\" and he prays that their love will grow in knowledge and insight.",
+   "names": [
+    "paul",
+    "day-of-the-lord"
+   ],
+   "why": "A good verse for anyone in RCIA: God started this work in you, and he will finish it."
+  },
+  "lk3-1": {
+   "kind": "gospel",
+   "ref": "Luke 3:1-6",
+   "read": "Luke 3:1-6",
+   "title": "The word of God came to John in the wilderness",
+   "gist": "Luke dates John the Baptist's preaching in real history and quotes Isaiah: all flesh shall see the salvation of God.",
+   "story": "Luke lists the rulers of the time: Emperor Tiberius, Pontius Pilate, Herod and others, and the high priests Annas and Caiaphas. Yet God's word does not come to any of them in their palaces; it comes to John in the desert. John preaches a baptism of repentance, fulfilling Isaiah: every valley filled, every mountain levelled.",
+   "names": [
+    "john-baptist",
+    "caesar",
+    "pilate",
+    "herod",
+    "wilderness",
+    "repent",
+    "isaiah"
+   ],
+   "why": "The Gospel is not a myth \"once upon a time\": it happened in a real year (about AD 28) with real rulers. And God chooses to speak through the small and the humble.",
+   "ccc": "Catechism 523",
+   "see": [
+    "Isaiah 40:3-5"
+   ]
+  },
+  "is35-1": {
+   "kind": "first",
+   "ref": "Isaiah 35:1-10",
+   "read": "Isaiah 35:1-10",
+   "title": "The desert shall bloom",
+   "gist": "God will come to save his people: the desert blooms, the blind see, the lame leap, and the redeemed walk home on a holy road.",
+   "story": "A joyful poem: the dry wilderness bursts into flowers like Lebanon and Carmel. \"Here is your God... he will come and save you.\" Then the eyes of the blind open, the deaf hear, the lame leap like deer, and the mute sing. A highway called the Holy Way leads the rescued back to Zion with everlasting joy.",
+   "names": [
+    "isaiah",
+    "wilderness",
+    "lebanon",
+    "carmel",
+    "zion",
+    "glory"
+   ],
+   "why": "When John's disciples ask Jesus if he is the one, Jesus answers with this chapter: the blind see, the lame walk. His healings are the sign that God has come, just as Isaiah promised.",
+   "lines": [
+    {
+     "v": "Isaiah 35:4",
+     "means": "\"Be strong, do not fear! Here is your God... He will come and save you.\" A short verse to hold on to when you feel weak."
+    }
+   ],
+   "ccc": "Catechism 547-549",
+   "see": [
+    "Matthew 11:2-6"
+   ]
+  },
+  "lk5-17": {
+   "kind": "gospel",
+   "ref": "Luke 5:17-26",
+   "read": "Luke 5:17-26",
+   "title": "Friends who carry you",
+   "gist": "Friends lower a paralysed man through a roof; Jesus forgives his sins and then heals him.",
+   "story": "The house is packed, so the friends climb onto the flat roof, remove the tiles and lower the man on his mat in front of Jesus. Jesus sees their faith and says, \"Your sins are forgiven.\" The Pharisees and scribes are shocked: only God can forgive sins. So Jesus proves his authority by telling the man to get up and walk, which he does.",
+   "names": [
+    "pharisees",
+    "scribes",
+    "son-of-man"
+   ],
+   "why": "Jesus heals the deepest wound first: sin. The scribes are right that only God forgives sins, and that is the point: Jesus is acting as God. He still does this in the sacrament of Reconciliation. And notice the friends: our faith can carry others to Jesus.",
+   "lines": [
+    {
+     "v": "Luke 5:21",
+     "means": "\"Who can forgive sins but God alone?\" The question is the answer: Jesus forgives because he is God."
+    }
+   ],
+   "ccc": "Catechism 1441-1442, 1503"
+  },
+  "is40-1": {
+   "kind": "first",
+   "ref": "Isaiah 40:1-11",
+   "read": "Isaiah 40:1-11",
+   "title": "Comfort, comfort my people",
+   "gist": "God tells his prophet to speak tenderly: the exile is over, prepare a road in the desert, God is coming like a shepherd.",
+   "story": "Chapter 40 begins the second part of Isaiah, written for the Jews in exile in Babylon. After long suffering, God says: \"Comfort, O comfort my people.\" A voice cries: prepare the way of the Lord in the wilderness. People fade like grass, but God's word stands forever. Then: \"Here is your God!\" He comes with strength, yet feeds his flock like a shepherd and carries the lambs in his arms.",
+   "names": [
+    "isaiah",
+    "exile",
+    "wilderness",
+    "jerusalem",
+    "zion",
+    "glory"
+   ],
+   "why": "All four Gospels apply \"a voice cries out in the wilderness\" to John the Baptist. Advent hears this as God speaking to us: whatever your exile, God comes to comfort and to carry you home.",
+   "lines": [
+    {
+     "v": "Isaiah 40:3",
+     "means": "Road-building before a royal visit: filling the valleys and levelling the hills. For us it means removing what blocks God from coming into our lives."
+    }
+   ],
+   "see": [
+    "Mark 1:1-4",
+    "John 10:11-14"
+   ]
+  },
+  "mt18-12": {
+   "kind": "gospel",
+   "ref": "Matthew 18:12-14",
+   "read": "Matthew 18:12-14",
+   "title": "The shepherd who looks for one lost sheep",
+   "gist": "A shepherd leaves ninety-nine sheep to search for the one that wandered off.",
+   "story": "Jesus asks a simple question: if one of your hundred sheep goes astray, won't you go looking for it? And when you find it, you rejoice more over that one than over the ninety-nine. \"It is not the will of your Father in heaven that one of these little ones should be lost.\"",
+   "names": [
+    "shepherds",
+    "parable"
+   ],
+   "why": "Paired with Isaiah's shepherd carrying the lambs. No one is too lost for God. He comes looking for each person, one by one.",
+   "ccc": "Catechism 605",
+   "see": [
+    "Luke 15:1-7",
+    "Isaiah 40:11"
+   ]
+  },
+  "is40-25": {
+   "kind": "first",
+   "ref": "Isaiah 40:25-31",
+   "read": "Isaiah 40:25-31",
+   "title": "They shall mount up with wings like eagles",
+   "gist": "The God who made the stars never grows tired, and he gives strength to the weary.",
+   "story": "God asks his discouraged people: to whom will you compare me? Look at the stars: he calls each by name. Why do you say God has forgotten you? \"He gives power to the faint.\" Even young people grow tired, \"but those who wait for the Lord shall renew their strength.\"",
+   "names": [
+    "isaiah",
+    "jacob",
+    "israel"
+   ],
+   "why": "Paired with Jesus' \"Come to me, all you who are weary.\" Waiting on God is not passive: it is where we receive new strength.",
+   "lines": [
+    {
+     "v": "Isaiah 40:31",
+     "means": "\"Wait for the Lord\" (in older Bibles, \"hope in the Lord\") means trusting him patiently. Eagles rise on rising air without flapping hard: God lifts those who rely on him."
+    }
+   ],
+   "see": [
+    "Matthew 11:28-30"
+   ]
+  },
+  "mt11-28": {
+   "kind": "gospel",
+   "ref": "Matthew 11:28-30",
+   "read": "Matthew 11:28-30",
+   "title": "Come to me, all who are weary",
+   "gist": "Jesus invites the tired and burdened to come to him, take his yoke and find rest.",
+   "story": "In Jesus' time, religious teachers spoke of the Law as a \"yoke\", and some made it a heavy burden of rules. Jesus says his yoke is easy and his burden light, because he is \"gentle and humble in heart\".",
+   "names": [
+    "yoke"
+   ],
+   "why": "A yoke is shared by two: Jesus does not take away all burdens, but he carries them with us. Bring to him whatever is heavy today.",
+   "ccc": "Catechism 459, 1658",
+   "see": [
+    "Isaiah 40:28-31"
+   ]
+  },
+  "is41-13": {
+   "kind": "first",
+   "ref": "Isaiah 41:13-20",
+   "read": "Isaiah 41:13-20",
+   "title": "Do not fear, I will help you",
+   "gist": "God holds his small, weak people by the hand and turns the desert into springs of water.",
+   "story": "God calls Israel a \"worm\", small and helpless, yet promises: \"I, the Lord your God, hold your right hand; it is I who say to you, Do not fear, I will help you.\" He will open rivers on bare heights and plant cedars in the desert, so all will know the Lord has done it.",
+   "names": [
+    "isaiah",
+    "jacob",
+    "israel",
+    "wilderness"
+   ],
+   "why": "God's help is greatest when we feel smallest. \"Your Redeemer is the Holy One of Israel.\""
+  },
+  "mt11-11": {
+   "kind": "gospel",
+   "ref": "Matthew 11:11-15",
+   "read": "Matthew 11:11-15",
+   "title": "He is Elijah who is to come",
+   "gist": "Jesus praises John the Baptist as the greatest born of women and says John is the Elijah the prophets promised.",
+   "story": "Jesus says no one greater than John has ever been born, yet \"the least in the kingdom of heaven is greater than he\", because those who receive the new life of the kingdom are raised higher than any prophet. Then he says: \"if you are willing to accept it, he is Elijah who is to come.\"",
+   "names": [
+    "john-baptist",
+    "elijah",
+    "kingdom",
+    "prophet",
+    "law"
+   ],
+   "why": "This answers a common question: is John the Baptist Elijah? Not Elijah reborn, but the one who fulfils the promise of Elijah's return (Malachi 4:5), coming \"in the spirit and power of Elijah\" (Luke 1:17).",
+   "lines": [
+    {
+     "v": "Matthew 11:12",
+     "means": "\"The kingdom of heaven has suffered violence, and the violent take it by force.\" A hard line: it can mean the kingdom is opposed by violent people (John was in prison), or that it takes total commitment, like storming a city, to enter it."
+    }
+   ],
+   "ccc": "Catechism 523, 718-719",
+   "see": [
+    "Malachi 4:5-6",
+    "Luke 1:17"
+   ]
+  },
+  "is48-17": {
+   "kind": "first",
+   "ref": "Isaiah 48:17-19",
+   "read": "Isaiah 48:17-19",
+   "title": "If only you had listened",
+   "gist": "God says sadly that if his people had obeyed, their peace would have flowed like a river.",
+   "story": "God speaks as a teacher who wants the best for his people: \"I am the Lord your God, who teaches you for your own good.\" If they had listened, their prosperity would be like a river and their descendants like the sand.",
+   "names": [
+    "isaiah",
+    "israel"
+   ],
+   "why": "God's commandments are not to limit us but to give us peace. Paired with Jesus' sadness at a generation that refuses every invitation."
+  },
+  "mt11-16": {
+   "kind": "gospel",
+   "ref": "Matthew 11:16-19",
+   "read": "Matthew 11:16-19",
+   "title": "No more excuses",
+   "gist": "Jesus compares people who rejected both John and himself to children who will not play any game.",
+   "story": "Children in the market complain: we played happy music and you would not dance; we played sad music and you would not mourn. John came fasting and they said he had a demon; Jesus came eating and drinking with sinners and they called him a glutton and a drunkard.",
+   "names": [
+    "generation",
+    "john-baptist",
+    "son-of-man",
+    "tax-collector"
+   ],
+   "why": "When we do not want to change, we can always find an excuse. Advent asks: am I open to God however he comes?",
+   "lines": [
+    {
+     "v": "Matthew 11:19",
+     "means": "\"Wisdom is vindicated by her deeds\": the truth of John's and Jesus' ways shows in their fruits."
+    }
+   ]
+  },
+  "sir48-1": {
+   "kind": "first",
+   "ref": "Sirach 48:1-4, 9-11",
+   "read": "Sirach 48:1-11",
+   "title": "Elijah, like a fire",
+   "gist": "A poem in praise of the prophet Elijah, who was taken up in a whirlwind and is to return before the day of the Lord.",
+   "story": "Sirach, written about 180 years before Jesus, praises Israel's great heroes. Elijah \"arose like a fire, and his word burned like a torch\". He shut the heavens (a drought), brought down fire, and was taken up in a whirlwind of fire, in a chariot with horses of fire. Sirach recalls the promise that he will come again to calm God's anger, \"to turn the hearts of parents to their children.\"",
+   "names": [
+    "elijah",
+    "prophet",
+    "jacob"
+   ],
+   "why": "This prepares for the Gospel, where the disciples ask about Elijah's return and Jesus says it has happened in John the Baptist. Sirach is one of the books of the Catholic Bible not found in some other Bibles (and not in the Persian Old Version, so the app shows it in English).",
+   "lines": [
+    {
+     "v": "Sirach 48:10",
+     "means": "The promise of Elijah's return comes from Malachi 4:5-6. \"Turning the hearts of fathers to their sons\" means healing families and bringing people back to God."
+    }
+   ],
+   "ccc": "Catechism 2582-2584",
+   "see": [
+    "1 Kings 18:36-39",
+    "2 Kings 2:11",
+    "Malachi 4:5-6"
+   ]
+  },
+  "mt17-9": {
+   "kind": "gospel",
+   "ref": "Matthew 17:9a, 10-13",
+   "read": "Matthew 17:9-13",
+   "title": "Elijah has already come",
+   "gist": "Coming down from the mountain of the Transfiguration, Jesus explains that the promised Elijah has come in John the Baptist.",
+   "story": "Peter, James and John have just seen Jesus shining with glory, talking with Moses and Elijah. On the way down they ask: the scribes teach that Elijah must come before the Messiah, so where is he? Jesus answers that Elijah has already come, but people did not recognize him and treated him as they pleased. The disciples understand he means John the Baptist, whom Herod had killed. The Son of Man will suffer the same way.",
+   "names": [
+    "elijah",
+    "john-baptist",
+    "scribes",
+    "son-of-man",
+    "peter",
+    "james"
+   ],
+   "why": "Elias in your Bible is Elijah: the same person (Elias is the Greek form). John is not Elijah come back to life; he fulfilled the promise of Malachi by coming \"in the spirit and power of Elijah\" (Luke 1:17). God keeps his promises, but often in ways people do not expect, and so they miss them. Advent trains our eyes to recognize him.",
+   "lines": [
+    {
+     "v": "Matthew 17:11",
+     "means": "\"Elijah is coming and will restore all things\": Jesus first repeats what the scribes taught from Malachi 4:5-6."
+    },
+    {
+     "v": "Matthew 17:12",
+     "means": "Then he gives the surprise: that promise has already come true. John, like Elijah, called people back to God and stood up to a wicked king and queen (Herod and Herodias, as Elijah faced Ahab and Jezebel), and he paid with his life."
+    }
+   ],
+   "ccc": "Catechism 523, 555, 718",
+   "see": [
+    "Malachi 4:5-6",
+    "Luke 1:13-17",
+    "Matthew 11:11-15",
+    "Mark 9:9-13"
+   ]
+  },
+  "jas5-7": {
+   "kind": "second",
+   "ref": "James 5:7-10",
+   "read": "James 5:7-10",
+   "title": "Be patient like a farmer",
+   "gist": "James tells Christians to wait for the Lord's coming patiently, like a farmer waiting for rain and harvest.",
+   "story": "A farmer cannot make the crops grow faster; he waits for the autumn and spring rains. James says: be patient and strengthen your hearts, for the Lord's coming is near. Do not grumble against one another. Look at the prophets, who suffered patiently.",
+   "names": [
+    "prophet",
+    "second-coming"
+   ],
+   "why": "Patience is not giving up. It is trusting that God is working even when we cannot see it, like seeds under the soil."
+  },
+  "mt11-2": {
+   "kind": "gospel",
+   "ref": "Matthew 11:2-11",
+   "read": "Matthew 11:2-11",
+   "title": "\"Are you the one who is to come?\"",
+   "gist": "From prison, John sends to ask if Jesus is the Messiah; Jesus answers with the signs Isaiah promised, then praises John.",
+   "story": "John is in Herod's prison and perhaps confused: he expected a Messiah of fiery judgment. Jesus answers by pointing to what is happening: the blind see, the lame walk, lepers are cleansed, the dead are raised and the poor hear good news, all signs from Isaiah. Then he tells the crowds that John is more than a prophet: he is the messenger Malachi promised.",
+   "names": [
+    "john-baptist",
+    "prophet",
+    "leper",
+    "kingdom",
+    "angel"
+   ],
+   "why": "Even a saint like John had questions. Jesus does not scold him; he gives him evidence and trusts him to see it. Our questions can bring us closer to Jesus too.",
+   "lines": [
+    {
+     "v": "Matthew 11:11",
+     "means": "\"The least in the kingdom of heaven is greater than he\": not an insult to John, but a sign of how great the new life Jesus gives is."
+    }
+   ],
+   "ccc": "Catechism 547-549",
+   "see": [
+    "Isaiah 35:4-6",
+    "Malachi 3:1"
+   ]
+  },
+  "is61-1": {
+   "kind": "first",
+   "ref": "Isaiah 61:1-2a, 10-11",
+   "read": "Isaiah 61:1-11",
+   "title": "The Spirit of the Lord is upon me",
+   "gist": "Someone anointed by God's Spirit is sent to bring good news to the poor and freedom to captives.",
+   "story": "A messenger speaks: \"The spirit of the Lord God is upon me, because the Lord has anointed me; he has sent me to bring good news to the oppressed, to bind up the broken-hearted, to proclaim liberty to the captives.\" Then joy bursts out like a bride and groom dressed for their wedding.",
+   "names": [
+    "isaiah",
+    "holy-spirit",
+    "anoint",
+    "righteous",
+    "bridegroom"
+   ],
+   "why": "Jesus read this very passage in the synagogue of Nazareth and said, \"Today this scripture has been fulfilled in your hearing\" (Luke 4:21). The Anointed One is Jesus, the Christ. Gaudete Sunday rejoices because he has come.",
+   "ccc": "Catechism 714, 436",
+   "see": [
+    "Luke 4:16-21"
+   ]
+  },
+  "1th5-16": {
+   "kind": "second",
+   "ref": "1 Thessalonians 5:16-24",
+   "read": "1 Thessalonians 5:16-24",
+   "title": "Rejoice always, pray without ceasing",
+   "gist": "Paul gives short rules for Christian life: rejoice, pray always, give thanks in everything.",
+   "story": "At the end of his letter, Paul lists simple commands: \"Rejoice always, pray without ceasing, give thanks in all circumstances.\" Do not quench the Spirit; hold on to what is good. And he prays that God will make them holy through and through.",
+   "names": [
+    "paul",
+    "holy-spirit"
+   ],
+   "why": "Gaudete means \"Rejoice\". Christian joy is not a mood: it comes from knowing that \"the one who calls you is faithful, and he will do this.\"",
+   "ccc": "Catechism 2742-2745"
+  },
+  "jn1-6": {
+   "kind": "gospel",
+   "ref": "John 1:6-8, 19-28",
+   "read": "John 1:19-28",
+   "title": "\"I am not the Messiah\"",
+   "gist": "Leaders from Jerusalem ask John the Baptist who he is; he says he is only a voice preparing the way.",
+   "story": "Priests and Levites come to question John. Are you the Messiah? No. Are you Elijah? \"I am not.\" The prophet? No. He says: \"I am the voice of one crying out in the wilderness, Make straight the way of the Lord.\" Among them stands one they do not know, whose sandal he is not worthy to untie.",
+   "names": [
+    "john-baptist",
+    "christ",
+    "elijah",
+    "prophet",
+    "priest",
+    "levite",
+    "pharisees",
+    "baptism"
+   ],
+   "why": "Why does John say \"I am not Elijah\" when Jesus says he is? John means he is not Elijah himself, come back from heaven. Jesus means John fulfils the role promised to Elijah. Both are true. John's greatness is pointing away from himself to Jesus.",
+   "lines": [
+    {
+     "v": "John 1:21",
+     "means": "\"The prophet\" means the prophet like Moses that God promised in Deuteronomy 18:15. The people were expecting several figures; John is none of them, only the voice before the Word."
+    }
+   ],
+   "ccc": "Catechism 719",
+   "see": [
+    "Isaiah 40:3",
+    "Matthew 17:10-13"
+   ]
+  },
+  "zep3-14": {
+   "kind": "first",
+   "ref": "Zephaniah 3:14-18a",
+   "read": "Zephaniah 3:14-18",
+   "title": "Sing aloud, daughter Zion!",
+   "gist": "The prophet calls Jerusalem to shout for joy, because the Lord is in her midst and rejoices over her with singing.",
+   "story": "After many warnings, Zephaniah ends with joy: God has taken away the judgments against you; \"the King of Israel, the Lord, is in your midst; you shall fear disaster no more.\" Most amazing of all: God himself \"will rejoice over you with gladness... he will exult over you with loud singing.\"",
+   "names": [
+    "zephaniah",
+    "zion",
+    "jerusalem",
+    "israel"
+   ],
+   "why": "The angel's greeting to Mary, \"Rejoice... the Lord is with you\", echoes these words: Mary is the true daughter Zion, and God comes to dwell within her. It is a joyful thought: God sings over you.",
+   "ccc": "Catechism 2676",
+   "see": [
+    "Luke 1:28-31"
+   ]
+  },
+  "phil4-4": {
+   "kind": "second",
+   "ref": "Philippians 4:4-7",
+   "read": "Philippians 4:4-7",
+   "title": "Rejoice in the Lord always",
+   "gist": "Paul tells the Philippians to rejoice, be gentle and not worry, but bring everything to God in prayer.",
+   "story": "\"Rejoice in the Lord always; again I will say, Rejoice. The Lord is near.\" Do not worry about anything, but in everything make your requests known to God with thanksgiving, and God's peace will guard your hearts.",
+   "names": [
+    "paul"
+   ],
+   "why": "The Latin first word of this Sunday's Mass, \"Gaudete\" (Rejoice), comes from here, which is why it is called Gaudete Sunday and the rose candle is lit.",
+   "ccc": "Catechism 2633"
+  },
+  "lk3-10": {
+   "kind": "gospel",
+   "ref": "Luke 3:10-18",
+   "read": "Luke 3:10-18",
+   "title": "\"What should we do?\"",
+   "gist": "People ask John the Baptist how to change their lives, and he gives practical answers to each.",
+   "story": "The crowds, tax collectors and soldiers each ask John, \"What then should we do?\" His answers are concrete: whoever has two coats must share with someone who has none; tax collectors must not take more than they should; soldiers must not bully people or extort money. John points to one coming after him who will baptize with the Holy Spirit and fire.",
+   "names": [
+    "john-baptist",
+    "tax-collector",
+    "baptism",
+    "holy-spirit",
+    "christ"
+   ],
+   "why": "Repentance shows in ordinary life: in our money, our work and how we treat people. Ask John's question today: what should I do?",
+   "lines": [
+    {
+     "v": "Luke 3:17",
+     "means": "A \"winnowing fork\" tossed grain in the air so the wind blew away the useless husks (chaff). It is a picture of judgment sorting out what is good and true in us."
+    }
+   ],
+   "ccc": "Catechism 535, 696"
+  },
+  "num24-2": {
+   "kind": "first",
+   "ref": "Numbers 24:2-7, 15-17a",
+   "read": "Numbers 24:15-17",
+   "title": "A star shall come out of Jacob",
+   "gist": "A foreign seer, hired to curse Israel, instead foresees a king rising like a star.",
+   "story": "Israel is camped near Moab. The king of Moab pays Balaam to curse them, but God's spirit comes upon Balaam and he can only bless: \"How fair are your tents, O Jacob!\" Then he sees far ahead: \"a star shall come out of Jacob, and a sceptre shall rise out of Israel.\"",
+   "names": [
+    "balaam",
+    "jacob",
+    "israel",
+    "star",
+    "moab"
+   ],
+   "why": "The star and sceptre are signs of a king. Christians connect this with the star that led the wise men from the East to Jesus. God can speak through unlikely people.",
+   "see": [
+    "Matthew 2:1-2",
+    "Revelation 22:16"
+   ]
+  },
+  "mt21-23": {
+   "kind": "gospel",
+   "ref": "Matthew 21:23-27",
+   "read": "Matthew 21:23-27",
+   "title": "By what authority?",
+   "gist": "The chief priests challenge Jesus' authority; he answers with a question about John's baptism.",
+   "story": "Jesus is teaching in the Temple days before his death. The leaders ask: who gave you the right to do these things? Jesus asks back: was John's baptism from heaven or from humans? They are trapped: if they say heaven, why did they not believe John? If human, the crowds will turn on them. So they say \"We do not know.\"",
+   "names": [
+    "chief-priests",
+    "temple",
+    "john-baptist",
+    "baptism"
+   ],
+   "why": "Jesus does not avoid the question; he exposes that they are not really looking for the truth. Honest searching, even with doubts, opens the door; refusing to answer the truth closes it."
+  },
+  "zep3-1": {
+   "kind": "first",
+   "ref": "Zephaniah 3:1-2, 9-13",
+   "read": "Zephaniah 3:9-13",
+   "title": "A humble and lowly people",
+   "gist": "God will purify the nations and leave in Jerusalem a humble remnant who trust in him.",
+   "story": "Zephaniah first scolds Jerusalem, which \"has listened to no voice\". Then God promises to change the lips of the peoples so all can call on his name, and to remove the proud. He will leave \"a people humble and lowly\" who seek refuge in the Lord.",
+   "names": [
+    "zephaniah",
+    "remnant",
+    "jerusalem"
+   ],
+   "why": "God builds his people not from the proud and powerful but from the humble who trust him, the kind of people who welcomed Jesus."
+  },
+  "mt21-28": {
+   "kind": "gospel",
+   "ref": "Matthew 21:28-32",
+   "read": "Matthew 21:28-32",
+   "title": "The son who changed his mind",
+   "gist": "A father has two sons: one says no but then goes to work, the other says yes but does not go.",
+   "story": "Jesus tells this parable to the chief priests and elders. Which son did the father's will? The first, who changed his mind. Then Jesus says that tax collectors and prostitutes are entering God's kingdom ahead of them, because they believed John and changed their lives, while the leaders did not.",
+   "names": [
+    "parable",
+    "chief-priests",
+    "tax-collector",
+    "john-baptist",
+    "kingdom",
+    "righteous"
+   ],
+   "why": "It is never too late to change your answer to God. What matters is not our first word but what we finally do.",
+   "ccc": "Catechism 546, 1433"
+  },
+  "is45-6": {
+   "kind": "first",
+   "ref": "Isaiah 45:6b-8, 18, 21b-25",
+   "read": "Isaiah 45:6-8",
+   "title": "Let the skies rain down the Righteous One",
+   "gist": "There is one God, creator of all; may salvation rain from heaven and spring up from the earth.",
+   "story": "God says: \"I am the Lord, and there is no other.\" He made light and darkness. Then a beautiful prayer: \"Shower, O heavens, from above, and let the skies rain down righteousness; let the earth open, that salvation may spring up.\" Every knee will bow to him.",
+   "names": [
+    "isaiah",
+    "righteous",
+    "cyrus"
+   ],
+   "why": "The Latin of verse 8, \"Rorate caeli\", is a famous Advent chant. Christians hear it as a prayer for Christ, who came from heaven and was born of the earth, of Mary.",
+   "see": [
+    "Philippians 2:10-11"
+   ]
+  },
+  "lk7-18": {
+   "kind": "gospel",
+   "ref": "Luke 7:18b-23",
+   "read": "Luke 7:18-23",
+   "title": "Go and tell John what you have seen",
+   "gist": "John's disciples ask Jesus if he is the one; Jesus heals many and tells them to report what they saw.",
+   "story": "Two of John's disciples ask, \"Are you the one who is to come, or are we to wait for another?\" At that very hour Jesus cures many people. He tells them to report: the blind see, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor hear good news.",
+   "names": [
+    "john-baptist",
+    "leper",
+    "disciple"
+   ],
+   "why": "Jesus answers with deeds, fulfilling Isaiah. \"Blessed is anyone who takes no offence at me\": happy are those who accept Jesus as he is, not as they expected.",
+   "ccc": "Catechism 547-549",
+   "see": [
+    "Isaiah 35:5-6",
+    "Isaiah 61:1"
+   ]
+  },
+  "is54-1": {
+   "kind": "first",
+   "ref": "Isaiah 54:1-10",
+   "read": "Isaiah 54:5-10",
+   "title": "My steadfast love shall not depart from you",
+   "gist": "God speaks to his people like a husband taking back his wife, promising a love stronger than mountains.",
+   "story": "God tells the childless, abandoned woman (a picture of Jerusalem after the exile) to sing, because she will have many children. \"Your Maker is your husband.\" For a brief moment he turned away, but with everlasting love he will have compassion. As he promised Noah never to flood the earth again, he promises never to stop loving.",
+   "names": [
+    "isaiah",
+    "bridegroom",
+    "noah",
+    "covenant",
+    "exile"
+   ],
+   "why": "One of the most tender passages in the Bible: \"the mountains may depart... but my steadfast love shall not depart from you.\" Whatever you have been through, this is God's word to you.",
+   "lines": [
+    {
+     "v": "Isaiah 54:10",
+     "means": "Mountains seem the most solid thing there is. God's love is more solid still."
+    }
+   ],
+   "see": [
+    "Hosea 2:14-20"
+   ]
+  },
+  "lk7-24": {
+   "kind": "gospel",
+   "ref": "Luke 7:24-30",
+   "read": "Luke 7:24-30",
+   "title": "What did you go out to see?",
+   "gist": "Jesus asks the crowds what they expected of John, and calls him more than a prophet.",
+   "story": "People went out to the desert to see John. Not a reed shaken by the wind (someone weak), nor a man in fine clothes (they live in palaces), but a prophet, and more: the messenger sent ahead of the Lord. The ordinary people and tax collectors accepted John's baptism; the Pharisees and lawyers rejected God's plan for themselves.",
+   "names": [
+    "john-baptist",
+    "prophet",
+    "tax-collector",
+    "pharisees",
+    "wilderness"
+   ],
+   "why": "What do we go to church to see? Jesus invites us to look for God's messengers in unlikely, humble places.",
+   "see": [
+    "Malachi 3:1"
+   ]
+  },
+  "is56-1": {
+   "kind": "first",
+   "ref": "Isaiah 56:1-3a, 6-8",
+   "read": "Isaiah 56:1-7",
+   "title": "A house of prayer for all peoples",
+   "gist": "God welcomes foreigners who love him: his house will be called a house of prayer for all peoples.",
+   "story": "After the exile, some worried that foreigners could never belong to God's people. God says: foreigners who join themselves to the Lord, love his name and keep his Sabbath, \"I will bring to my holy mountain, and make them joyful in my house of prayer.\"",
+   "names": [
+    "isaiah",
+    "gentiles",
+    "sabbath",
+    "temple",
+    "covenant"
+   ],
+   "why": "Jesus quoted this when he cleared the Temple. A beautiful word for newcomers: there is a place for you in God's house.",
+   "lines": [
+    {
+     "v": "Isaiah 56:7",
+     "means": "\"My house shall be called a house of prayer for all peoples.\" No one is a stranger to God."
+    }
+   ],
+   "ccc": "Catechism 583-584",
+   "see": [
+    "Mark 11:15-17"
+   ]
+  },
+  "jn5-33": {
+   "kind": "gospel",
+   "ref": "John 5:33-36",
+   "read": "John 5:33-36",
+   "title": "A burning and shining lamp",
+   "gist": "Jesus says John was a lamp, but the works the Father gives him to do are a greater witness.",
+   "story": "Jesus speaks to leaders who questioned him. You sent messengers to John, and he testified to the truth. \"He was a burning and shining lamp.\" But I have a testimony greater than John's: the works that the Father has given me to complete show that the Father has sent me.",
+   "names": [
+    "john-baptist"
+   ],
+   "why": "John was a lamp; Jesus is the Light. Christians are called to be lamps too, shining with a light that is not their own.",
+   "see": [
+    "John 1:6-9"
+   ]
+  },
+  "is7-10": {
+   "kind": "first",
+   "ref": "Isaiah 7:10-14",
+   "read": "Isaiah 7:10-14",
+   "title": "The virgin shall conceive: Emmanuel",
+   "gist": "A frightened king refuses to ask God for a sign; God gives one anyway: a child named Emmanuel, \"God with us\".",
+   "story": "About 735 years before Jesus, King Ahaz of Judah was terrified because two kingdoms were attacking Jerusalem. Isaiah told him to trust God and ask for a sign. Ahaz refused, pretending to be pious, because he had already decided to rely on the Assyrian empire instead. Isaiah answered: the Lord himself will give you a sign: the virgin shall conceive and bear a son, and shall name him Emmanuel.",
+   "names": [
+    "ahaz",
+    "isaiah",
+    "virgin",
+    "emmanuel",
+    "david"
+   ],
+   "why": "In Ahaz's day the sign meant a royal child would be born, showing God had not abandoned David's family. The Gospel of Matthew sees its full meaning in Jesus, born of the Virgin Mary: God truly with us.",
+   "lines": [
+    {
+     "v": "Isaiah 7:14",
+     "means": "The Hebrew word means a young woman; the Greek translation, used by the first Christians, says \"virgin\". Matthew reads it as a prophecy of Jesus' virgin birth, which the Church believes."
+    }
+   ],
+   "ccc": "Catechism 497",
+   "see": [
+    "Matthew 1:22-23"
+   ]
+  },
+  "rom1-1": {
+   "kind": "second",
+   "ref": "Romans 1:1-7",
+   "read": "Romans 1:1-7",
+   "title": "Descended from David, declared Son of God",
+   "gist": "Paul introduces himself and sums up the Gospel: Jesus is the Son of David by birth and Son of God in power.",
+   "story": "Paul begins his greatest letter by describing the good news, \"promised beforehand through his prophets\": Jesus \"was descended from David according to the flesh and was declared to be Son of God with power... by resurrection from the dead.\"",
+   "names": [
+    "paul",
+    "son-of-david",
+    "son-of-god",
+    "apostle",
+    "gentiles"
+   ],
+   "why": "In one sentence, Paul gives what Christmas is about: Jesus is truly human, from David's family, and truly God.",
+   "ccc": "Catechism 437, 445"
+  },
+  "mt1-18": {
+   "kind": "gospel",
+   "ref": "Matthew 1:18-24",
+   "read": "Matthew 1:18-24",
+   "title": "Joseph, do not be afraid",
+   "gist": "Joseph learns that Mary is with child by the Holy Spirit, and in a dream an angel tells him to take her as his wife.",
+   "story": "Mary and Joseph were engaged, which in Jewish law was already a binding marriage, but they did not yet live together. Joseph discovers that Mary is pregnant. Being \"a righteous man\" and not wanting to shame her, he plans to end it quietly. An angel tells him in a dream that the child is from the Holy Spirit and that he must name him Jesus, \"for he will save his people from their sins.\" Joseph wakes and obeys.",
+   "names": [
+    "joseph",
+    "mary",
+    "holy-spirit",
+    "angel",
+    "righteous",
+    "emmanuel",
+    "virgin"
+   ],
+   "why": "Joseph says nothing in the Gospels, but he listens to God and acts. By naming the child, he makes Jesus legally his son, part of David's family. Matthew sees Isaiah's promise come true: Emmanuel, God with us.",
+   "lines": [
+    {
+     "v": "Matthew 1:19",
+     "means": "\"Her husband Joseph, being a righteous man (in older Bibles, a just man)\": he was faithful to God's law and also merciful. He did not want Mary disgraced."
+    },
+    {
+     "v": "Matthew 1:25",
+     "means": "\"He knew her not until she had borne a son\" does not mean they had relations afterwards. \"Until\" only says what happened up to that point; the Church believes Mary remained a virgin."
+    }
+   ],
+   "ccc": "Catechism 437, 497, 532",
+   "see": [
+    "Isaiah 7:14"
+   ]
+  },
+  "2sm7-1": {
+   "kind": "first",
+   "ref": "2 Samuel 7:1-5, 8b-12, 14a, 16",
+   "read": "2 Samuel 7:1-16",
+   "title": "I will build you a house",
+   "gist": "David wants to build God a house; God promises instead to build David a \"house\", a royal family that will last forever.",
+   "story": "King David, settled in his palace, feels bad that God's ark is still in a tent. The prophet Nathan brings God's answer: \"Are you the one to build me a house?\" God reminds David that he took him from following sheep, and promises: I will raise up your offspring after you; I will be a father to him, and he shall be a son to me. \"Your throne shall be established forever.\"",
+   "names": [
+    "david",
+    "ark",
+    "tabernacle",
+    "covenant"
+   ],
+   "why": "This promise is why the Messiah was expected from David's family, and why the angel tells Mary that her son will receive \"the throne of his ancestor David\" and reign forever. Jesus is the King who fulfils God's promise to David.",
+   "lines": [
+    {
+     "v": "2 Samuel 7:16",
+     "means": "\"Your house\" here means a dynasty, a family line of kings. When David's kings lost their throne in 587 BC, people kept hoping in this promise, until Jesus."
+    }
+   ],
+   "ccc": "Catechism 709, 439",
+   "see": [
+    "Luke 1:31-33",
+    "Psalms 89:1-4"
+   ]
+  },
+  "rom16-25": {
+   "kind": "second",
+   "ref": "Romans 16:25-27",
+   "read": "Romans 16:25-27",
+   "title": "The mystery kept secret for long ages",
+   "gist": "Paul ends his letter praising God for revealing his long-hidden plan to all nations.",
+   "story": "Paul's closing prayer gives glory to God who has made known \"the mystery that was kept secret for long ages\" and is now revealed through the prophetic writings to all nations, so they may believe and obey.",
+   "names": [
+    "paul",
+    "gentiles",
+    "glory"
+   ],
+   "why": "God's plan was hidden in the promises of the Old Testament and is now revealed in Jesus. Christmas is that mystery coming into the open."
+  },
+  "lk1-26": {
+   "kind": "gospel",
+   "ref": "Luke 1:26-38",
+   "read": "Luke 1:26-38",
+   "title": "Let it be with me according to your word",
+   "gist": "The angel Gabriel announces to Mary that she will conceive God's Son by the Holy Spirit, and she says yes.",
+   "story": "In Nazareth, Gabriel greets Mary: \"Hail, full of grace, the Lord is with you.\" She is troubled. He tells her she will bear a son named Jesus, who will be called Son of the Most High and receive David's throne forever. She asks how, since she is a virgin. The Holy Spirit will come upon her, the power of the Most High will overshadow her. Even her old relative Elizabeth is with child, \"for nothing will be impossible with God.\" Mary answers: \"Here am I, the servant of the Lord.\"",
+   "names": [
+    "gabriel",
+    "mary",
+    "nazareth",
+    "joseph",
+    "david",
+    "grace",
+    "holy-spirit",
+    "son-of-god",
+    "elizabeth",
+    "handmaid",
+    "virgin"
+   ],
+   "why": "This is the Annunciation, the moment God became man in Mary's womb. Mary's free \"yes\" opened the door. The first words of the Hail Mary and of the Angelus come from here.",
+   "lines": [
+    {
+     "v": "Luke 1:28",
+     "means": "\"Full of grace\" (older translation) or \"favoured one\": God had filled Mary with his grace from the start. This is why the Church celebrates her Immaculate Conception."
+    },
+    {
+     "v": "Luke 1:35",
+     "means": "\"Overshadow\" recalls the cloud of God's presence that covered the tent of meeting in the desert: Mary becomes God's new dwelling place."
+    }
+   ],
+   "ccc": "Catechism 484-494, 2617",
+   "see": [
+    "2 Samuel 7:12-16",
+    "Isaiah 7:14"
+   ]
+  },
+  "mic5-2": {
+   "kind": "first",
+   "ref": "Micah 5:2-5a",
+   "read": "Micah 5:2-5",
+   "title": "O Bethlehem, small among the clans",
+   "gist": "From little Bethlehem, God will bring a ruler who will shepherd his people in the strength of the Lord.",
+   "story": "Micah, a country prophet in Isaiah's time, says that the future ruler of Israel will not come from mighty Jerusalem but from Bethlehem, David's small hometown. His origin is \"from of old\". He will stand and feed his flock, and \"he shall be the one of peace.\"",
+   "names": [
+    "micah",
+    "bethlehem",
+    "israel",
+    "shepherds"
+   ],
+   "why": "When the wise men ask where the Messiah is to be born, the scribes quote this verse. God likes to start great things in small places.",
+   "see": [
+    "Matthew 2:1-6"
+   ]
+  },
+  "heb10-5": {
+   "kind": "second",
+   "ref": "Hebrews 10:5-10",
+   "read": "Hebrews 10:5-10",
+   "title": "\"A body you have prepared for me\"",
+   "gist": "Christ came into the world to do God's will by offering his own body, once for all.",
+   "story": "The Letter to the Hebrews puts the words of Psalm 40 in Jesus' mouth as he comes into the world: you did not want animal sacrifices, \"but a body you have prepared for me... I have come to do your will.\" By that will we are made holy through the offering of Jesus' body once for all.",
+   "names": [
+    "sacrifice",
+    "law"
+   ],
+   "why": "Christmas and Good Friday belong together: the Son takes a body at Christmas in order to give it for us on the cross, and in the Eucharist.",
+   "ccc": "Catechism 462, 606-607",
+   "see": [
+    "Psalms 40:6-8"
+   ]
+  },
+  "lk1-39": {
+   "kind": "gospel",
+   "ref": "Luke 1:39-45",
+   "read": "Luke 1:39-45",
+   "title": "Blessed are you among women",
+   "gist": "Mary hurries to visit Elizabeth; John leaps in Elizabeth's womb and she blesses Mary.",
+   "story": "After the angel's visit, Mary travels to the hill country of Judea to see Elizabeth, who is six months pregnant. At Mary's greeting, the baby John leaps for joy, and Elizabeth, filled with the Holy Spirit, cries out: \"Blessed are you among women, and blessed is the fruit of your womb. And why has this happened to me, that the mother of my Lord comes to me?\"",
+   "names": [
+    "mary",
+    "elizabeth",
+    "john-baptist",
+    "holy-spirit",
+    "judea",
+    "ark"
+   ],
+   "why": "This is the Visitation. Elizabeth's words are the second line of the Hail Mary. Calling Mary \"mother of my Lord\" is why we call her Mother of God. Even unborn, John begins his mission: pointing to Jesus with joy.",
+   "lines": [
+    {
+     "v": "Luke 1:43",
+     "means": "Luke echoes 2 Samuel 6, when David asked \"How can the ark of the Lord come to me?\" and danced before it. Mary carries God within her, like a new Ark of the Covenant."
+    }
+   ],
+   "ccc": "Catechism 495, 717, 2676",
+   "see": [
+    "2 Samuel 6:9-15"
+   ]
+  },
+  "gn49-2": {
+   "kind": "first",
+   "ref": "Genesis 49:2, 8-10",
+   "read": "Genesis 49:8-10",
+   "title": "The sceptre shall not depart from Judah",
+   "gist": "On his deathbed, Jacob blesses his son Judah and promises that kingship will come from his tribe.",
+   "story": "Old Jacob gathers his twelve sons. To Judah he says that his brothers will praise him, he is a lion's cub, and \"the sceptre shall not depart from Judah... until he comes to whom it belongs, and the obedience of the peoples is his.\"",
+   "names": [
+    "jacob",
+    "judah",
+    "israel"
+   ],
+   "why": "King David came from Judah, and so does Jesus, called \"the Lion of the tribe of Judah\". From December 17, Advent turns to the final preparation for Christmas, starting with Jesus' family roots.",
+   "see": [
+    "Revelation 5:5",
+    "Matthew 1:1-3"
+   ]
+  },
+  "mt1-1": {
+   "kind": "gospel",
+   "ref": "Matthew 1:1-17",
+   "read": "Matthew 1:1-17",
+   "title": "The family tree of Jesus",
+   "gist": "Matthew lists Jesus' ancestors from Abraham through King David to Joseph, the husband of Mary.",
+   "story": "The list runs in three groups of fourteen generations: from Abraham to David, from David to the exile in Babylon, and from the exile to Jesus. It includes great kings and wicked ones, and four women, some of them foreigners or with complicated stories: Tamar, Rahab, Ruth and Bathsheba (\"the wife of Uriah\"). It ends: \"Jacob the father of Joseph the husband of Mary, of whom Jesus was born, who is called the Messiah.\"",
+   "names": [
+    "abraham",
+    "david",
+    "exile",
+    "joseph",
+    "mary",
+    "christ",
+    "begot",
+    "ruth"
+   ],
+   "why": "Why read a list of names? Because it shows that Jesus is the real fulfilment of God's promises to Abraham and David, and that God works through real, messy families. Notice the last line changes: Joseph is not called Jesus' father, because Jesus was born of Mary by the Holy Spirit.",
+   "lines": [
+    {
+     "v": "Matthew 1:16",
+     "means": "\"Begot\" (in older Bibles) means \"was the father of\". It is used for every generation until Joseph, then it stops: Jesus was born of Mary."
+    }
+   ],
+   "ccc": "Catechism 437",
+   "see": [
+    "Genesis 12:1-3",
+    "2 Samuel 7:12-16"
+   ]
+  },
+  "jer23-5": {
+   "kind": "first",
+   "ref": "Jeremiah 23:5-8",
+   "read": "Jeremiah 23:5-8",
+   "title": "A righteous Branch for David",
+   "gist": "God promises a good king from David's line, called \"The Lord is our righteousness\", who will gather the scattered people.",
+   "story": "Jeremiah has just condemned the bad kings, the \"shepherds\" who scattered God's flock. Now God promises: I will raise up for David a righteous Branch who will reign wisely. People will no longer remember only the Exodus from Egypt, but a new, greater return from every land where God scattered them.",
+   "names": [
+    "jeremiah",
+    "shoot",
+    "david",
+    "righteous",
+    "judah",
+    "israel",
+    "egypt"
+   ],
+   "why": "Paired with the Gospel where Joseph, of David's family, gives Jesus his name. Jesus is the righteous Branch and the true Shepherd.",
+   "see": [
+    "Isaiah 11:1-5",
+    "Jeremiah 33:14-16"
+   ]
+  },
+  "jgs13-2": {
+   "kind": "first",
+   "ref": "Judges 13:2-7, 24-25a",
+   "read": "Judges 13:2-25",
+   "title": "An angel promises Samson's birth",
+   "gist": "An angel tells a woman who could not have children that she will bear a son, set apart for God.",
+   "story": "In the time before Israel had kings, Manoah's wife was barren. The angel of the Lord appears and says she will have a son who will be a Nazirite (dedicated to God, never cutting his hair or drinking wine) and who will begin to save Israel from the Philistines. The boy, Samson, is born, and the Lord blesses him.",
+   "names": [
+    "manoah",
+    "samson",
+    "angel"
+   ],
+   "why": "Paired with the announcement of John the Baptist's birth to Zechariah: in both, God brings life where there was none, and the child is consecrated from the womb. God loves to work through impossible situations.",
+   "see": [
+    "Luke 1:13-17"
+   ]
+  },
+  "lk1-5": {
+   "kind": "gospel",
+   "ref": "Luke 1:5-25",
+   "read": "Luke 1:5-25",
+   "title": "Your prayer has been heard",
+   "gist": "The angel Gabriel tells the old priest Zechariah in the Temple that his wife Elizabeth will bear a son, John.",
+   "story": "Zechariah and Elizabeth are good people, but old and childless. When it is Zechariah's turn to offer incense in the Temple, Gabriel appears: your prayer has been heard; Elizabeth will bear a son, you will name him John, he will be filled with the Holy Spirit and go before the Lord \"with the spirit and power of Elijah\". Zechariah doubts, so he is unable to speak until the promise comes true.",
+   "names": [
+    "zechariah",
+    "elizabeth",
+    "priest",
+    "temple",
+    "gabriel",
+    "john-baptist",
+    "elijah",
+    "holy-spirit",
+    "aaron"
+   ],
+   "why": "This verse explains the link between John and Elijah: John is not Elijah reborn, but carries his spirit and power to prepare people for Jesus. God answered a prayer that Zechariah had probably given up on.",
+   "lines": [
+    {
+     "v": "Luke 1:17",
+     "means": "\"To turn the hearts of the fathers to the children\": these are Malachi's words about Elijah (Malachi 4:6), now applied to John."
+    }
+   ],
+   "ccc": "Catechism 717-718",
+   "see": [
+    "Malachi 4:5-6",
+    "Judges 13:2-7"
+   ]
+  },
+  "song2-8": {
+   "kind": "first",
+   "ref": "Song of Songs 2:8-14",
+   "read": "Song of Songs 2:8-14",
+   "title": "My beloved comes leaping over the mountains",
+   "gist": "A love poem: the beloved comes running and calls his bride to come away, for winter is past.",
+   "story": "The Song of Songs is a book of love poetry. Here the bride hears her beloved coming, leaping like a gazelle over the hills. He calls: \"Arise, my love, my fair one, and come away; for now the winter is past... the flowers appear on the earth.\"",
+   "names": [
+    "bridegroom"
+   ],
+   "why": "Jews and Christians have always read this as a picture of God's love for his people and for each soul. Today (Dec 21) the Church reads it beside the Visitation: Mary hurries over the hills, and Jesus, the Bridegroom, is coming. (The priest may choose Zephaniah 3:14-18a instead.)",
+   "see": [
+    "Luke 1:39-45"
+   ]
+  },
+  "1sm1-24": {
+   "kind": "first",
+   "ref": "1 Samuel 1:24-28",
+   "read": "1 Samuel 1:24-28",
+   "title": "Hannah gives her son to the Lord",
+   "gist": "Hannah brings the boy Samuel to the sanctuary and gives him to God, who answered her prayer.",
+   "story": "Hannah had begged God for a child. When Samuel is weaned, she brings him to the old priest Eli at Shiloh with an offering and says: \"For this child I prayed; and the Lord has granted me the petition... Therefore I have lent him to the Lord; as long as he lives, he is given to the Lord.\"",
+   "names": [
+    "hannah",
+    "samuel",
+    "eli"
+   ],
+   "why": "Hannah's song of thanks (1 Samuel 2) is the model for Mary's Magnificat, read in today's Gospel. Both women give back to God the child he gave them.",
+   "see": [
+    "1 Samuel 2:1-10",
+    "Luke 1:46-55"
+   ]
+  },
+  "lk1-46": {
+   "kind": "gospel",
+   "ref": "Luke 1:46-56",
+   "read": "Luke 1:46-56",
+   "title": "My soul magnifies the Lord",
+   "gist": "Mary sings with joy that God has looked on her lowliness and turned the world upside down for the humble.",
+   "story": "At Elizabeth's house Mary bursts into song: \"My soul magnifies the Lord, and my spirit rejoices in God my Saviour.\" God has looked on his lowly servant; all generations will call her blessed. He has brought down the powerful and lifted up the lowly, filled the hungry and sent the rich away empty, keeping his promise to Abraham.",
+   "names": [
+    "magnificat",
+    "mary",
+    "handmaid",
+    "abraham",
+    "israel"
+   ],
+   "why": "This is the Magnificat, sung by the Church every evening. Mary is not proud of herself; she praises what God has done. Her song shows how God sees the world: on the side of the poor and humble.",
+   "lines": [
+    {
+     "v": "Luke 1:48",
+     "means": "\"All generations will call me blessed.\" Honouring Mary is not taking glory from God: Scripture itself foretells it, and we do it every time we pray the Hail Mary."
+    }
+   ],
+   "ccc": "Catechism 2619, 2675, 971",
+   "see": [
+    "1 Samuel 2:1-10"
+   ]
+  },
+  "mal3-1": {
+   "kind": "first",
+   "ref": "Malachi 3:1-4; 4:5-6",
+   "read": "Malachi 4:5-6",
+   "title": "I will send you the prophet Elijah",
+   "gist": "God promises to send a messenger, Elijah, to prepare his people before the great day of the Lord.",
+   "story": "Malachi, the last of the prophets, speaks God's promise: \"I am sending my messenger to prepare the way before me, and the Lord whom you seek will suddenly come to his temple.\" He will purify his people like a refiner's fire. And: \"I will send you the prophet Elijah before the great and terrible day of the Lord comes. He will turn the hearts of parents to their children.\"",
+   "names": [
+    "malachi",
+    "elijah",
+    "day-of-the-lord",
+    "temple",
+    "angel",
+    "levite"
+   ],
+   "why": "This is the promise behind the question \"Is John the Baptist Elijah?\" The Gospels answer: John is the messenger, who came in the spirit of Elijah. In the Lectionary this is Malachi 3:1-4, 23-24; in Catholic and Persian Bibles, the last verses are numbered Malachi 4:5-6.",
+   "lines": [
+    {
+     "v": "Malachi 4:5",
+     "means": "Elias in the Douay-Rheims, Elijah in modern Bibles: same prophet."
+    },
+    {
+     "v": "Malachi 3:2",
+     "means": "\"Who shall stand to see him?\" He is like a refiner's fire and the fuller's herb (a strong soap for whitening cloth): God's coming purifies us, burning away what is false, so that what is precious remains."
+    }
+   ],
+   "ccc": "Catechism 718",
+   "see": [
+    "Luke 1:17",
+    "Matthew 11:10-14",
+    "Matthew 17:10-13"
+   ]
+  },
+  "lk1-57": {
+   "kind": "gospel",
+   "ref": "Luke 1:57-66",
+   "read": "Luke 1:57-66",
+   "title": "His name is John",
+   "gist": "Elizabeth gives birth; Zechariah writes \"His name is John\" and can speak again.",
+   "story": "Neighbours rejoice with Elizabeth. At the circumcision on the eighth day they want to name the baby Zechariah after his father, but Elizabeth says, \"He is to be called John.\" They ask Zechariah, who writes on a tablet: \"His name is John.\" At once his mouth is opened and he praises God. Everyone wonders: \"What then will this child become?\"",
+   "names": [
+    "elizabeth",
+    "zechariah",
+    "john-baptist",
+    "judea"
+   ],
+   "why": "John means \"God is gracious\". By obeying the angel, Zechariah moves from doubt to praise. Tomorrow's Gospel is the song he sings."
+  },
+  "lk1-67": {
+   "kind": "gospel",
+   "ref": "Luke 1:67-79",
+   "read": "Luke 1:67-79",
+   "title": "The dawn from on high will break upon us",
+   "gist": "Zechariah, filled with the Holy Spirit, praises God for keeping his promises and tells baby John his mission.",
+   "story": "Zechariah's song, the Benedictus, blesses God who has visited his people and raised up \"a mighty saviour\" in David's house, as he promised to Abraham. Then he speaks to his son: \"You, child, will be called the prophet of the Most High; for you will go before the Lord to prepare his ways.\" The dawn from on high will shine on those who sit in darkness.",
+   "names": [
+    "zechariah",
+    "holy-spirit",
+    "david",
+    "abraham",
+    "covenant",
+    "john-baptist",
+    "prophet"
+   ],
+   "why": "The Church sings this song every morning at Lauds. On Christmas Eve, it is the last Advent Gospel: night is almost over, the Light is about to rise.",
+   "lines": [
+    {
+     "v": "Luke 1:78",
+     "means": "\"The dawn from on high\" (older Bibles: \"the Orient from on high\") is a title for the Messiah, the rising sun who ends the night. The O Antiphon of December 21, \"O Radiant Dawn\", uses it."
+    }
+   ],
+   "ccc": "Catechism 2619",
+   "see": [
+    "Isaiah 9:2",
+    "Malachi 4:2"
+   ]
+  },
+  "gn3-9": {
+   "kind": "first",
+   "ref": "Genesis 3:9-15, 20",
+   "read": "Genesis 3:9-20",
+   "title": "Where are you?",
+   "gist": "After the first sin, God seeks Adam and promises that the woman's offspring will crush the serpent.",
+   "story": "Adam and Eve hide after disobeying God. God calls, \"Where are you?\" Adam blames Eve, Eve blames the serpent. God curses the serpent and says: \"I will put enmity between you and the woman, and between your offspring and hers; he will strike your head, and you will strike his heel.\" Adam names his wife Eve, \"mother of all living\".",
+   "names": [
+    "adam",
+    "eve",
+    "satan"
+   ],
+   "why": "Genesis 3:15 is called the \"first Gospel\", the first promise of a saviour. The Church sees the \"woman\" as Mary, the new Eve, kept free from sin from her conception so she could be the mother of the one who defeats evil.",
+   "lines": [
+    {
+     "v": "Genesis 3:15",
+     "means": "The Douay-Rheims reads \"she shall crush thy head\", following the Latin; modern translations say \"he\". Both point to the victory of Christ, in which Mary shares."
+    }
+   ],
+   "ccc": "Catechism 410-411, 489-491",
+   "see": [
+    "Luke 1:26-38",
+    "Revelation 12:1-6"
+   ]
+  },
+  "eph1-3": {
+   "kind": "second",
+   "ref": "Ephesians 1:3-6, 11-12",
+   "read": "Ephesians 1:3-12",
+   "title": "Chosen before the foundation of the world",
+   "gist": "God chose us in Christ before creation to be holy and blameless, and adopted us as his children.",
+   "story": "Paul blesses God who \"chose us in Christ before the foundation of the world to be holy and blameless before him in love\". He destined us to be adopted as his children, \"to the praise of his glorious grace\".",
+   "names": [
+    "paul",
+    "grace",
+    "glory"
+   ],
+   "why": "What God planned for all of us, he did first and completely in Mary: she was \"holy and blameless\" from the first moment of her life. That is the Immaculate Conception: not Jesus' conception, but Mary's, in her mother's womb.",
+   "ccc": "Catechism 490-493"
+  },
+  "is11-1s": {
+   "kind": "first",
+   "ref": "Isaiah 11:1-10",
+   "read": "Isaiah 11:1-10",
+   "title": "A shoot from the stump of Jesse",
+   "gist": "From David's fallen royal family, God will raise a new king full of the Spirit, who brings justice and peace to all creation.",
+   "story": "Jesse was King David's father. Isaiah pictures David's family as a tree cut down to a stump, because its kings had failed. Yet a fresh shoot will grow: a king on whom the Spirit of the Lord rests, who judges the poor fairly. Under him even enemies in nature make peace: the wolf with the lamb, a child playing by a snake's hole.",
+   "names": [
+    "jesse",
+    "shoot",
+    "david",
+    "holy-spirit",
+    "gentiles"
+   ],
+   "why": "Christians see this king in Jesus, born of David's family. The list of the Spirit's gifts here (wisdom, understanding, counsel, strength, knowledge, fear of the Lord, and piety in the Greek Bible) is where the seven gifts of the Holy Spirit come from, the gifts you will receive at Confirmation.",
+   "lines": [
+    {
+     "v": "Isaiah 11:1",
+     "means": "The Douay-Rheims says \"a rod out of the root of Jesse, and a flower\". The meaning is the same: new life growing from a family that looked dead."
+    },
+    {
+     "v": "Isaiah 11:6",
+     "means": "Not a lesson about zoo animals: it is a poem about the peace the Messiah brings, so complete that even natural enemies live together."
+    }
+   ],
+   "ccc": "Catechism 436, 712, 1831",
+   "see": [
+    "Jeremiah 23:5-6",
+    "Romans 15:12"
+   ],
+   "same": "is11-1"
+  },
+  "is40-1s": {
+   "kind": "first",
+   "ref": "Isaiah 40:1-5, 9-11",
+   "read": "Isaiah 40:1-11",
+   "title": "Comfort, comfort my people",
+   "gist": "God tells his prophet to speak tenderly: the exile is over, prepare a road in the desert, God is coming like a shepherd.",
+   "story": "Chapter 40 begins the second part of Isaiah, written for the Jews in exile in Babylon. After long suffering, God says: \"Comfort, O comfort my people.\" A voice cries: prepare the way of the Lord in the wilderness. People fade like grass, but God's word stands forever. Then: \"Here is your God!\" He comes with strength, yet feeds his flock like a shepherd and carries the lambs in his arms.",
+   "names": [
+    "isaiah",
+    "exile",
+    "wilderness",
+    "jerusalem",
+    "zion",
+    "glory"
+   ],
+   "why": "All four Gospels apply \"a voice cries out in the wilderness\" to John the Baptist. Advent hears this as God speaking to us: whatever your exile, God comes to comfort and to carry you home.",
+   "lines": [
+    {
+     "v": "Isaiah 40:3",
+     "means": "Road-building before a royal visit: filling the valleys and levelling the hills. For us it means removing what blocks God from coming into our lives."
+    }
+   ],
+   "see": [
+    "Mark 1:1-4",
+    "John 10:11-14"
+   ],
+   "same": "is40-1"
+  },
+  "is35-1s": {
+   "kind": "first",
+   "ref": "Isaiah 35:1-6a, 10",
+   "read": "Isaiah 35:1-10",
+   "title": "The desert shall bloom",
+   "gist": "God will come to save his people: the desert blooms, the blind see, the lame leap, and the redeemed walk home on a holy road.",
+   "story": "A joyful poem: the dry wilderness bursts into flowers like Lebanon and Carmel. \"Here is your God... he will come and save you.\" Then the eyes of the blind open, the deaf hear, the lame leap like deer, and the mute sing. A highway called the Holy Way leads the rescued back to Zion with everlasting joy.",
+   "names": [
+    "isaiah",
+    "wilderness",
+    "lebanon",
+    "carmel",
+    "zion",
+    "glory"
+   ],
+   "why": "When John's disciples ask Jesus if he is the one, Jesus answers with this chapter: the blind see, the lame walk. His healings are the sign that God has come, just as Isaiah promised.",
+   "lines": [
+    {
+     "v": "Isaiah 35:4",
+     "means": "\"Be strong, do not fear! Here is your God... He will come and save you.\" A short verse to hold on to when you feel weak."
+    }
+   ],
+   "ccc": "Catechism 547-549",
+   "see": [
+    "Matthew 11:2-6"
+   ],
+   "same": "is35-1"
+  },
+  "mt1-18w": {
+   "kind": "gospel",
+   "ref": "Matthew 1:18-25",
+   "read": "Matthew 1:18-24",
+   "title": "Joseph, do not be afraid",
+   "gist": "Joseph learns that Mary is with child by the Holy Spirit, and in a dream an angel tells him to take her as his wife.",
+   "story": "Mary and Joseph were engaged, which in Jewish law was already a binding marriage, but they did not yet live together. Joseph discovers that Mary is pregnant. Being \"a righteous man\" and not wanting to shame her, he plans to end it quietly. An angel tells him in a dream that the child is from the Holy Spirit and that he must name him Jesus, \"for he will save his people from their sins.\" Joseph wakes and obeys.",
+   "names": [
+    "joseph",
+    "mary",
+    "holy-spirit",
+    "angel",
+    "righteous",
+    "emmanuel",
+    "virgin"
+   ],
+   "why": "Joseph says nothing in the Gospels, but he listens to God and acts. By naming the child, he makes Jesus legally his son, part of David's family. Matthew sees Isaiah's promise come true: Emmanuel, God with us.",
+   "lines": [
+    {
+     "v": "Matthew 1:19",
+     "means": "\"Her husband Joseph, being a righteous man (in older Bibles, a just man)\": he was faithful to God's law and also merciful. He did not want Mary disgraced."
+    },
+    {
+     "v": "Matthew 1:25",
+     "means": "\"He knew her not until she had borne a son\" does not mean they had relations afterwards. \"Until\" only says what happened up to that point; the Church believes Mary remained a virgin."
+    }
+   ],
+   "ccc": "Catechism 437, 497, 532",
+   "see": [
+    "Isaiah 7:14"
+   ],
+   "same": "mt1-18"
+  },
+  "lk1-26w": {
+   "kind": "gospel",
+   "ref": "Luke 1:26-38",
+   "read": "Luke 1:26-38",
+   "title": "Let it be with me according to your word",
+   "gist": "The angel Gabriel announces to Mary that she will conceive God's Son by the Holy Spirit, and she says yes.",
+   "story": "In Nazareth, Gabriel greets Mary: \"Hail, full of grace, the Lord is with you.\" She is troubled. He tells her she will bear a son named Jesus, who will be called Son of the Most High and receive David's throne forever. She asks how, since she is a virgin. The Holy Spirit will come upon her, the power of the Most High will overshadow her. Even her old relative Elizabeth is with child, \"for nothing will be impossible with God.\" Mary answers: \"Here am I, the servant of the Lord.\"",
+   "names": [
+    "gabriel",
+    "mary",
+    "nazareth",
+    "joseph",
+    "david",
+    "grace",
+    "holy-spirit",
+    "son-of-god",
+    "elizabeth",
+    "handmaid",
+    "virgin"
+   ],
+   "why": "This is the Annunciation, the moment God became man in Mary's womb. Mary's free \"yes\" opened the door. The first words of the Hail Mary and of the Angelus come from here.",
+   "lines": [
+    {
+     "v": "Luke 1:28",
+     "means": "\"Full of grace\" (older translation) or \"favoured one\": God had filled Mary with his grace from the start. This is why the Church celebrates her Immaculate Conception."
+    },
+    {
+     "v": "Luke 1:35",
+     "means": "\"Overshadow\" recalls the cloud of God's presence that covered the tent of meeting in the desert: Mary becomes God's new dwelling place."
+    }
+   ],
+   "ccc": "Catechism 484-494, 2617",
+   "see": [
+    "2 Samuel 7:12-16",
+    "Isaiah 7:14"
+   ],
+   "same": "lk1-26"
+  },
+  "is7-10w": {
+   "kind": "first",
+   "ref": "Isaiah 7:10-14",
+   "read": "Isaiah 7:10-14",
+   "title": "The virgin shall conceive: Emmanuel",
+   "gist": "A frightened king refuses to ask God for a sign; God gives one anyway: a child named Emmanuel, \"God with us\".",
+   "story": "About 735 years before Jesus, King Ahaz of Judah was terrified because two kingdoms were attacking Jerusalem. Isaiah told him to trust God and ask for a sign. Ahaz refused, pretending to be pious, because he had already decided to rely on the Assyrian empire instead. Isaiah answered: the Lord himself will give you a sign: the virgin shall conceive and bear a son, and shall name him Emmanuel.",
+   "names": [
+    "ahaz",
+    "isaiah",
+    "virgin",
+    "emmanuel",
+    "david"
+   ],
+   "why": "In Ahaz's day the sign meant a royal child would be born, showing God had not abandoned David's family. The Gospel of Matthew sees its full meaning in Jesus, born of the Virgin Mary: God truly with us.",
+   "lines": [
+    {
+     "v": "Isaiah 7:14",
+     "means": "The Hebrew word means a young woman; the Greek translation, used by the first Christians, says \"virgin\". Matthew reads it as a prophecy of Jesus' virgin birth, which the Church believes."
+    }
+   ],
+   "ccc": "Catechism 497",
+   "see": [
+    "Matthew 1:22-23"
+   ],
+   "same": "is7-10"
+  },
+  "zep3-14w": {
+   "kind": "first",
+   "ref": "Zephaniah 3:14-18a",
+   "read": "Zephaniah 3:14-18",
+   "title": "Sing aloud, daughter Zion!",
+   "gist": "The prophet calls Jerusalem to shout for joy, because the Lord is in her midst and rejoices over her with singing.",
+   "story": "After many warnings, Zephaniah ends with joy: God has taken away the judgments against you; \"the King of Israel, the Lord, is in your midst; you shall fear disaster no more.\" Most amazing of all: God himself \"will rejoice over you with gladness... he will exult over you with loud singing.\"",
+   "names": [
+    "zephaniah",
+    "zion",
+    "jerusalem",
+    "israel"
+   ],
+   "why": "The angel's greeting to Mary, \"Rejoice... the Lord is with you\", echoes these words: Mary is the true daughter Zion, and God comes to dwell within her. It is a joyful thought: God sings over you.",
+   "ccc": "Catechism 2676",
+   "see": [
+    "Luke 1:28-31"
+   ],
+   "same": "zep3-14"
+  },
+  "lk1-39w": {
+   "kind": "gospel",
+   "ref": "Luke 1:39-45",
+   "read": "Luke 1:39-45",
+   "title": "Blessed are you among women",
+   "gist": "Mary hurries to visit Elizabeth; John leaps in Elizabeth's womb and she blesses Mary.",
+   "story": "After the angel's visit, Mary travels to the hill country of Judea to see Elizabeth, who is six months pregnant. At Mary's greeting, the baby John leaps for joy, and Elizabeth, filled with the Holy Spirit, cries out: \"Blessed are you among women, and blessed is the fruit of your womb. And why has this happened to me, that the mother of my Lord comes to me?\"",
+   "names": [
+    "mary",
+    "elizabeth",
+    "john-baptist",
+    "holy-spirit",
+    "judea",
+    "ark"
+   ],
+   "why": "This is the Visitation. Elizabeth's words are the second line of the Hail Mary. Calling Mary \"mother of my Lord\" is why we call her Mother of God. Even unborn, John begins his mission: pointing to Jesus with joy.",
+   "lines": [
+    {
+     "v": "Luke 1:43",
+     "means": "Luke echoes 2 Samuel 6, when David asked \"How can the ark of the Lord come to me?\" and danced before it. Mary carries God within her, like a new Ark of the Covenant."
+    }
+   ],
+   "ccc": "Catechism 495, 717, 2676",
+   "see": [
+    "2 Samuel 6:9-15"
+   ],
+   "same": "lk1-39"
+  },
+  "2sm7-1w": {
+   "kind": "first",
+   "ref": "2 Samuel 7:1-5, 8b-12, 14a, 16",
+   "read": "2 Samuel 7:1-16",
+   "title": "I will build you a house",
+   "gist": "David wants to build God a house; God promises instead to build David a \"house\", a royal family that will last forever.",
+   "story": "King David, settled in his palace, feels bad that God's ark is still in a tent. The prophet Nathan brings God's answer: \"Are you the one to build me a house?\" God reminds David that he took him from following sheep, and promises: I will raise up your offspring after you; I will be a father to him, and he shall be a son to me. \"Your throne shall be established forever.\"",
+   "names": [
+    "david",
+    "ark",
+    "tabernacle",
+    "covenant"
+   ],
+   "why": "This promise is why the Messiah was expected from David's family, and why the angel tells Mary that her son will receive \"the throne of his ancestor David\" and reign forever. Jesus is the King who fulfils God's promise to David.",
+   "lines": [
+    {
+     "v": "2 Samuel 7:16",
+     "means": "\"Your house\" here means a dynasty, a family line of kings. When David's kings lost their throne in 587 BC, people kept hoping in this promise, until Jesus."
+    }
+   ],
+   "ccc": "Catechism 709, 439",
+   "see": [
+    "Luke 1:31-33",
+    "Psalms 89:1-4"
+   ],
+   "same": "2sm7-1"
+  },
+  "lk1-26ic": {
+   "kind": "gospel",
+   "ref": "Luke 1:26-38",
+   "read": "Luke 1:26-38",
+   "title": "Let it be with me according to your word",
+   "gist": "The angel Gabriel announces to Mary that she will conceive God's Son by the Holy Spirit, and she says yes.",
+   "story": "In Nazareth, Gabriel greets Mary: \"Hail, full of grace, the Lord is with you.\" She is troubled. He tells her she will bear a son named Jesus, who will be called Son of the Most High and receive David's throne forever. She asks how, since she is a virgin. The Holy Spirit will come upon her, the power of the Most High will overshadow her. Even her old relative Elizabeth is with child, \"for nothing will be impossible with God.\" Mary answers: \"Here am I, the servant of the Lord.\"",
+   "names": [
+    "gabriel",
+    "mary",
+    "nazareth",
+    "joseph",
+    "david",
+    "grace",
+    "holy-spirit",
+    "son-of-god",
+    "elizabeth",
+    "handmaid",
+    "virgin"
+   ],
+   "why": "This is the Annunciation, the moment God became man in Mary's womb. Mary's free \"yes\" opened the door. The first words of the Hail Mary and of the Angelus come from here.",
+   "lines": [
+    {
+     "v": "Luke 1:28",
+     "means": "\"Full of grace\" (older translation) or \"favoured one\": God had filled Mary with his grace from the start. This is why the Church celebrates her Immaculate Conception."
+    },
+    {
+     "v": "Luke 1:35",
+     "means": "\"Overshadow\" recalls the cloud of God's presence that covered the tent of meeting in the desert: Mary becomes God's new dwelling place."
+    }
+   ],
+   "ccc": "Catechism 484-494, 2617",
+   "see": [
+    "2 Samuel 7:12-16",
+    "Isaiah 7:14"
+   ],
+   "same": "lk1-26"
+  }
+ }
+}

@@ -4,6 +4,7 @@ import { icon } from './icons.js';
 import { t, isRTL, localizeDigits } from './ui.js';
 import { stop as stopSpeech } from './speech.js';
 import { linkCatechism } from './refs.js';
+import { linkWords, wordsPage } from './explain.js';
 import * as today from './views/today.js';
 import * as journey from './views/journey.js';
 import * as pray from './views/pray.js';
@@ -36,6 +37,7 @@ const routes = {
   advent: [season.hub, 'today'], 'advent-day': [season.day, 'today'], antiphons: [season.antiphons, 'today'], 'advent-wreath': [season.wreathPage, 'today'],
   lent: [season.lentHub, 'today'], 'lent-day': [season.lentDay, 'today'],
   daily: [daily.day, 'today'], 'daily-week': [daily.plan, 'today'],
+  'bible-words': [wordsPage, 'learn'],
   search: [search.view, 'search']
 };
 
@@ -76,6 +78,7 @@ export function render() {
   }
   document.querySelectorAll('#tabbar a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (out.bind) out.bind(view);
+  linkWords(view);
   linkCatechism(view);
   localizeDigits(view);
 }
@@ -83,7 +86,7 @@ export function render() {
 // Pages also change after they are drawn (quiz answers, Rosary steps, search results), so keep Catechism links and Persian digits.
 if (window.MutationObserver) {
   let queued = false;
-  new MutationObserver(() => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; const v = document.getElementById('view'); linkCatechism(v); localizeDigits(v); }); })
+  new MutationObserver(() => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; const v = document.getElementById('view'); linkWords(v); linkCatechism(v); localizeDigits(v); }); })
     .observe(document.getElementById('view'), { childList: true, subtree: true, characterData: true });
 }
 
