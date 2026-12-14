@@ -6,7 +6,7 @@ import { season, seasonColor, upcoming, rosaryForDay } from '../liturgy.js';
 import { progress, nextSession, sessionNo } from './journey.js';
 import { daysToVigil } from './extras.js';
 import { todayCard } from './daily.js';
-import { todayCard as seasonCard, lentCard, adventMass } from './season.js';
+import { todayCard as seasonCard, lentCard, adventMass, christmasMass } from './season.js';
 
 export function view() {
   const now = new Date();
@@ -67,7 +67,7 @@ export function view() {
   html += '<div class="section-title"><h2>' + esc(t('Today')) + '</h2><a href="#/calendar">' + esc(t('Calendar')) + '</a></div><div class="tiles">';
   html += tile('#/rosary', 'rosary', t('Pray the Rosary'), t(myst.name), 'dark');
   if (ups.length) html += tile(ups[0].saintId ? '#/saint/' + ups[0].saintId : '#/calendar', 'star', ups[0].name, t('Celebrated today'));
-  html += tile('#/readings', 'book', t('Today\'s readings'), adventMass() ? t('Explained simply') : t('A thought for today'));
+  html += tile('#/readings', 'book', t('Today\'s readings'), (adventMass() || christmasMass()) ? t('Explained simply') : t('A thought for today'));
   html += hourPrayer(now);
   html += tile('#/habits', 'check', t('This week'), habitSummary());
   html += '</div>';

@@ -63,6 +63,27 @@ export function adventMass(now = new Date()) {
   const ids = massReadings('advent', key, info.cycle);
   return ids && ids.length ? { ids, key, cycle: info.cycle, sunday: wd === 0, feast: key === '12-08' } : null;
 }
+// The Mass readings of a day of the Christmas season (Canada): Christmas, the octave saints, the Holy Family,
+// Mary Mother of God, January 2-7 before the Epiphany, the Epiphany (a Sunday), the weekdays after it, and the Baptism.
+export function christmasMass(now = new Date()) {
+  const info = adventInfo(now);
+  if (!info || info.phase !== 'christmas') return null;
+  const d = info.date, y = info.year, k = md(d), m = moveable(y), n = moveable(y + 1), same = (a, b) => localISO(a) === localISO(b);
+  let key;
+  if (k === '12-25') key = 'xmas';
+  else if (same(d, m.holyFamily)) key = 'holy-family';
+  else if (k === '01-01') key = 'jan1';
+  else if (same(d, n.epiphany)) key = 'epiphany';
+  else if (same(d, n.baptismLord)) key = 'baptism';
+  else if (d.getMonth() === 11) key = k;
+  else if (d < n.epiphany) key = k;
+  else key = 'ep-' + d.getDay();
+  const ids = massReadings('christmas', key, info.cycle);
+  return ids && ids.length ? { ids, key, cycle: info.cycle, sunday: d.getDay() === 0 } : null;
+}
+const FEAST_NAMES = { xmas: 'The Nativity of the Lord (Christmas)', 'holy-family': 'The Holy Family of Jesus, Mary and Joseph', jan1: 'Mary, the Holy Mother of God', epiphany: 'The Epiphany of the Lord', baptism: 'The Baptism of the Lord', '12-26': 'Saint Stephen, the first martyr', '12-27': 'Saint John, Apostle and Evangelist', '12-28': 'The Holy Innocents' };
+export const massDayName = mass => mass && FEAST_NAMES[mass.key] ? t(FEAST_NAMES[mass.key]) : '';
+
 // The explainer for the passage a day's step reads: the reading of that day's Mass from the same book and chapter.
 function stepReading(key, cycle, refEn) {
   const ids = massReadings('advent', key, cycle) || [], m = /^(.+?)\s+(\d+)/.exec(refEn || '');
@@ -144,6 +165,7 @@ export function hub() {
     '<div class="btn-row" style="margin:6px 0 0">' + (info && info.phase === 'advent' ? '<a class="btn glow sm" href="#/advent-day/' + info.key + '">' + icon('flame') + esc(t('Today\'s step')) + '</a>' : '') +
     '<a class="btn ghost sm" href="#/advent-wreath">' + icon('candle') + esc(t('About the wreath')) + '</a></div></section>';
 
+  if (christ && christmasMass(now)) html += '<a class="card row" href="#/readings"><span class="lead">' + icon('book') + '</span><span class="grow"><span class="title">' + esc(t('Today\'s readings, explained simply')) + '</span><span class="sub">' + esc(massDayName(christmasMass(now)) || t('The Christmas season')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
   if (christ) {
     const c = a.christmas;
     html += '<section class="card story-card"><div class="eyebrow">' + esc(t('Christmas')) + '</div><h3>' + esc(c.title) + '</h3>' + c.body.split('\n\n').map(p => '<p>' + esc(p) + '</p>').join('') +

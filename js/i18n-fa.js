@@ -1023,5 +1023,16 @@ export const FA = {
   "Who and what": "چه کسی و چه چیزی",
   "Who is Elijah? What is a Pharisee? Old names like Elias and Isaias": "ایلیا کیست؟ فریسی یعنی چه؟ ایلیا و الیاس یک نفرند؟",
   "Why it matters": "چرا مهم است",
-  "people, places and words from the readings": "نام، مکان و واژه از خوانش‌ها"
+  "people, places and words from the readings": "نام، مکان و واژه از خوانش‌ها",
+  "Mass during the Night": "مراسم شب",
+  "Mass during the Day": "مراسم روز",
+  "The Nativity of the Lord (Christmas)": "میلاد خداوند (کریسمس)",
+  "The Holy Family of Jesus, Mary and Joseph": "خانوادهٔ مقدس عیسی، مریم و یوسف",
+  "Mary, the Holy Mother of God": "مریم، مادر مقدس خدا",
+  "The Epiphany of the Lord": "ظهور خداوند (اپیفانی)",
+  "The Baptism of the Lord": "تعمید خداوند",
+  "Saint Stephen, the first martyr": "قدیس استیفان، نخستین شهید",
+  "Saint John, Apostle and Evangelist": "قدیس یوحنا، رسول و نویسندهٔ انجیل",
+  "The Holy Innocents": "کودکان بی‌گناه مقدس",
+  "The Christmas season": "ایام میلاد مسیح"
 };

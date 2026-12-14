@@ -3512,6 +3512,116 @@
    "about": "Sunday readings follow a three-year cycle (Years A, B and C, mainly with Matthew, Mark and Luke); weekdays follow a two-year cycle for the first reading. In Canada, the Lectionary uses the NRSV translation. In 2026-2027 we are in Year B.",
    "ccc": "Catechism 1154",
    "tap": false
+  },
+  {
+   "id": "the-word",
+   "kind": "name",
+   "name": "The Word (Logos)",
+   "match": [
+    "the Word",
+    "Word was made flesh",
+    "the Word was God"
+   ],
+   "faMatch": [
+    "کلمه"
+   ],
+   "short": "A name for Jesus in John's Gospel: God's eternal Word, through whom all things were made.",
+   "about": "In Greek, Logos means word, reason and meaning. God made the world by speaking (\"Let there be light\"). John says this creative Word is a Person, eternally with God and truly God, and that at Christmas \"the Word became flesh\". So Jesus is what God has to say to us, in person.",
+   "refs": [
+    "John 1:1-18",
+    "Genesis 1:1-3",
+    "Hebrews 1:1-3"
+   ],
+   "ccc": "Catechism 241, 291, 461",
+   "see": [
+    "jesus",
+    "son-of-god"
+   ]
+  },
+  {
+   "id": "light",
+   "kind": "word",
+   "name": "Light and darkness",
+   "match": [
+    "light",
+    "darkness"
+   ],
+   "faMatch": [
+    "نور",
+    "ظلمت",
+    "تاریکی"
+   ],
+   "short": "Pictures of God's life and truth, and of sin, ignorance and despair.",
+   "about": "The Bible begins with God creating light. The prophets promise a great light for people in darkness. Jesus says, \"I am the light of the world\", and at Baptism a candle is lit from the Easter candle: \"receive the light of Christ.\"",
+   "refs": [
+    "Isaiah 9:2",
+    "John 1:4-9",
+    "John 8:12"
+   ],
+   "ccc": "Catechism 1216, 1243",
+   "see": [
+    "the-word"
+   ]
+  },
+  {
+   "id": "simeon",
+   "kind": "person",
+   "name": "Simeon",
+   "match": [
+    "Simeon"
+   ],
+   "faMatch": [
+    "شمعون"
+   ],
+   "short": "A holy old man in the Temple who took the baby Jesus in his arms.",
+   "about": "The Holy Spirit had promised Simeon he would see the Messiah before he died. Holding Jesus, he prayed the Nunc Dimittis (\"Now, Master, you let your servant go in peace\") and told Mary a sword would pierce her soul. (In the Old Testament, Simeon is also one of Jacob's sons; in the New, Simon Peter is sometimes called Simeon.)",
+   "refs": [
+    "Luke 2:25-35"
+   ],
+   "ccc": "Catechism 529",
+   "see": [
+    "anna",
+    "temple"
+   ]
+  },
+  {
+   "id": "anna",
+   "kind": "person",
+   "name": "Anna the prophetess",
+   "match": [
+    "Anna",
+    "Phanuel"
+   ],
+   "short": "An old widow who prayed in the Temple day and night and spoke about the child Jesus.",
+   "about": "She was 84 (or had been a widow 84 years), of the tribe of Asher. Like Simeon, she recognized Jesus when he was presented in the Temple. Not to be confused with Hannah, Samuel's mother (also \"Anna\" in old Bibles), or Saint Anne, Mary's mother.",
+   "refs": [
+    "Luke 2:36-38"
+   ],
+   "see": [
+    "simeon",
+    "hannah"
+   ]
+  },
+  {
+   "id": "cana",
+   "kind": "place",
+   "name": "Cana",
+   "match": [
+    "Cana"
+   ],
+   "faMatch": [
+    "قانا"
+   ],
+   "short": "A village in Galilee where Jesus turned water into wine at a wedding.",
+   "about": "His first sign, done at Mary's request. The Church sees in it Jesus' blessing on marriage.",
+   "refs": [
+    "John 2:1-11"
+   ],
+   "ccc": "Catechism 1613",
+   "see": [
+    "mary",
+    "bridegroom"
+   ]
   }
  ]
 }
