@@ -1034,5 +1034,15 @@ export const FA = {
   "Saint Stephen, the first martyr": "قدیس استیفان، نخستین شهید",
   "Saint John, Apostle and Evangelist": "قدیس یوحنا، رسول و نویسندهٔ انجیل",
   "The Holy Innocents": "کودکان بی‌گناه مقدس",
-  "The Christmas season": "ایام میلاد مسیح"
+  "The Christmas season": "ایام میلاد مسیح",
+  "Sin": "گناه",
+  "We lost our inheritance as children of God.": "میراث خود را به‌عنوان|فرزندان خدا از دست دادیم.",
+  "Waters of Baptism": "آب‌های تعمید",
+  "The Holy Spirit recreates us: sons and daughters again.": "روح‌القدس ما را از نو می‌آفریند:|دوباره پسران و دختران خدا.",
+  "Journey through life": "سفر زندگی",
+  "Faith and works (love) go hand in hand, by grace.": "ایمان و اعمال (محبت)|به فیض، دست در دست هم.",
+  "Eternal life in Heaven": "حیات جاودان در بهشت",
+  "Sharing the very life of God for ever.": "شریک بودن در خودِ|حیات خدا برای همیشه.",
+  "Sin, then the waters of Baptism, then the journey through life, then eternal life in Heaven.": "گناه، سپس آب‌های تعمید، سپس سفر زندگی، سپس حیات جاودان در بهشت.",
+  "Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.": "نمودار کلاس شما: روح‌القدس از راه آب‌های تعمید ما را از گناه بیرون می‌کشد، در سفر زندگی همراه ما است، و ما را به خانه، به بهشت، می‌رساند."
 };

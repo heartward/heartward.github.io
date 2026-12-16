@@ -129,6 +129,29 @@ const FIG = {
     '<line x1="40" y1="284" x2="320" y2="284" class="box"/>' +
     txt(180, 304, t('Distorted the union'), { cls: 'edge' }) + lines(180, 323, 'Nestorianism (two persons)', 'sm', 16, 'middle') +
     '</svg>',
+  // Her class chart for Lesson 7: Sin => Waters of Baptism => Journey through Life => Eternal life in Heaven.
+  grace: () => {
+    const st = [
+      ['Sin', 'We lost our inheritance|as children of God.'],
+      ['Waters of Baptism', 'The Holy Spirit recreates us:|sons and daughters again.'],
+      ['Journey through life', 'Faith and works (love)|go hand in hand, by grace.'],
+      ['Eternal life in Heaven', 'Sharing the very life|of God for ever.']
+    ];
+    const H = 98;
+    let out = ARROW;
+    st.forEach(([name, body], i) => {
+      const y = 8 + i * H, cx = 44, cy = y + 36;
+      out += '<rect x="8" y="' + y + '" width="344" height="74" rx="18" class="' + (i === 3 ? 'core' : 'box') + '"/>';
+      if (i === 0) out += '<circle cx="' + cx + '" cy="' + cy + '" r="20" class="broken" fill="none"/><path d="M' + (cx - 9) + ' ' + (cy - 9) + 'L' + (cx + 9) + ' ' + (cy + 9) + 'M' + (cx + 9) + ' ' + (cy - 9) + 'L' + (cx - 9) + ' ' + (cy + 9) + '" class="broken"/>';
+      if (i === 1) out += [-10, 0, 10].map(d => '<path d="M' + (cx - 22) + ' ' + (cy + d) + 'q5.5 -7 11 0t11 0t11 0t11 0" class="spoke" fill="none"/>').join('');
+      if (i === 2) out += '<path d="M' + (cx - 16) + ' ' + (cy + 22) + 'C' + (cx + 22) + ' ' + (cy + 12) + ' ' + (cx - 24) + ' ' + (cy - 6) + ' ' + (cx + 12) + ' ' + (cy - 22) + '" class="leg" style="stroke-width:7"/><circle cx="' + (cx + 12) + '" cy="' + (cy - 22) + '" r="5" class="node"/>';
+      if (i === 3) out += [0, 45, 90, 135, 180, 225, 270, 315].map(a => { const r = a * Math.PI / 180; return '<line x1="' + (cx + 14 * Math.cos(r)).toFixed(1) + '" y1="' + (cy + 14 * Math.sin(r)).toFixed(1) + '" x2="' + (cx + 22 * Math.cos(r)).toFixed(1) + '" y2="' + (cy + 22 * Math.sin(r)).toFixed(1) + '" class="spoke"/>'; }).join('') + '<circle cx="' + cx + '" cy="' + cy + '" r="10" class="node"/>';
+      const rtl = document.documentElement.dir === 'rtl', tx = rtl ? 340 : 80;
+      out += (rtl ? '<g style="direction:rtl">' : '') + txt(tx, y + 27, t(name), { anchor: 'start', cls: 'nm' }) + lines(tx, y + 49, body, 'lbl', 17) + (rtl ? '</g>' : '');
+      if (i < 3) out += '<line x1="' + cx + '" y1="' + (y + 76) + '" x2="' + cx + '" y2="' + (y + H - 2) + '" class="spoke" marker-end="url(#arr)"/>';
+    });
+    return '<svg viewBox="0 0 360 ' + (8 + H * 4 - 14) + '" role="img" aria-label="' + esc(t('Sin, then the waters of Baptism, then the journey through life, then eternal life in Heaven.')) + '">' + out + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -147,6 +170,7 @@ const CAPTION = {
   natures: 'Each early heresy got one part wrong. The Church holds it all together: one Person, truly God and truly man.',
   bridge: 'Sin opened a gap no human could close. Jesus, God and man, bridges it with his Cross.',
   ladder: 'God had a plan to restore humanity to Him and each other through certain leaders.',
+  grace: 'Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.',
   covenants: 'Each covenant widens God\'s family, from one couple to the whole world. Jesus fulfills them all.'
 };
 
