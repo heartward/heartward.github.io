@@ -496,6 +496,88 @@
         "When have you felt a nudge or strength that you couldn't explain?",
         "Which gift of the Spirit do you most want: wisdom, courage, understanding?",
         "What does \"grace\" mean to you so far?"
+      ],
+      "quiz": [
+        {
+          "q": "Who is the Holy Spirit?",
+          "options": [
+            "A force or a feeling",
+            "The Third Person of the Holy Trinity",
+            "An angel"
+          ],
+          "a": 1,
+          "why": "He is truly God with the Father and the Son, the bond of love between them (Catechism 683-686)."
+        },
+        {
+          "q": "Which is NOT one of the four things the Holy Spirit does in our daily lives, on your handout?",
+          "options": [
+            "Dwells within us",
+            "Teaches us",
+            "Replaces our free will",
+            "Guides us"
+          ],
+          "a": 2,
+          "why": "He dwells in us, teaches us, convicts us of sin and guides us. He never takes away our freedom."
+        },
+        {
+          "q": "When do we first receive the seven gifts of the Holy Spirit?",
+          "options": [
+            "At Baptism",
+            "Only at Confirmation",
+            "When we turn eighteen"
+          ],
+          "a": 0,
+          "why": "We receive these gifts at Baptism to live the Christian life. Confirmation strengthens them."
+        },
+        {
+          "q": "Sanctifying grace is...",
+          "options": [
+            "A reward we earn by being good",
+            "Christ's divine life dwelling in our souls by the Holy Spirit",
+            "A feeling of peace"
+          ],
+          "a": 1,
+          "why": "This is what makes us holy (Catechism 1999)."
+        },
+        {
+          "q": "\"Divinized\" means...",
+          "options": [
+            "We become a god",
+            "We become Christ-like, sharing God's life",
+            "We stop being human"
+          ],
+          "a": 1,
+          "why": "We become \"partakers of the divine nature\" (2 Peter 1:4) but remain creatures."
+        },
+        {
+          "q": "Justification did two main things for us. Which pair?",
+          "options": [
+            "Restored divine sonship, and gave us grace, a share in God's life",
+            "Made us rich and healthy",
+            "Removed all suffering"
+          ],
+          "a": 0,
+          "why": "Through Baptism we are sons and daughters of God again, sharing his very life."
+        },
+        {
+          "q": "Catholics believe we are saved by...",
+          "options": [
+            "Faith alone",
+            "Works alone",
+            "Grace alone, with faith and works hand in hand"
+          ],
+          "a": 2,
+          "why": "Grace makes faith possible and gives us the power to do works (Ephesians 2:8-10; James 2:26)."
+        },
+        {
+          "q": "Put your class chart in order: Sin, ..., ..., Eternal life in Heaven",
+          "options": [
+            "Journey through life, then Waters of Baptism",
+            "Waters of Baptism, then Journey through life"
+          ],
+          "a": 1,
+          "why": "Sin, Waters of Baptism, Journey through Life, Eternal life in Heaven."
+        }
       ]
     },
     "sym1-08": {
