@@ -805,6 +805,88 @@
         "How do you feel when you think about death?",
         "What do you imagine heaven is like? What does the Church say?",
         "Why do Catholics pray for those who have died?"
+      ],
+      "quiz": [
+        {
+          "q": "What happens right after death?",
+          "options": [
+            "Nothing until the end of the world",
+            "The particular judgment",
+            "We come back in another body"
+          ],
+          "a": 1,
+          "why": "Each soul receives its eternal reward at death, in a particular judgment (Catechism 1022)."
+        },
+        {
+          "q": "Who sends a person to hell?",
+          "options": [
+            "God, against their will",
+            "No one: it is a person's own final refusal of God's love",
+            "Their family"
+          ],
+          "a": 1,
+          "why": "Hell is \"definitive self-exclusion\" from God, by our own free choice (Catechism 1033)."
+        },
+        {
+          "q": "Who goes to purgatory?",
+          "options": [
+            "People who will never reach heaven",
+            "People who die in God's friendship but still need to be made clean",
+            "Only priests"
+          ],
+          "a": 1,
+          "why": "Everyone in purgatory is already saved and will certainly reach heaven (Catechism 1030)."
+        },
+        {
+          "q": "Will anyone sin in heaven?",
+          "options": [
+            "Yes, sometimes",
+            "No: seeing God face to face, we will be perfectly free and no longer want sin",
+            "Only small sins"
+          ],
+          "a": 1,
+          "why": "\"There shall not enter into it any thing defiled\" (Revelation 21:27)."
+        },
+        {
+          "q": "What will our risen bodies be like?",
+          "options": [
+            "Different bodies",
+            "Our own bodies, glorified like Jesus' risen body",
+            "We will have no bodies"
+          ],
+          "a": 1,
+          "why": "Sown in weakness, raised in power (1 Corinthians 15:42-43; Catechism 999)."
+        },
+        {
+          "q": "Which book tells of Judas Maccabeus praying for the dead?",
+          "options": [
+            "2 Maccabees",
+            "Genesis",
+            "Acts"
+          ],
+          "a": 0,
+          "why": "\"It is a holy and wholesome thought to pray for the dead\" (2 Maccabees 12:46)."
+        },
+        {
+          "q": "What is the greatest prayer for the dead?",
+          "options": [
+            "Lighting a candle",
+            "The Mass",
+            "Saying their name"
+          ],
+          "a": 1,
+          "why": "Above all the Eucharistic sacrifice is offered for them (Catechism 1032)."
+        },
+        {
+          "q": "Why did God make us?",
+          "options": [
+            "To be rich",
+            "To know, love and serve him, and be happy with him for ever",
+            "To work hard"
+          ],
+          "a": 1,
+          "why": "The first answer of the old Catechism. Heaven is our true home."
+        }
       ]
     },
     "sym2-01": {

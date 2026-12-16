@@ -1076,5 +1076,18 @@ export const FA = {
   "we ask their prayers": "دعایشان را می‌خواهیم",
   "they pray for us": "برای ما دعا می‌کنند",
   "The communion of saints: one family of God in heaven, in purgatory and on earth, joined by prayer.": "مشارکت قدیسان: یک خانوادهٔ خدا در آسمان، در برزخ و روی زمین، پیوسته با دعا.",
-  "One family of God in three places. Death does not break it, and prayer joins it together (Catechism 954-959).": "یک خانوادهٔ خدا در سه جا. مرگ آن را نمی‌گسلد، و دعا آن را به هم می‌پیوندد (کاتکیسم ۹۵۴-۹۵۹)."
+  "One family of God in three places. Death does not break it, and prayer joins it together (Catechism 954-959).": "یک خانوادهٔ خدا در سه جا. مرگ آن را نمی‌گسلد، و دعا آن را به هم می‌پیوندد (کاتکیسم ۹۵۴-۹۵۹).",
+  "Death": "مرگ",
+  "Particular judgment": "داوری خاص",
+  "right after death": "بی‌درنگ پس از مرگ",
+  "Heaven": "بهشت",
+  "Purgatory": "برزخ",
+  "Hell": "دوزخ",
+  "for ever with God": "برای همیشه|با خدا",
+  "made clean, then heaven": "پاک می‌شوند،|سپس بهشت",
+  "chose to be apart from God": "جدایی از خدا|را برگزیدند",
+  "At the end of time: Jesus comes again,": "در پایان زمان: عیسی باز می‌آید،",
+  "our bodies rise, and the Last Judgment": "بدن‌هایمان برمی‌خیزند، و داوری واپسین",
+  "After death comes the particular judgment, then heaven, purgatory leading to heaven, or hell. At the end of time Jesus comes again, our bodies rise, and the Last Judgment takes place.": "پس از مرگ داوری خاص است، سپس بهشت، برزخ که به بهشت می‌رسد، یا دوزخ. در پایان زمان عیسی باز می‌آید، بدن‌هایمان برمی‌خیزند و داوری واپسین برپا می‌شود.",
+  "Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).": "هر جان هنگام مرگ داوری می‌شود. برزخ پایان سوم نیست: هر کس آنجاست در راه بهشت است (کاتکیسم ۱۰۲۱-۱۰۳۷)."
 };

@@ -64,6 +64,7 @@ const FIG = {
     return '<svg viewBox="0 0 360 ' + y + '" role="img" aria-label="' + esc(t('The 73 books of the Catholic Bible: 46 in the Old Testament and 27 in the New Testament.')) + '">' + out + '</svg>';
   },
   // God's covenants, from Adam to Jesus: each one wider than the last.
+  afterdeath: 'Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).',
   covenants: () => {
     const rows = [
       ['Adam', 'Husband', 'Marriage', 'Sabbath'], ['Noah', 'Father', 'Household', 'Rainbow'], ['Abram', 'Chieftain', 'Tribe', 'Circumcision'],
@@ -188,6 +189,25 @@ const FIG = {
     out += (rtl ? '<g style="direction:rtl">' : '') + lines(rtl ? 222 : 140, 212, 'we pray|for them', 'sm', 14, rtl ? 'start' : 'middle') + (rtl ? '</g>' : '');
     out += txt(306, 143, t('we ask their prayers'), { rot: -90, cls: 'sm' }) + txt(340, 143, t('they pray for us'), { rot: 90, cls: 'sm' });
     return '<svg viewBox="0 0 360 306" role="img" aria-label="' + esc(t('The communion of saints: one family of God in heaven, in purgatory and on earth, joined by prayer.')) + '">' + out + '</svg>';
+  },
+  // Lesson 10: what happens after death, and at the end of time.
+  afterdeath: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const col = i => 8 + (rtl ? 2 - i : i) * 118;
+    let out = ARROW + '<rect x="110" y="8" width="140" height="40" rx="20" class="box"/>' + txt(180, 33, t('Death'), { cls: 'nm' }) +
+      '<line x1="180" y1="50" x2="180" y2="70" class="spoke" marker-end="url(#arr)"/>' +
+      '<rect x="70" y="74" width="220" height="54" rx="14" class="box"/>' + txt(180, 97, t('Particular judgment'), { cls: 'nm' }) + txt(180, 117, t('right after death'), { cls: 'sm' });
+    const ends = [['Heaven', 'for ever|with God', 'core'], ['Purgatory', 'made clean,|then heaven', 'box'], ['Hell', 'chose to be|apart from God', 'box']];
+    ends.forEach(([name, body, cls], i) => {
+      const x = col(i);
+      out += '<line x1="180" y1="130" x2="' + (x + 52) + '" y2="160" class="spoke" marker-end="url(#arr)"/>' +
+        '<rect x="' + x + '" y="164" width="104" height="80" rx="14" class="' + cls + '"' + (i === 2 ? ' style="opacity:.75"' : '') + '/>' +
+        txt(x + 52, 188, t(name), { cls: 'nm' }) + lines(x + 52, 210, body, 'sm', 15, 'middle');
+    });
+    const a = col(1) + 52, b = col(0) + 52;
+    out += '<path d="M' + a + ' 246 C' + a + ' 268 ' + b + ' 268 ' + b + ' 250" class="spoke" fill="none" marker-end="url(#arr)"/>';
+    out += '<rect x="8" y="276" width="344" height="52" rx="14" class="core"/>' + txt(180, 298, t('At the end of time: Jesus comes again,'), { cls: 'edge' }) + txt(180, 317, t('our bodies rise, and the Last Judgment'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 336" role="img" aria-label="' + esc(t('After death comes the particular judgment, then heaven, purgatory leading to heaven, or hell. At the end of time Jesus comes again, our bodies rise, and the Last Judgment takes place.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
   },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
