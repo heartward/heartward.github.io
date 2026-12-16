@@ -1104,5 +1104,16 @@ export const FA = {
   "mission": "رسالت",
   "They cover every stage of the Christian life": "همهٔ مراحل زندگی مسیحی را در بر می‌گیرند",
   "The seven sacraments in three groups: initiation (Baptism, Confirmation, Eucharist), healing (Reconciliation, Anointing of the Sick) and service (Matrimony, Holy Orders).": "هفت آیین مقدس در سه گروه: آغاز (تعمید، تثبیت، عشای ربانی)، شفا (آیین آشتی، تدهین بیماران) و خدمت (ازدواج، آیین کهانت).",
-  "Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).": "نمودار کلاس شما: آیین‌های مقدس زندگی ما در مسیح را آغاز می‌کنند، در راه شفایمان می‌دهند و ما را به خدمت می‌فرستند (کاتکیسم ۱۲۱۰-۱۲۱۱)."
+  "Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).": "نمودار کلاس شما: آیین‌های مقدس زندگی ما در مسیح را آغاز می‌کنند، در راه شفایمان می‌دهند و ما را به خدمت می‌فرستند (کاتکیسم ۱۲۱۰-۱۲۱۱).",
+  "Sign of the Cross, Apostles' Creed": "علامت صلیب، اعتقادنامهٔ رسولان",
+  "Three Hail Marys": "سه درود بر تو ای مریم",
+  "Glory Be (and Fatima Prayer)": "جلال بر پدر (و دعای فاطیما)",
+  "Announce the mystery, Our Father": "اعلام راز، ای پدر ما",
+  "Ten Hail Marys": "ده درود بر تو ای مریم",
+  "Glory Be, Fatima Prayer": "جلال بر پدر، دعای فاطیما",
+  "Repeat 5 to 7 for each mystery": "۵ تا ۷ را برای هر راز تکرار کنید",
+  "Hail, Holy Queen, closing prayer": "درود بر تو ای ملکهٔ مقدس، دعای پایانی",
+  "How to pray the Rosary: on the crucifix the Sign of the Cross and the Creed; an Our Father, three Hail Marys and a Glory Be; then five decades, each an Our Father, ten Hail Marys, a Glory Be and the Fatima Prayer; then the Hail, Holy Queen and the Sign of the Cross.": "چگونه تسبیح را دعا کنیم: روی صلیب، علامت صلیب و اعتقادنامه؛ یک «ای پدر ما»، سه «درود بر تو ای مریم» و یک «جلال بر پدر»؛ سپس پنج دهه، هر کدام یک «ای پدر ما»، ده «درود بر تو ای مریم»، یک «جلال بر پدر» و دعای فاطیما؛ سپس «درود بر تو ای ملکهٔ مقدس» و علامت صلیب.",
+  "The map from your parish booklet, My Rosary Book. You can also let the app count the beads for you in Pray.": "نقشهٔ کتابچهٔ کلیسای محله‌تان، «تسبیح من». می‌توانید در بخش دعا بگذارید برنامه دانه‌ها را برایتان بشمارد.",
+  "Sign of the Cross": "علامت صلیب"
 };

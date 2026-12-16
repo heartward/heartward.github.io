@@ -1384,6 +1384,146 @@
       ]
     },
     {
+      "id": "parish-rosary",
+      "stage": "catechumenate",
+      "title": "The Rosary: praying the Gospel with Mary",
+      "summary": "From your parish's My Rosary Book: how to pray the Rosary bead by bead, its prayers, the twenty mysteries and their days, and why we repeat the words. Plus a night prayer, an Act of Contrition, and the parish groups who gave you the booklet.",
+      "prayers": [
+        "hail-mary",
+        "fatima-prayer",
+        "hail-holy-queen",
+        "prayer-after-rosary",
+        "night-prayer",
+        "act-of-contrition-short"
+      ],
+      "sources": [
+        {
+          "title": "Luke 1:26-38, the Annunciation",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+1&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 963-975: Mary, Mother of the Church (971: the Rosary)",
+          "url": "https://www.vatican.va/archive/ENG0015/__P2C.HTM"
+        },
+        {
+          "title": "Pope St. John Paul II, Rosarium Virginis Mariae (2002)",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html"
+        },
+        {
+          "title": "The Catholic Women's League of Canada",
+          "url": "https://cwl.ca/"
+        },
+        {
+          "title": "Knights of Columbus",
+          "url": "https://www.kofc.org/en/"
+        }
+      ],
+      "status": "draft",
+      "ref": "Your parish class · My Rosary Book (Holy Spirit Parish)",
+      "reflection": "Which mystery of the Rosary speaks to you most right now, and why? Pray one decade on it this week, and name one person you are praying for.",
+      "lesson": [
+        "Your twelfth class gave you a little booklet from your own parish, Holy Spirit Parish: My Rosary Book. It was a gift from two parish groups, the Catholic Women's League and the Knights of Columbus. This lesson walks through the booklet, so that you can pray the Rosary on your own, with beads or with the step-by-step Rosary in the Pray tab.",
+        "[[art:Michelangelo Merisi, called Caravaggio - Madonna of the Rosary - Google Art Project.jpg|Caravaggio, The Madonna of the Rosary (about 1607), Kunsthistorisches Museum, Vienna. St. Dominic holds out rosaries to the poor, who reach for them.]]",
+        "[[link:#/rosary|Pray the Rosary step by step]]",
+        "## What is the Rosary?",
+        "The Rosary is a prayer that walks through the life of Jesus together with Mary. While our lips say the Our Father, the Hail Mary and the Glory Be, our hearts look at twenty scenes from the Gospel, called mysteries: his birth, his public life, his suffering and death, and his glory. That is why the Church calls it a summary of the whole Gospel.",
+        "> The Rosary, an \"epitome of the whole Gospel.\" — Catechism 971, quoting Pope St. Paul VI",
+        "- The name: in Latin, rosarium means a rose garden. Each Hail Mary is like a rose offered to Mary, and through her to Jesus.",
+        "- Its history: in the Middle Ages, monks prayed the 150 psalms. People who could not read prayed 150 Hail Marys instead, counted on knotted strings or beads. St. Dominic and his friars spread it, and popes have recommended it for centuries.",
+        "- The Luminous Mysteries: in 2002 Pope St. John Paul II added five mysteries of light from Jesus' public life, so the Rosary now has twenty mysteries in four sets (Rosarium Virginis Mariae).",
+        "- Its feast: October is the month of the Rosary, and October 7 is the feast of Our Lady of the Rosary.",
+        "### Why repeat the same words?",
+        "Many newcomers ask this. Jesus warned against praying with \"much speaking\" like the pagans (Matthew 6:7), meaning empty words used to manipulate God. He did not forbid loving repetition: he himself prayed the same words three times in Gethsemane (Matthew 26:44). Psalm 136 (135 in the Douay-Rheims) repeats \"for his mercy endureth for ever\" twenty-six times, and in heaven the angels never stop saying \"Holy, holy, holy\" (Revelation 4:8).",
+        "Think of a child who says \"I love you\" again and again, or of your own heartbeat. The repeated words become a quiet background, like music, while the heart looks at Jesus in the mystery. If your mind wanders, gently bring it back. That is part of the prayer.",
+        "## How to pray the Rosary",
+        "Your booklet numbers the beads from 1 to 9. Here is the same map, drawn for you:",
+        "[[figure:rosary]]",
+        "- 1. The crucifix: make the Sign of the Cross, then pray the Apostles' Creed.",
+        "- 2. The first large bead: pray the Our Father.",
+        "- 3. The three small beads: pray three Hail Marys. Many people offer them for an increase of faith, hope and love.",
+        "- 4. The next space: pray the Glory Be. Your booklet adds the Fatima Prayer here too, as many people do.",
+        "- 5. The medal, or the large bead: announce the first mystery, then pray the Our Father.",
+        "- 6. The ten small beads: pray ten Hail Marys while you picture the mystery. This is called a decade.",
+        "- 7. After the decade: pray the Glory Be and the Fatima Prayer.",
+        "- Repeat 5 to 7: go around the loop, one decade for each of the five mysteries.",
+        "- 8. Back at the medal: pray the Hail, Holy Queen (and any other prayers), then the concluding prayer.",
+        "- 9. The end: make the Sign of the Cross.",
+        "A whole Rosary takes about twenty minutes. If that is too much for now, pray one decade a day: one Our Father, ten Hail Marys and a Glory Be. The Rosary in the Pray tab can lead you through a whole Rosary or just one decade, and it counts the beads for you.",
+        "## The prayers of the Rosary",
+        "Your booklet prints each prayer. All of them are in the Pray tab, where you can read them, listen to them, and practise saying them after the app.",
+        "- Apostles' Creed: what we believe, in twelve lines. Your booklet adds a note: at the words \"who was conceived by the Holy Spirit, born of the Virgin Mary,\" all bow. We bow because at that moment God became man.",
+        "- Our Father: the prayer Jesus taught us (Matthew 6:9-13).",
+        "- Hail Mary: the angel's greeting and Elizabeth's words (Luke 1:28, 42), then our request for Mary's prayers.",
+        "- Glory Be: praise of the Holy Trinity.",
+        "- Fatima Prayer: the short prayer Mary asked the three children of Fatima, in Portugal, to add after each decade in 1917.",
+        "- Hail, Holy Queen: an old Latin hymn, the Salve Regina, with the verse \"Pray for us, O holy Mother of God.\"",
+        "- Concluding prayer: it asks that by meditating on these mysteries we may \"imitate what they contain and obtain what they promise.\"",
+        "Small differences you might notice: in a few places your booklet uses slightly newer wording than the app (for example \"blessed are you amongst women\" in the Hail Mary, and \"the rewards of eternal life\" in the concluding prayer). Both are fine. When you pray with others at your parish, follow the words they use.",
+        "## The four sets of mysteries",
+        "Your booklet gives each set its days of the week. Each mystery is a scene from the Gospel: read the verses once, then picture the scene during the ten Hail Marys.",
+        "### The Joyful Mysteries (Monday and Saturday)",
+        "- 1. The Annunciation: the angel Gabriel asks Mary to be the mother of God's Son, and she says yes (Luke 1:26-38).",
+        "- 2. The Visitation: Mary hurries to help her cousin Elizabeth, and John leaps for joy in Elizabeth's womb (Luke 1:39-56).",
+        "- 3. The Nativity: Jesus is born in Bethlehem and laid in a manger (Luke 2:1-20).",
+        "- 4. The Presentation: Mary and Joseph bring the baby Jesus to the Temple, where old Simeon and Anna recognise him (Luke 2:22-38).",
+        "- 5. The Finding of Jesus in the Temple: after three days of searching, Mary and Joseph find the twelve-year-old Jesus in his Father's house (Luke 2:41-52).",
+        "### The Luminous Mysteries (Thursday)",
+        "- 1. The Baptism in the Jordan: the Father's voice says, \"This is my beloved Son,\" and the Spirit comes down like a dove (Matthew 3:13-17).",
+        "- 2. The Wedding at Cana: at Mary's request Jesus turns water into wine, his first sign (John 2:1-11).",
+        "- 3. The Proclamation of the Kingdom: Jesus calls everyone to repent and believe the Gospel, and forgives sinners (Mark 1:14-15).",
+        "- 4. The Transfiguration: on the mountain Jesus shines with God's glory before Peter, James and John (Matthew 17:1-8).",
+        "- 5. The Institution of the Eucharist: at the Last Supper Jesus gives us his Body and Blood (Luke 22:14-20).",
+        "### The Sorrowful Mysteries (Tuesday and Friday)",
+        "- 1. The Agony in the Garden: Jesus prays in Gethsemane, \"not my will, but thine be done\" (Luke 22:39-46).",
+        "- 2. The Scourging at the Pillar: Jesus is whipped by the soldiers; \"by his bruises we are healed\" (John 19:1; Isaiah 53:5).",
+        "- 3. The Crowning with Thorns: the soldiers mock Jesus as a king (Matthew 27:27-31).",
+        "- 4. The Carrying of the Cross: Jesus carries his cross to Calvary, helped by Simon of Cyrene (John 19:16-17; Luke 23:26-31).",
+        "- 5. The Crucifixion: Jesus dies on the cross for us, with his mother standing near (Luke 23:33-46; John 19:25-30).",
+        "### The Glorious Mysteries (Wednesday and Sunday)",
+        "- 1. The Resurrection: Jesus rises from the dead on the third day (Matthew 28:1-10).",
+        "- 2. The Ascension: Jesus returns to the Father and promises the Holy Spirit (Acts 1:6-11).",
+        "- 3. The Descent of the Holy Spirit: Pentecost, the Spirit comes upon Mary and the apostles (Acts 2:1-13).",
+        "- 4. The Assumption of Mary into Heaven: at the end of her life Mary is taken body and soul into heaven (Catechism 966).",
+        "- 5. The Coronation of Mary as Queen of Heaven: Mary shares in her Son's glory as Queen of all saints (Revelation 12:1).",
+        "Many Catholics also pray the Joyful Mysteries on the Sundays of Advent and Christmas, and the Sorrowful Mysteries on the Sundays of Lent. The Pray tab shows today's set for you.",
+        "## Mary's yes",
+        "The back of your booklet quotes Luke 1:38 in a modern translation: Mary's answer to the angel. Here it is in the Douay-Rheims:",
+        "> And Mary said: Behold the handmaid of the Lord: be it done to me according to thy word. — Luke 1:38, Douay-Rheims",
+        "Mary's yes is the heart of the Rosary. Every mystery shows what God can do when someone says yes to him. Praying the Rosary, we ask Mary to help us say our own yes, as you will at the Easter Vigil.",
+        "## More prayers from your booklet",
+        "Your booklet also has a page of everyday prayers. They are all in the Pray tab now:",
+        "- Guardian Angel Prayer: \"Angel of God, my guardian dear...\" for morning or night (already in the app, same words as your booklet).",
+        "- Night Prayer: a simple prayer before sleep, thanking God for the day, asking forgiveness, and placing yourself and your family in his care. It is new in the app, in your booklet's words.",
+        "- Act of Contrition: your booklet uses the newer form from the Rite of Penance (\"My God, I am sorry for my sins with all my heart...\"). This is the form many Canadian parishes teach for Confession, so it is now in the app beside the traditional one.",
+        "[[link:#/prayer/night-prayer|Open the Night Prayer]]",
+        "[[link:#/prayer/act-of-contrition-short|Open this Act of Contrition]]",
+        "## Who gave you this booklet?",
+        "Two groups in your parish paid for the booklet. Both are good ways to belong and serve after Easter:",
+        "- The Catholic Women's League (CWL): a national organization of Catholic women in Canada, founded in 1920, with the motto \"For God and Canada.\" Members pray, serve the parish, and speak up for the poor, the family and the dignity of life. Your parish council marked its 40th anniversary (1985-2025).",
+        "- The Knights of Columbus: a Catholic men's fraternal order founded in 1882 in the United States by Blessed Michael McGivney, a parish priest, and active in Canada since 1897. Its principles are charity, unity, fraternity and patriotism. Members help families in need, support the parish, and pray together.",
+        "Ask at your parish office or after Mass if you would like to meet them.",
+        "## Making it yours",
+        "- Start small: one decade a day is a real prayer. Many people pray it on a walk, on the bus, or before sleep.",
+        "- Pray for someone: before each decade, name a person or an intention.",
+        "- Use your booklet: it has a page for your own prayers, and a rosary you can colour bead by bead as you pray.",
+        "- Carry beads: a rosary in your pocket is a quiet reminder that Mary is praying with you. A priest can bless it for you."
+      ],
+      "deeper": [
+        {
+          "title": "Do I need beads?",
+          "text": "No. Beads help you keep count without thinking about it, but you can count on your fingers, or let the app count for you. If you buy a rosary, ask a priest to bless it. A blessed rosary is a sacramental: a holy sign that prepares us to receive grace, not a charm (Catechism 1667-1670)."
+        },
+        {
+          "title": "What if my mind wanders?",
+          "text": "Everyone's does. Gently come back to the scene, without scolding yourself. Some people read one Bible verse before each Hail Mary, or hold a picture of the mystery. Others pray more slowly. Coming back again and again is itself an act of love."
+        },
+        {
+          "title": "Praying the Rosary with others",
+          "text": "Many parishes pray the Rosary together before Mass, and especially in October and May. Families pray a decade after supper. Praying aloud with others helps you learn the words and keeps you going on tired days."
+        }
+      ]
+    },
+    {
       "id": "sym2-02",
       "stage": "catechumenate",
       "title": "The Eucharist: source and summit",

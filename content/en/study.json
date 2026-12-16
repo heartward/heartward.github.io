@@ -1340,6 +1340,109 @@
           "Who is God asking you to love this week?"
         ]
       }
+    },
+    "parish-rosary": {
+      "verse": {
+        "ref": "Luke 1:38",
+        "text": "And Mary said: Behold the handmaid of the Lord: be it done to me according to thy word."
+      },
+      "bible": {
+        "ref": "Luke 2:41-52",
+        "url": "https://www.biblegateway.com/passage/?search=Luke%202%3A41-52&version=NRSVCE",
+        "intro": "The fifth Joyful Mystery: Mary and Joseph find Jesus in the Temple.",
+        "questions": [
+          "Mary and Joseph search for three days. When have you felt you lost Jesus?",
+          "Jesus says he must be in his Father's house. What does this tell you about him?",
+          "Mary \"kept all these words in her heart.\" How is the Rosary a way of doing the same?"
+        ]
+      },
+      "discuss": [
+        "Have you ever prayed the Rosary, alone or with others? What was it like?",
+        "Which mystery would you like to pray with first, and why?",
+        "Who could you pray a decade for this week?"
+      ],
+      "quiz": [
+        {
+          "q": "What is the Rosary?",
+          "options": [
+            "A prayer that walks through the life of Jesus with Mary",
+            "A good-luck charm",
+            "A prayer only for priests"
+          ],
+          "a": 0,
+          "why": "The Church calls it an \"epitome of the whole Gospel\" (Catechism 971)."
+        },
+        {
+          "q": "What is a decade?",
+          "options": [
+            "Ten Rosaries",
+            "An Our Father, ten Hail Marys and a Glory Be",
+            "Ten minutes of silence"
+          ],
+          "a": 1,
+          "why": "Each decade is prayed while thinking about one mystery."
+        },
+        {
+          "q": "How many mysteries are there now?",
+          "options": [
+            "Five",
+            "Fifteen",
+            "Twenty"
+          ],
+          "a": 2,
+          "why": "Pope St. John Paul II added the five Luminous Mysteries in 2002."
+        },
+        {
+          "q": "Which mysteries are prayed on Thursday?",
+          "options": [
+            "Joyful",
+            "Luminous",
+            "Sorrowful"
+          ],
+          "a": 1,
+          "why": "Joyful: Monday and Saturday. Sorrowful: Tuesday and Friday. Glorious: Wednesday and Sunday."
+        },
+        {
+          "q": "What do we pray on the crucifix?",
+          "options": [
+            "The Hail, Holy Queen",
+            "The Sign of the Cross and the Apostles' Creed",
+            "The Fatima Prayer"
+          ],
+          "a": 1,
+          "why": "Number 1 in your booklet's map."
+        },
+        {
+          "q": "Which prayer closes the Rosary, at the medal?",
+          "options": [
+            "Hail, Holy Queen",
+            "Glory Be",
+            "Our Father"
+          ],
+          "a": 0,
+          "why": "Then the concluding prayer and the Sign of the Cross (8 and 9 in your booklet)."
+        },
+        {
+          "q": "Is repeating the Hail Mary \"vain repetition\"?",
+          "options": [
+            "Yes, Jesus forbade it",
+            "No: Jesus warned against empty words, not loving repetition",
+            "Only if it is said in Latin"
+          ],
+          "a": 1,
+          "why": "Jesus himself prayed the same words three times in Gethsemane (Matthew 26:44)."
+        },
+        {
+          "q": "Which verse is on the back of your booklet?",
+          "options": [
+            "John 3:16",
+            "Luke 1:38, Mary's yes",
+            "Psalm 23"
+          ],
+          "a": 1,
+          "why": "\"Behold the handmaid of the Lord: be it done to me according to thy word.\""
+        }
+      ]
     }
   },
   "challenges": [

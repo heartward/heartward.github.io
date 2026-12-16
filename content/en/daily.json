@@ -1569,6 +1569,116 @@
     "word": "Catechumen"
    }
   ],
+  "parish-rosary": [
+   {
+    "kind": "remember",
+    "title": "Mary's yes",
+    "ref": "Luke 1:26-38",
+    "think": "The first Joyful Mystery. Gabriel brings God's question, and Mary answers: \"Behold the handmaid of the Lord: be it done to me according to thy word.\" Every decade of the Rosary begins from that yes.",
+    "journal": "What did you learn about the Rosary in class that you did not know before?",
+    "pray": "Mary, help me to say yes to God as you did.",
+    "do": "Put your Rosary booklet, or a rosary, somewhere you will see it every day.",
+    "go": [
+     "lesson",
+     "verse"
+    ],
+    "word": "Rosary"
+   },
+   {
+    "kind": "scripture",
+    "title": "She kept all these things in her heart",
+    "ref": "Luke 2:15-19",
+    "think": "After the shepherds' visit, \"Mary kept all these words, pondering them in her heart.\" The Rosary is exactly this: going over the events of Jesus' life with Mary, slowly, until they sink in.",
+    "journal": "Which moment of Jesus' life would you like to ponder this week?",
+    "pray": "Lord, slow me down, so that your words can sink into my heart.",
+    "do": "Do this week's Bible study on Luke 2:41-52, the fifth Joyful Mystery.",
+    "go": [
+     "bible"
+    ],
+    "ccc": "2678"
+   },
+   {
+    "kind": "watch",
+    "title": "How to pray the Rosary well",
+    "ref": "Luke 11:1",
+    "media": {
+     "kind": "search",
+     "by": "Fr. Mike Schmitz, Ascension Presents",
+     "title": "Fr. Mike on the Rosary",
+     "url": "https://www.youtube.com/c/AscensionPresents/search?query=Rosary",
+     "mins": 10,
+     "about": "Fr. Mike has several short talks on the Rosary: why we pray it, how to meditate on the mysteries instead of only saying words, and what to do when you get distracted. His advice: start with one decade, picture the scene, and keep coming back.",
+     "listen": "one practical tip you can use the next time you pray."
+    },
+    "think": "The disciples asked, \"Lord, teach us to pray.\" The Rosary is one of the ways the Church has learned to pray, with Jesus' own prayer at the centre of every decade.",
+    "journal": "What makes praying hard for you right now, and what helps?",
+    "pray": "Lord, teach me to pray.",
+    "do": "Pray one decade with the app, reading the scene before you start.",
+    "go": [
+     "rosary"
+    ],
+    "word": "Mystery"
+   },
+   {
+    "kind": "reason",
+    "title": "Isn't the Rosary vain repetition?",
+    "ref": "Matthew 6:7-13",
+    "reasonId": "mary",
+    "reason": {
+     "q": "Jesus said not to babble like the pagans. Why repeat the Hail Mary fifty times?",
+     "steps": [
+      "Jesus warned against empty words used to pressure God, as if the right formula could force him. He did not forbid repeating loving words.",
+      "Right after that warning he gave us words to repeat: the Our Father. In Gethsemane he prayed \"the selfsame word\" three times (Matthew 26:44).",
+      "The Bible itself repeats: Psalm 136 says \"for his mercy endureth for ever\" twenty-six times, and the angels in heaven never stop saying \"Holy, holy, holy.\"",
+      "In the Rosary the words are the background; the heart is looking at Jesus in each mystery. Love repeats itself without getting tired, like \"I love you.\""
+     ]
+    },
+    "think": "The Our Father, given in the very passage that warns against babbling, is at the heart of every decade.",
+    "journal": "Is there a prayer or a phrase you like to repeat? Why does it help?",
+    "pray": "Our Father, who art in heaven, hallowed be thy name.",
+    "prayer": "our-father",
+    "do": "Pray the Hail Mary slowly once, stopping after each line to think about it.",
+    "ccc": "2708"
+   },
+   {
+    "kind": "story",
+    "title": "From darkness to the Rosary",
+    "ref": "Psalm 40:1-3",
+    "story": {
+     "name": "St. Bartolo Longo",
+     "text": "Bartolo Longo was born in Italy in 1841 and raised Catholic, but as a university student in Naples he turned against the Church and even took part in séances and occult practices. He became anxious, sick and close to despair.\n\nA friend and a Dominican priest helped him come back to God. Later, walking in a poor, run-down valley near Pompeii, he felt deep despair, and then remembered that whoever spreads the Rosary will be helped by Mary. He spent the rest of his life teaching the local people to pray it, built a great shrine to Our Lady of the Rosary in Pompeii, and opened homes for orphans and the children of prisoners. He died in 1926 and was declared a saint in 2025."
+    },
+    "think": "Bartolo's past did not stop God. The Rosary became the way he came home, and the way he brought others home.",
+    "journal": "Is there a part of your past you are afraid God cannot use? Tell him about it.",
+    "pray": "Mary, Queen of the Holy Rosary, bring home all who have wandered far from God.",
+    "do": "Pray one decade for someone who has walked away from faith."
+   },
+   {
+    "kind": "live",
+    "title": "A decade on the go",
+    "ref": "1 Thessalonians 5:16-18",
+    "think": "\"Pray without ceasing.\" You do not need a church or a quiet hour. A decade takes about five minutes: on a walk, on the bus, waiting in line, or before you fall asleep.",
+    "journal": "When in your day could five minutes of prayer fit?",
+    "pray": "Lord, let my ordinary day become a prayer.",
+    "do": "Pray one decade today in an ordinary place, counting on your fingers if you have no beads. Tonight, pray the Night Prayer from your booklet.",
+    "prayer": "night-prayer"
+   },
+   {
+    "kind": "class",
+    "title": "Questions about the Rosary",
+    "ref": "Luke 1:46-55",
+    "class": "What do you still want to ask about the Rosary, the mysteries, blessed beads, or praying with Mary? Write it down.",
+    "think": "Mary's song, the Magnificat, shows what she does in every mystery: she points to God's greatness, not her own.",
+    "journal": "Which mystery has stayed with you most this week?",
+    "pray": "Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope.",
+    "prayer": "hail-holy-queen",
+    "do": "Pray a whole Rosary once this week, even if you split it into five decades over the day.",
+    "go": [
+     "rosary"
+    ],
+    "word": "Decade"
+   }
+  ],
   "sym2-02": [
    {
     "kind": "remember",

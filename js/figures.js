@@ -9,6 +9,7 @@ const txt = (x, y, s, o = {}) => '<text x="' + x + '" y="' + y + '" text-anchor=
 
 // Several lines of text. "a|b" breaks the line; a Spanish translation may break its lines in other places.
 const lines = (x, y, s, cls, lh = 17, anchor = 'start') => { const full = s.split('|').join(' '), tr = t(full), ls = (tr === full ? s : tr).split('|'); return ls.map((l, k) => txt(x, y + k * lh, l, { anchor, cls })).join(''); };
+const wrap = s => { const m = s.length / 2; let i = s.lastIndexOf(' ', m + 4); if (i < 4) i = s.indexOf(' ', m); return i > 0 ? s.slice(0, i) + '|' + s.slice(i + 1) : s; };
 const ARROW = '<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="tip"/></marker></defs>';
 
 const FIG = {
@@ -67,6 +68,7 @@ const FIG = {
   // God's covenants, from Adam to Jesus: each one wider than the last.
   afterdeath: 'Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).',
   sacraments: 'Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).',
+  rosary: 'The map from your parish booklet, My Rosary Book. You can also let the app count the beads for you in Pray.',
   covenants: () => {
     const rows = [
       ['Adam', 'Husband', 'Marriage', 'Sabbath'], ['Noah', 'Father', 'Household', 'Rainbow'], ['Abram', 'Chieftain', 'Tribe', 'Circumcision'],
@@ -227,6 +229,43 @@ const FIG = {
     });
     out += txt(180, 290, t('They cover every stage of the Christian life'), { cls: 'edge' });
     return '<svg viewBox="0 0 360 304" role="img" aria-label="' + esc(t('The seven sacraments in three groups: initiation (Baptism, Confirmation, Eucharist), healing (Reconciliation, Anointing of the Sick) and service (Matrimony, Holy Orders).')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
+  // Lesson 12, from the parish's My Rosary Book: the beads numbered 1 to 9.
+  rosary: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const cx = rtl ? 262 : 98, cy = 128, rx = 78, ry = 108, mx = cx, my = cy + ry, side = rtl ? -1 : 1;
+    let out = '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + rx + '" ry="' + ry + '" class="spoke" fill="none" style="opacity:.45"/>';
+    // Five decades: 5 large beads and 50 small ones spaced around the loop, leaving a gap at the medal.
+    const N = 55;
+    for (let k = 0; k < N; k++) {
+      const a = Math.PI / 2 + (k + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06;
+      const x = cx + side * rx * Math.cos(a), y = cy + ry * Math.sin(a), big = k % 11 === 0;
+      out += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + (big ? 6 : 3.2) + '" class="node"' + (big ? '' : ' style="opacity:.8"') + '/>';
+    }
+    out += '<ellipse cx="' + mx + '" cy="' + my + '" rx="11" ry="14" class="core"/>';
+    // The pendant: medal, Glory Be space, three small beads, large bead, crucifix.
+    const py = [my + 26, my + 40, my + 52, my + 64, my + 80];
+    out += '<line x1="' + mx + '" y1="' + (my + 14) + '" x2="' + mx + '" y2="' + (my + 96) + '" class="spoke" style="opacity:.45"/>';
+    out += [py[1], py[2], py[3]].map(y => '<circle cx="' + mx + '" cy="' + y + '" r="3.2" class="node"/>').join('') + '<circle cx="' + mx + '" cy="' + py[4] + '" r="6" class="node"/>';
+    out += '<path d="M' + mx + ' ' + (my + 92) + 'V' + (my + 132) + 'M' + (mx - 11) + ' ' + (my + 104) + 'H' + (mx + 11) + '" class="leg" style="stroke-width:5"/>';
+    // Number tags beside the beads, as in the booklet.
+    const tag = (n, x, y) => '<circle cx="' + x + '" cy="' + y + '" r="9" class="pill"/>' + txt(x, y + 4, String(n), { cls: 'is' });
+    const a1 = Math.PI / 2 + (0 + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06, a7 = Math.PI / 2 + (10.5 + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06;
+    out += tag(1, mx + 22 * side, my + 112) + tag(9, mx - 22 * side, my + 112) + tag(2, mx + 22 * side, py[4]) + tag(3, mx + 22 * side, py[2]) + tag(4, mx - 22 * side, py[1] - 4) +
+      tag(5, mx - 30 * side, my + 16) + tag(8, mx + 30 * side, my + 16);
+    const b1 = [cx + rx * Math.cos(a1), cy + ry * Math.sin(a1)], b7 = [cx + side * rx * Math.cos(a7), cy + ry * Math.sin(a7)];
+    out += tag(6, cx + side * (rx - 22) * Math.cos((a1 + a7) / 2), cy + (ry - 22) * Math.sin((a1 + a7) / 2)) + tag(7, b7[0] - side * 18 * Math.cos(a7), b7[1] - 18 * Math.sin(a7));
+    // The key.
+    const keys = [['1', "Sign of the Cross, Apostles' Creed"], ['2', 'Our Father'], ['3', 'Three Hail Marys'], ['4', 'Glory Be (and Fatima Prayer)'], ['5', 'Announce the mystery, Our Father'], ['6', 'Ten Hail Marys'], ['7', 'Glory Be, Fatima Prayer'], ['', 'Repeat 5 to 7 for each mystery'], ['8', 'Hail, Holy Queen, closing prayer'], ['9', 'Sign of the Cross']];
+    const kx = rtl ? 176 : 184;
+    let key = '';
+    keys.forEach(([n, s2], i) => {
+      const y = 22 + i * 34;
+      key += (n ? '<circle cx="' + (rtl ? kx - 9 : kx + 9) + '" cy="' + (y - 4) + '" r="9" class="pill"/>' + txt(rtl ? kx - 9 : kx + 9, y, n, { cls: 'is' }) : '') +
+        lines(rtl ? kx - 24 : kx + 24, y, t(s2).length > 20 ? wrap(t(s2)) : t(s2), n ? 'sm' : 'edge', 14, 'start');
+    });
+    out += rtl ? '<g style="direction:rtl">' + key + '</g>' : key;
+    return '<svg viewBox="0 0 360 380" role="img" aria-label="' + esc(t('How to pray the Rosary: on the crucifix the Sign of the Cross and the Creed; an Our Father, three Hail Marys and a Glory Be; then five decades, each an Our Father, ten Hail Marys, a Glory Be and the Fatima Prayer; then the Hail, Holy Queen and the Sign of the Cross.')) + '">' + out + '</svg>';
   },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
