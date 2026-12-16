@@ -599,6 +599,89 @@
         "Have you ever thought you could follow Jesus without the Church? What changed?",
         "What has helped you feel at home in your parish, or what would?",
         "Why do you think Jesus built a Church instead of leaving only a book?"
+      ],
+      "quiz": [
+        {
+          "q": "Being \"spiritual but not religious\" is, Symbolon says, like...",
+          "options": [
+            "Reading without a book",
+            "Swimming without getting into the water",
+            "Running without shoes"
+          ],
+          "a": 1,
+          "why": "Jesus never meant us to follow him alone: he is the vine and we are the branches (John 15:5)."
+        },
+        {
+          "q": "The Church's two dimensions are...",
+          "options": [
+            "Old and new",
+            "Human and divine",
+            "Rich and poor"
+          ],
+          "a": 1,
+          "why": "Visible and invisible, earthly and heavenly: like Jesus, truly man and truly God (Catechism 779)."
+        },
+        {
+          "q": "Which is NOT one of the three ways the unity of the Church is made manifest?",
+          "options": [
+            "Leadership",
+            "Common worship",
+            "One language for everyone",
+            "Common set of beliefs"
+          ],
+          "a": 2,
+          "why": "Leadership, common worship and common beliefs, all from Jesus himself (Catechism 815)."
+        },
+        {
+          "q": "The four marks of the Church are...",
+          "options": [
+            "One, holy, catholic and apostolic",
+            "Old, large, Roman and rich",
+            "Faith, hope, love and peace"
+          ],
+          "a": 0,
+          "why": "We say them in the Creed every Sunday (Catechism 811)."
+        },
+        {
+          "q": "\"Catholic\" means...",
+          "options": [
+            "Roman",
+            "Universal",
+            "Ancient"
+          ],
+          "a": 1,
+          "why": "Christ calls all people from all places into the fullness of his Church."
+        },
+        {
+          "q": "The Church is holy because...",
+          "options": [
+            "Her members never sin",
+            "Christ makes her holy and gives salvation through her",
+            "She has beautiful buildings"
+          ],
+          "a": 1,
+          "why": "Jesus sought out sinners; the Church is a hospital for sinners, made holy by Christ."
+        },
+        {
+          "q": "Papal infallibility means...",
+          "options": [
+            "The Pope never sins",
+            "The Pope is kept from error when he officially defines faith or morals",
+            "Every word the Pope says is true"
+          ],
+          "a": 1,
+          "why": "A special grace of the Holy Spirit for official definitions (Catechism 891)."
+        },
+        {
+          "q": "Who are the successors of the apostles?",
+          "options": [
+            "The bishops, in communion with the Pope",
+            "Every Christian",
+            "Theologians"
+          ],
+          "a": 0,
+          "why": "The apostolic succession is unbroken from Peter and the Twelve to this day."
+        }
       ]
     },
     "sym1-09": {
@@ -620,6 +703,87 @@
         "What did you think about Mary before RCIA?",
         "Do you have a favorite saint, or one you'd like to know?",
         "How is asking a saint to pray for you like asking a friend?"
+      ],
+      "quiz": [
+        {
+          "q": "Do Catholics worship Mary?",
+          "options": [
+            "Yes",
+            "No: we honour her as Mother of God; worship belongs to God alone"
+          ],
+          "a": 1,
+          "why": "Devotion to Mary \"differs essentially from the adoration\" given to God, and fosters it (Catechism 971)."
+        },
+        {
+          "q": "The Immaculate Conception means...",
+          "options": [
+            "Jesus was conceived without a human father",
+            "Mary was preserved from original sin from the first moment of her conception",
+            "Mary never died"
+          ],
+          "a": 1,
+          "why": "Defined by Pope Pius IX in 1854 (Catechism 491). It is about Mary's own conception."
+        },
+        {
+          "q": "Why is Mary called Mother of God?",
+          "options": [
+            "She existed before God",
+            "Her Son Jesus is one divine Person, God the Son",
+            "It is only a poetic title"
+          ],
+          "a": 1,
+          "why": "\"The Church confesses that Mary is truly Mother of God (Theotokos)\" (Catechism 495)."
+        },
+        {
+          "q": "The Bible's \"brothers of Jesus\" are...",
+          "options": [
+            "Mary's other sons",
+            "Close relatives, as the Hebrew word allowed",
+            "Apostles only"
+          ],
+          "a": 1,
+          "why": "James and Joseph were sons of \"the other Mary\" (Catechism 500)."
+        },
+        {
+          "q": "\"Dormition\" means...",
+          "options": [
+            "Mary's falling asleep at the end of her earthly life",
+            "A Marian prayer",
+            "A church building"
+          ],
+          "a": 0,
+          "why": "The Eastern name for August 15; in the West we call it the Assumption."
+        },
+        {
+          "q": "When Catholics \"pray to\" a saint, they are...",
+          "options": [
+            "Worshipping the saint",
+            "Asking the saint to pray for them to God",
+            "Replacing Jesus"
+          ],
+          "a": 1,
+          "why": "Like asking a friend to pray for you. Christ is the one mediator (1 Timothy 2:5)."
+        },
+        {
+          "q": "Who is the principal patron of Canada?",
+          "options": [
+            "St. Anne",
+            "St. Joseph",
+            "St. Patrick"
+          ],
+          "a": 1,
+          "why": "His feast is March 19. St. Anne is patroness of Quebec."
+        },
+        {
+          "q": "The communion of saints joins...",
+          "options": [
+            "Only the saints in heaven",
+            "The Church on earth, in purgatory and in heaven",
+            "Only living Catholics"
+          ],
+          "a": 1,
+          "why": "One family in three places, joined by prayer (Catechism 954-959)."
+        }
       ]
     },
     "sym1-10": {

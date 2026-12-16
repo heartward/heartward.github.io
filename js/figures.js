@@ -152,6 +152,43 @@ const FIG = {
     });
     return '<svg viewBox="0 0 360 ' + (8 + H * 4 - 14) + '" role="img" aria-label="' + esc(t('Sin, then the waters of Baptism, then the journey through life, then eternal life in Heaven.')) + '">' + out + '</svg>';
   },
+  // Lesson 8 handout: the three ways the unity of the Church is made manifest, all from Jesus.
+  unity: () => {
+    const cols = [['Leadership', 'the 12 Apostles|and their|successors'], ['Common|worship', 'the liturgy and|sacraments'], ['Common|beliefs', 'what Jesus|taught, for all|nations']];
+    let out = '<path d="M20 70 L180 12 L340 70 Z" class="core"/>' + txt(180, 56, t('One Church'), { cls: 'god' });
+    const rtl = document.documentElement.dir === 'rtl';
+    cols.forEach(([name, body], i) => {
+      const x = 22 + (rtl ? 2 - i : i) * 108;
+      out += '<rect x="' + x + '" y="80" width="100" height="140" rx="10" class="box"/>' + lines(x + 50, 108, name, 'nm', 18, 'middle') + lines(x + 50, 166, body, 'sm', 16, 'middle');
+    });
+    out += '<rect x="12" y="230" width="336" height="50" rx="12" class="core"/>' + txt(180, 252, t('All three come from Jesus himself,'), { cls: 'edge' }) + txt(180, 270, t('instituted through human elements'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 288" role="img" aria-label="' + esc(t('The unity of the Church is made manifest in three ways: leadership, common worship and a common set of beliefs. All three come from Jesus himself.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
+  // Lesson 9: the four Marian dogmas, each with when the Church solemnly taught it.
+  dogmas: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const ds = [['Mother of God', 'Council of Ephesus, 431'], ['Perpetual virginity', 'Lateran Council, 649'], ['Immaculate Conception', 'Pope Pius IX, 1854'], ['Assumption into heaven', 'Pope Pius XII, 1950']];
+    let out = '';
+    ds.forEach(([name, when], i) => {
+      const c = rtl ? 1 - (i % 2) : i % 2, x = 10 + c * 174, y = 10 + Math.floor(i / 2) * 100;
+      out += '<rect x="' + x + '" y="' + y + '" width="166" height="90" rx="14" class="' + (i === 0 ? 'core' : 'box') + '"/>' +
+        txt(x + 83, y + 22, String(i + 1), { cls: 'is' }) + lines(x + 83, y + 46, t(name).length > 16 ? name.replace(' ', '|') : name, 'nm', 18, 'middle') + txt(x + 83, y + 80, t(when), { cls: 'sm' });
+    });
+    return '<svg viewBox="0 0 360 212" role="img" aria-label="' + esc(t('The four Marian dogmas: Mother of God, perpetual virginity, the Immaculate Conception and the Assumption.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
+  // Lesson 9: one family in three places, joined by prayer.
+  communion: () => {
+    const rtl = document.documentElement.dir === 'rtl', tx = rtl ? 344 : 16;
+    const band = (y, cls, name, sub) => '<rect x="8" y="' + y + '" width="250" height="70" rx="14" class="' + cls + '"/>' +
+      (rtl ? '<g style="direction:rtl">' : '') + txt(rtl ? 250 : 20, y + 28, t(name), { anchor: 'start', cls: 'nm' }) + txt(rtl ? 250 : 20, y + 52, t(sub), { anchor: 'start', cls: 'sm' }) + (rtl ? '</g>' : '');
+    let out = ARROW + band(8, 'core', 'In heaven', 'the saints, with Mary') + band(118, 'box', 'Being purified', 'souls in purgatory') + band(228, 'box', 'On earth', 'us, the pilgrim Church');
+    out += '<path d="M268 270 C290 210 290 80 268 40" class="spoke" fill="none" marker-end="url(#arr)"/>' +
+      '<path d="M318 40 C340 80 340 210 318 270" class="spoke" fill="none" marker-end="url(#arr)" style="opacity:.55"/>' +
+      '<path d="M236 228 L236 192" class="spoke" marker-end="url(#arr)"/>';
+    out += (rtl ? '<g style="direction:rtl">' : '') + lines(rtl ? 222 : 140, 212, 'we pray|for them', 'sm', 14, rtl ? 'start' : 'middle') + (rtl ? '</g>' : '');
+    out += txt(306, 143, t('we ask their prayers'), { rot: -90, cls: 'sm' }) + txt(340, 143, t('they pray for us'), { rot: 90, cls: 'sm' });
+    return '<svg viewBox="0 0 360 306" role="img" aria-label="' + esc(t('The communion of saints: one family of God in heaven, in purgatory and on earth, joined by prayer.')) + '">' + out + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -171,6 +208,9 @@ const CAPTION = {
   bridge: 'Sin opened a gap no human could close. Jesus, God and man, bridges it with his Cross.',
   ladder: 'God had a plan to restore humanity to Him and each other through certain leaders.',
   grace: 'Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.',
+  unity: 'Leadership, worship and belief: three bonds that hold the one Church together (Catechism 815).',
+  dogmas: 'Four truths about Mary that the Church solemnly teaches. Each one is really about Jesus.',
+  communion: 'One family of God in three places. Death does not break it, and prayer joins it together (Catechism 954-959).',
   covenants: 'Each covenant widens God\'s family, from one couple to the whole world. Jesus fulfills them all.'
 };
 
