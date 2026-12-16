@@ -1089,5 +1089,20 @@ export const FA = {
   "At the end of time: Jesus comes again,": "در پایان زمان: عیسی باز می‌آید،",
   "our bodies rise, and the Last Judgment": "بدن‌هایمان برمی‌خیزند، و داوری واپسین",
   "After death comes the particular judgment, then heaven, purgatory leading to heaven, or hell. At the end of time Jesus comes again, our bodies rise, and the Last Judgment takes place.": "پس از مرگ داوری خاص است، سپس بهشت، برزخ که به بهشت می‌رسد، یا دوزخ. در پایان زمان عیسی باز می‌آید، بدن‌هایمان برمی‌خیزند و داوری واپسین برپا می‌شود.",
-  "Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).": "هر جان هنگام مرگ داوری می‌شود. برزخ پایان سوم نیست: هر کس آنجاست در راه بهشت است (کاتکیسم ۱۰۲۱-۱۰۳۷)."
+  "Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).": "هر جان هنگام مرگ داوری می‌شود. برزخ پایان سوم نیست: هر کس آنجاست در راه بهشت است (کاتکیسم ۱۰۲۱-۱۰۳۷).",
+  "Seven sacraments": "هفت آیین مقدس",
+  "signs of grace from Christ": "نشانه‌های فیض از مسیح",
+  "Initiation": "آغاز",
+  "Healing": "شفا",
+  "Service": "خدمت",
+  "Holy Eucharist": "عشای ربانی",
+  "Anointing of the Sick": "تدهین|بیماران",
+  "Matrimony": "ازدواج",
+  "Holy Orders": "آیین کهانت",
+  "new life": "زندگی نو",
+  "healing": "شفا",
+  "mission": "رسالت",
+  "They cover every stage of the Christian life": "همهٔ مراحل زندگی مسیحی را در بر می‌گیرند",
+  "The seven sacraments in three groups: initiation (Baptism, Confirmation, Eucharist), healing (Reconciliation, Anointing of the Sick) and service (Matrimony, Holy Orders).": "هفت آیین مقدس در سه گروه: آغاز (تعمید، تثبیت، عشای ربانی)، شفا (آیین آشتی، تدهین بیماران) و خدمت (ازدواج، آیین کهانت).",
+  "Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).": "نمودار کلاس شما: آیین‌های مقدس زندگی ما در مسیح را آغاز می‌کنند، در راه شفایمان می‌دهند و ما را به خدمت می‌فرستند (کاتکیسم ۱۲۱۰-۱۲۱۱)."
 };

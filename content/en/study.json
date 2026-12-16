@@ -908,6 +908,88 @@
         "If you are already baptized, what do you know about your baptism? If not, what do you hope for?",
         "What does it mean to be sealed with the Holy Spirit in Confirmation?",
         "Who could be your sponsor or godparent, and why?"
+      ],
+      "quiz": [
+        {
+          "q": "How many sacraments are there?",
+          "options": [
+            "Three",
+            "Seven",
+            "Twelve"
+          ],
+          "a": 1,
+          "why": "Baptism, Confirmation, Eucharist, Penance, Anointing of the Sick, Holy Orders and Matrimony (Catechism 1113)."
+        },
+        {
+          "q": "Which are the sacraments of initiation?",
+          "options": [
+            "Baptism, Confirmation and Eucharist",
+            "Penance and Anointing",
+            "Matrimony and Holy Orders"
+          ],
+          "a": 0,
+          "why": "They lay the foundation of the Christian life (Catechism 1212)."
+        },
+        {
+          "q": "What does a sacrament do?",
+          "options": [
+            "It only reminds us of God",
+            "It is a visible sign that really gives the grace it shows",
+            "It is a reward for good people"
+          ],
+          "a": 1,
+          "why": "Sacraments are \"efficacious signs of grace\" (Catechism 1131)."
+        },
+        {
+          "q": "Which verse sends the apostles to baptize all nations?",
+          "options": [
+            "Mark 28:19",
+            "Matthew 28:19",
+            "John 14:16"
+          ],
+          "a": 1,
+          "why": "Mark has only 16 chapters. \"The way, the truth and the life\" is John 14:6."
+        },
+        {
+          "q": "What do the white garment and the candle at Baptism show?",
+          "options": [
+            "Wealth and celebration",
+            "A new creation clothed in Christ, and Christ our light",
+            "Nothing in particular"
+          ],
+          "a": 1,
+          "why": "The candle is lit from the Easter candle (Catechism 1243)."
+        },
+        {
+          "q": "Can Baptism or Confirmation be received twice?",
+          "options": [
+            "Yes, every year",
+            "No: each leaves a permanent mark on the soul",
+            "Only Confirmation"
+          ],
+          "a": 1,
+          "why": "Both imprint an indelible spiritual mark (Catechism 1272, 1304)."
+        },
+        {
+          "q": "What happened at Pentecost?",
+          "options": [
+            "Jesus was born",
+            "The Holy Spirit came upon Mary and the apostles",
+            "The Last Supper"
+          ],
+          "a": 1,
+          "why": "Fifty days after Easter, with wind and tongues of fire (Acts 2:1-4)."
+        },
+        {
+          "q": "Which ordained ministry cannot celebrate Mass?",
+          "options": [
+            "Bishop",
+            "Priest",
+            "Deacon"
+          ],
+          "a": 2,
+          "why": "Deacons are ordained for service: they preach, baptize and witness marriages (Catechism 1570)."
+        }
       ]
     },
     "sym2-02": {

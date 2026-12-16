@@ -1,6 +1,7 @@
 // Teaching diagrams drawn as inline SVG so they stay sharp, work offline and follow the light/dark theme.
 // A lesson paragraph written as "[[figure:name]]" is replaced with the figure of that name.
 import { esc, t } from './ui.js';
+import { icon } from './icons.js';
 
 const txt = (x, y, s, o = {}) => '<text x="' + x + '" y="' + y + '" text-anchor="' + (o.anchor || 'middle') + '"' +
   (o.rot ? ' transform="rotate(' + o.rot + ' ' + x + ' ' + y + ')"' : '') +
@@ -65,6 +66,7 @@ const FIG = {
   },
   // God's covenants, from Adam to Jesus: each one wider than the last.
   afterdeath: 'Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).',
+  sacraments: 'Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).',
   covenants: () => {
     const rows = [
       ['Adam', 'Husband', 'Marriage', 'Sabbath'], ['Noah', 'Father', 'Household', 'Rainbow'], ['Abram', 'Chieftain', 'Tribe', 'Circumcision'],
@@ -209,6 +211,23 @@ const FIG = {
     out += '<rect x="8" y="276" width="344" height="52" rx="14" class="core"/>' + txt(180, 298, t('At the end of time: Jesus comes again,'), { cls: 'edge' }) + txt(180, 317, t('our bodies rise, and the Last Judgment'), { cls: 'edge' });
     return '<svg viewBox="0 0 360 336" role="img" aria-label="' + esc(t('After death comes the particular judgment, then heaven, purgatory leading to heaven, or hell. At the end of time Jesus comes again, our bodies rise, and the Last Judgment takes place.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
   },
+  // Lesson 11 handout: the seven sacraments in three groups.
+  sacraments: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const cols = [['Initiation', ['Baptism', 'Confirmation', 'Holy Eucharist'], 'new life'], ['Healing', ['Reconciliation', 'Anointing|of the Sick'], 'healing'], ['Service', ['Matrimony', 'Holy Orders'], 'mission']];
+    let out = '<rect x="60" y="8" width="240" height="48" rx="24" class="core"/>' + txt(180, 30, t('Seven sacraments'), { cls: 'nm' }) + txt(180, 48, t('signs of grace from Christ'), { cls: 'sm' });
+    cols.forEach(([name, items, gift], i) => {
+      const x = 8 + (rtl ? 2 - i : i) * 118, cx = x + 52;
+      out += '<line x1="180" y1="58" x2="' + cx + '" y2="76" class="spoke"/>' +
+        '<rect x="' + x + '" y="78" width="104" height="186" rx="14" class="box"/>' + txt(cx, 102, t(name), { cls: 'nm' }) +
+        '<line x1="' + (x + 16) + '" y1="112" x2="' + (x + 88) + '" y2="112" class="spoke" style="opacity:.5"/>';
+      let y = 136;
+      items.forEach(it => { out += '<circle cx="' + cx + '" cy="' + (y - 14) + '" r="3" class="node"/>' + lines(cx, y + 2, it, 'lbl', 16, 'middle'); y += it.includes('|') ? 50 : 36; });
+      out += txt(cx, 252, t(gift), { cls: 'sm' });
+    });
+    out += txt(180, 290, t('They cover every stage of the Christian life'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 304" role="img" aria-label="' + esc(t('The seven sacraments in three groups: initiation (Baptism, Confirmation, Eucharist), healing (Reconciliation, Anointing of the Sick) and service (Matrimony, Holy Orders).')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -248,12 +267,12 @@ export function art(file, caption) {
 }
 
 // Turns lesson paragraphs into HTML. Plain paragraphs stay paragraphs; a few simple markers add structure:
-// "## Heading", "### Subheading", "> Quote — Author", "- List item", "[[figure:name]]" and "[[art:File.jpg|Caption]]".
+// "## Heading", "### Subheading", "> Quote — Author", "- List item", "[[figure:name]]", "[[art:File.jpg|Caption]]" and "[[link:#/page|Label]]" (a link to a page in the app).
 export function lessonHtml(paras) {
   let html = '', list = [];
   const flush = () => { if (list.length) { html += '<ul class="lesson-list">' + list.map(li => '<li>' + li + '</li>').join('') + '</ul>'; list = []; } };
   paras.forEach(p => {
-    const fig = p.match(/^\[\[figure:([\w-]+)\]\]$/), pic = p.match(/^\[\[art:([^|\]]+)\|([^\]]+)\]\]$/);
+    const fig = p.match(/^\[\[figure:([\w-]+)\]\]$/), pic = p.match(/^\[\[art:([^|\]]+)\|([^\]]+)\]\]$/), go = p.match(/^\[\[link:(#\/[\w\/-]*)\|([^\]]+)\]\]$/);
     if (p.startsWith('- ')) {
       const m = p.slice(2).match(/^([^:]{2,40}):\s(.*)$/);
       list.push(m ? '<strong>' + esc(m[1]) + ':</strong> ' + esc(m[2]) : esc(p.slice(2)));
@@ -262,6 +281,7 @@ export function lessonHtml(paras) {
     flush();
     if (fig) html += figure(fig[1]);
     else if (pic) html += art(pic[1], pic[2]);
+    else if (go) html += '<a class="card row lesson-link" href="' + go[1] + '"><span class="grow"><span class="title">' + esc(go[2]) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
     else if (p.startsWith('### ')) html += '<h3 class="lh3">' + esc(p.slice(4)) + '</h3>';
     else if (p.startsWith('## ')) html += '<h2 class="lh">' + esc(p.slice(3)) + '</h2>';
     else if (p.startsWith('> ')) {
