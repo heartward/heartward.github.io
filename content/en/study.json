@@ -805,6 +805,88 @@
         "How do you feel when you think about death?",
         "What do you imagine heaven is like? What does the Church say?",
         "Why do Catholics pray for those who have died?"
+      ],
+      "quiz": [
+        {
+          "q": "What happens right after death?",
+          "options": [
+            "Nothing until the end of the world",
+            "The particular judgment",
+            "We come back in another body"
+          ],
+          "a": 1,
+          "why": "Each soul receives its eternal reward at death, in a particular judgment (Catechism 1022)."
+        },
+        {
+          "q": "Who sends a person to hell?",
+          "options": [
+            "God, against their will",
+            "No one: it is a person's own final refusal of God's love",
+            "Their family"
+          ],
+          "a": 1,
+          "why": "Hell is \"definitive self-exclusion\" from God, by our own free choice (Catechism 1033)."
+        },
+        {
+          "q": "Who goes to purgatory?",
+          "options": [
+            "People who will never reach heaven",
+            "People who die in God's friendship but still need to be made clean",
+            "Only priests"
+          ],
+          "a": 1,
+          "why": "Everyone in purgatory is already saved and will certainly reach heaven (Catechism 1030)."
+        },
+        {
+          "q": "Will anyone sin in heaven?",
+          "options": [
+            "Yes, sometimes",
+            "No: seeing God face to face, we will be perfectly free and no longer want sin",
+            "Only small sins"
+          ],
+          "a": 1,
+          "why": "\"There shall not enter into it any thing defiled\" (Revelation 21:27)."
+        },
+        {
+          "q": "What will our risen bodies be like?",
+          "options": [
+            "Different bodies",
+            "Our own bodies, glorified like Jesus' risen body",
+            "We will have no bodies"
+          ],
+          "a": 1,
+          "why": "Sown in weakness, raised in power (1 Corinthians 15:42-43; Catechism 999)."
+        },
+        {
+          "q": "Which book tells of Judas Maccabeus praying for the dead?",
+          "options": [
+            "2 Maccabees",
+            "Genesis",
+            "Acts"
+          ],
+          "a": 0,
+          "why": "\"It is a holy and wholesome thought to pray for the dead\" (2 Maccabees 12:46)."
+        },
+        {
+          "q": "What is the greatest prayer for the dead?",
+          "options": [
+            "Lighting a candle",
+            "The Mass",
+            "Saying their name"
+          ],
+          "a": 1,
+          "why": "Above all the Eucharistic sacrifice is offered for them (Catechism 1032)."
+        },
+        {
+          "q": "Why did God make us?",
+          "options": [
+            "To be rich",
+            "To know, love and serve him, and be happy with him for ever",
+            "To work hard"
+          ],
+          "a": 1,
+          "why": "The first answer of the old Catechism. Heaven is our true home."
+        }
       ]
     },
     "sym2-01": {
@@ -826,6 +908,88 @@
         "If you are already baptized, what do you know about your baptism? If not, what do you hope for?",
         "What does it mean to be sealed with the Holy Spirit in Confirmation?",
         "Who could be your sponsor or godparent, and why?"
+      ],
+      "quiz": [
+        {
+          "q": "How many sacraments are there?",
+          "options": [
+            "Three",
+            "Seven",
+            "Twelve"
+          ],
+          "a": 1,
+          "why": "Baptism, Confirmation, Eucharist, Penance, Anointing of the Sick, Holy Orders and Matrimony (Catechism 1113)."
+        },
+        {
+          "q": "Which are the sacraments of initiation?",
+          "options": [
+            "Baptism, Confirmation and Eucharist",
+            "Penance and Anointing",
+            "Matrimony and Holy Orders"
+          ],
+          "a": 0,
+          "why": "They lay the foundation of the Christian life (Catechism 1212)."
+        },
+        {
+          "q": "What does a sacrament do?",
+          "options": [
+            "It only reminds us of God",
+            "It is a visible sign that really gives the grace it shows",
+            "It is a reward for good people"
+          ],
+          "a": 1,
+          "why": "Sacraments are \"efficacious signs of grace\" (Catechism 1131)."
+        },
+        {
+          "q": "Which verse sends the apostles to baptize all nations?",
+          "options": [
+            "Mark 28:19",
+            "Matthew 28:19",
+            "John 14:16"
+          ],
+          "a": 1,
+          "why": "Mark has only 16 chapters. \"The way, the truth and the life\" is John 14:6."
+        },
+        {
+          "q": "What do the white garment and the candle at Baptism show?",
+          "options": [
+            "Wealth and celebration",
+            "A new creation clothed in Christ, and Christ our light",
+            "Nothing in particular"
+          ],
+          "a": 1,
+          "why": "The candle is lit from the Easter candle (Catechism 1243)."
+        },
+        {
+          "q": "Can Baptism or Confirmation be received twice?",
+          "options": [
+            "Yes, every year",
+            "No: each leaves a permanent mark on the soul",
+            "Only Confirmation"
+          ],
+          "a": 1,
+          "why": "Both imprint an indelible spiritual mark (Catechism 1272, 1304)."
+        },
+        {
+          "q": "What happened at Pentecost?",
+          "options": [
+            "Jesus was born",
+            "The Holy Spirit came upon Mary and the apostles",
+            "The Last Supper"
+          ],
+          "a": 1,
+          "why": "Fifty days after Easter, with wind and tongues of fire (Acts 2:1-4)."
+        },
+        {
+          "q": "Which ordained ministry cannot celebrate Mass?",
+          "options": [
+            "Bishop",
+            "Priest",
+            "Deacon"
+          ],
+          "a": 2,
+          "why": "Deacons are ordained for service: they preach, baptize and witness marriages (Catechism 1570)."
+        }
       ]
     },
     "sym2-02": {
@@ -1176,6 +1340,109 @@
           "Who is God asking you to love this week?"
         ]
       }
+    },
+    "parish-rosary": {
+      "verse": {
+        "ref": "Luke 1:38",
+        "text": "And Mary said: Behold the handmaid of the Lord: be it done to me according to thy word."
+      },
+      "bible": {
+        "ref": "Luke 2:41-52",
+        "url": "https://www.biblegateway.com/passage/?search=Luke%202%3A41-52&version=NRSVCE",
+        "intro": "The fifth Joyful Mystery: Mary and Joseph find Jesus in the Temple.",
+        "questions": [
+          "Mary and Joseph search for three days. When have you felt you lost Jesus?",
+          "Jesus says he must be in his Father's house. What does this tell you about him?",
+          "Mary \"kept all these words in her heart.\" How is the Rosary a way of doing the same?"
+        ]
+      },
+      "discuss": [
+        "Have you ever prayed the Rosary, alone or with others? What was it like?",
+        "Which mystery would you like to pray with first, and why?",
+        "Who could you pray a decade for this week?"
+      ],
+      "quiz": [
+        {
+          "q": "What is the Rosary?",
+          "options": [
+            "A prayer that walks through the life of Jesus with Mary",
+            "A good-luck charm",
+            "A prayer only for priests"
+          ],
+          "a": 0,
+          "why": "The Church calls it an \"epitome of the whole Gospel\" (Catechism 971)."
+        },
+        {
+          "q": "What is a decade?",
+          "options": [
+            "Ten Rosaries",
+            "An Our Father, ten Hail Marys and a Glory Be",
+            "Ten minutes of silence"
+          ],
+          "a": 1,
+          "why": "Each decade is prayed while thinking about one mystery."
+        },
+        {
+          "q": "How many mysteries are there now?",
+          "options": [
+            "Five",
+            "Fifteen",
+            "Twenty"
+          ],
+          "a": 2,
+          "why": "Pope St. John Paul II added the five Luminous Mysteries in 2002."
+        },
+        {
+          "q": "Which mysteries are prayed on Thursday?",
+          "options": [
+            "Joyful",
+            "Luminous",
+            "Sorrowful"
+          ],
+          "a": 1,
+          "why": "Joyful: Monday and Saturday. Sorrowful: Tuesday and Friday. Glorious: Wednesday and Sunday."
+        },
+        {
+          "q": "What do we pray on the crucifix?",
+          "options": [
+            "The Hail, Holy Queen",
+            "The Sign of the Cross and the Apostles' Creed",
+            "The Fatima Prayer"
+          ],
+          "a": 1,
+          "why": "Number 1 in your booklet's map."
+        },
+        {
+          "q": "Which prayer closes the Rosary, at the medal?",
+          "options": [
+            "Hail, Holy Queen",
+            "Glory Be",
+            "Our Father"
+          ],
+          "a": 0,
+          "why": "Then the concluding prayer and the Sign of the Cross (8 and 9 in your booklet)."
+        },
+        {
+          "q": "Is repeating the Hail Mary \"vain repetition\"?",
+          "options": [
+            "Yes, Jesus forbade it",
+            "No: Jesus warned against empty words, not loving repetition",
+            "Only if it is said in Latin"
+          ],
+          "a": 1,
+          "why": "Jesus himself prayed the same words three times in Gethsemane (Matthew 26:44)."
+        },
+        {
+          "q": "Which verse is on the back of your booklet?",
+          "options": [
+            "John 3:16",
+            "Luke 1:38, Mary's yes",
+            "Psalm 23"
+          ],
+          "a": 1,
+          "why": "\"Behold the handmaid of the Lord: be it done to me according to thy word.\""
+        }
+      ]
     }
   },
   "challenges": [

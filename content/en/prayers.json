@@ -60,7 +60,7 @@
     "category": "Everyday",
     "when": "At the start of the Rosary, and in many prayers; it is a summary of what Christians believe.",
     "text": "I believe in God, the Father almighty,\nCreator of heaven and earth;\nand in Jesus Christ, his only Son, our Lord,\nwho was conceived by the Holy Spirit,\nborn of the Virgin Mary,\nsuffered under Pontius Pilate,\nwas crucified, died, and was buried.\nHe descended into hell;\non the third day he rose again from the dead;\nhe ascended into heaven,\nand is seated at the right hand of God the Father almighty;\nfrom there he will come to judge the living and the dead.\nI believe in the Holy Spirit,\nthe holy catholic Church,\nthe communion of saints,\nthe forgiveness of sins,\nthe resurrection of the body,\nand life everlasting.\nAmen.",
-    "meaning": "One of the oldest summaries of the Christian faith, used in baptism since the early Church. Its three parts follow the Trinity: God the Father who creates, Jesus Christ who saves, and the Holy Spirit who gives life to the Church.",
+    "meaning": "One of the oldest summaries of the Christian faith, used in baptism since the early Church. Its three parts follow the Trinity: God the Father who creates, Jesus Christ who saves, and the Holy Spirit who gives life to the Church. When it is prayed aloud, many bow at the words \"who was conceived by the Holy Spirit, born of the Virgin Mary,\" as your parish Rosary booklet notes, to honour the moment God became man.",
     "sources": [
       {
         "title": "Catechism of the Catholic Church, Part One: The Profession of Faith",
@@ -157,6 +157,20 @@
     ]
   },
   {
+    "id": "night-prayer",
+    "title": "Night Prayer",
+    "category": "Morning and night",
+    "when": "Before you go to sleep. From your parish's My Rosary Book.",
+    "text": "Dear God, thank you for this day.\nThank you for my family, my friends,\nand for all the good things I did and saw today.\nPlease forgive me for anything I did wrong today,\nor if I was not kind.\nHelp me to do better tomorrow.\nPlease watch over me and my family while we sleep.\nKeep us safe and give us peaceful dreams.\nI give my whole self to you, God.\nPlease send your holy angels to watch over me.\nAmen.",
+    "meaning": "A simple evening prayer in three movements: thank God for the day, ask forgiveness for what went wrong, and trust yourself and the people you love to his care for the night. It is a short form of the examen. Pair it with the Guardian Angel Prayer.",
+    "sources": [
+      {
+        "title": "Psalm 4:8, in peace I will lie down and sleep",
+        "url": "https://www.biblegateway.com/passage/?search=Psalm+4&version=NRSVCE"
+      }
+    ]
+  },
+  {
     "id": "grace-before-meals",
     "title": "Grace Before Meals",
     "category": "Meals",
@@ -180,11 +194,25 @@
     "category": "Confession",
     "when": "In the sacrament of confession, and at night before sleep.",
     "text": "O my God, I am heartily sorry\nfor having offended Thee,\nand I detest all my sins\nbecause I dread the loss of Heaven and the pains of Hell;\nbut most of all because they offend Thee, my God,\nWho art all good and deserving of all my love.\nI firmly resolve, with the help of Thy grace,\nto confess my sins, to do penance,\nand to amend my life.\nAmen.",
-    "meaning": "A prayer telling God we are sorry for our sins and want to change. There are several versions; your priest will accept any sincere words of sorrow. Ask your parish which version they teach.",
+    "meaning": "A prayer telling God we are sorry for our sins and want to change. There are several versions; your priest will accept any sincere words of sorrow. Ask your parish which version they teach. Your parish Rosary booklet uses the newer form from the Rite of Penance, which is also in the app.",
     "sources": [
       {
         "title": "Luke 15:11-32, the prodigal son",
         "url": "https://www.biblegateway.com/passage/?search=Luke+15&version=NRSVCE"
+      }
+    ]
+  },
+  {
+    "id": "act-of-contrition-short",
+    "title": "Act of Contrition (Rite of Penance)",
+    "category": "Confession",
+    "when": "In Confession, after the priest gives your penance, and at night. This is the form in your parish's My Rosary Book.",
+    "text": "My God,\nI am sorry for my sins with all my heart.\nIn choosing to do wrong\nand failing to do good,\nI have sinned against you\nwhom I should love above all things.\nI firmly intend, with your help,\nto do penance,\nto sin no more,\nand to avoid whatever leads me to sin.\nOur Saviour Jesus Christ\nsuffered and died for us.\nIn his name, my God, have mercy.\nAmen.",
+    "meaning": "This newer Act of Contrition comes from the Rite of Penance. It says the three things true sorrow needs: I am sorry, I want to change with God's help, and I trust in the mercy Jesus won for us on the cross. Any sincere form is fine in Confession.",
+    "sources": [
+      {
+        "title": "Catechism 1451-1454: contrition",
+        "url": "https://www.vatican.va/archive/ENG0015/__P4D.HTM"
       }
     ]
   },
@@ -245,7 +273,7 @@
     "category": "Rosary",
     "when": "After the Glory Be in each decade of the Rosary. Requested by Our Lady of Fatima in 1917.",
     "text": "O my Jesus, forgive us our sins,\nsave us from the fires of hell,\nlead all souls to heaven,\nespecially those in most need of thy mercy.\nAmen.",
-    "meaning": "A short prayer for mercy, associated with the appearances of Mary at Fatima, Portugal, in 1917. Many people add it to each decade of the Rosary.",
+    "meaning": "A short prayer for mercy, associated with the appearances of Mary at Fatima, Portugal, in 1917. Many people add it to each decade of the Rosary. Your parish Rosary booklet ends it: \"especially those who have most need of your mercy.\"",
     "sources": []
   },
   {
@@ -263,7 +291,7 @@
     "category": "Rosary",
     "when": "At the end of the Rosary, after the Hail, Holy Queen.",
     "text": "O God, Whose only begotten Son,\nby His life, death, and Resurrection,\nhas purchased for us the rewards of eternal salvation,\ngrant, we beseech Thee,\nthat meditating upon these Mysteries\nof the Most Holy Rosary of the Blessed Virgin Mary,\nwe may both imitate what they contain\nand obtain what they promise.\nThrough the same Christ Our Lord.\nAmen.",
-    "meaning": "The Rosary is not only repeating words: it is thinking about Jesus' life with Mary. This closing prayer asks that what we just pondered would change how we live.",
+    "meaning": "The Rosary is not only repeating words: it is thinking about Jesus' life with Mary. This closing prayer asks that what we just pondered would change how we live. Your parish Rosary booklet has a slightly different wording: \"...has purchased for us the rewards of eternal life; grant, we beseech thee, that by meditating upon these mysteries... we may imitate what they contain and obtain what they promise.\"",
     "sources": []
   },
   {

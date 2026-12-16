@@ -1,6 +1,7 @@
 // Teaching diagrams drawn as inline SVG so they stay sharp, work offline and follow the light/dark theme.
 // A lesson paragraph written as "[[figure:name]]" is replaced with the figure of that name.
 import { esc, t } from './ui.js';
+import { icon } from './icons.js';
 
 const txt = (x, y, s, o = {}) => '<text x="' + x + '" y="' + y + '" text-anchor="' + (o.anchor || 'middle') + '"' +
   (o.rot ? ' transform="rotate(' + o.rot + ' ' + x + ' ' + y + ')"' : '') +
@@ -8,6 +9,7 @@ const txt = (x, y, s, o = {}) => '<text x="' + x + '" y="' + y + '" text-anchor=
 
 // Several lines of text. "a|b" breaks the line; a Spanish translation may break its lines in other places.
 const lines = (x, y, s, cls, lh = 17, anchor = 'start') => { const full = s.split('|').join(' '), tr = t(full), ls = (tr === full ? s : tr).split('|'); return ls.map((l, k) => txt(x, y + k * lh, l, { anchor, cls })).join(''); };
+const wrap = s => { const m = s.length / 2; let i = s.lastIndexOf(' ', m + 4); if (i < 4) i = s.indexOf(' ', m); return i > 0 ? s.slice(0, i) + '|' + s.slice(i + 1) : s; };
 const ARROW = '<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="tip"/></marker></defs>';
 
 const FIG = {
@@ -64,6 +66,9 @@ const FIG = {
     return '<svg viewBox="0 0 360 ' + y + '" role="img" aria-label="' + esc(t('The 73 books of the Catholic Bible: 46 in the Old Testament and 27 in the New Testament.')) + '">' + out + '</svg>';
   },
   // God's covenants, from Adam to Jesus: each one wider than the last.
+  afterdeath: 'Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).',
+  sacraments: 'Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).',
+  rosary: 'The map from your parish booklet, My Rosary Book. You can also let the app count the beads for you in Pray.',
   covenants: () => {
     const rows = [
       ['Adam', 'Husband', 'Marriage', 'Sabbath'], ['Noah', 'Father', 'Household', 'Rainbow'], ['Abram', 'Chieftain', 'Tribe', 'Circumcision'],
@@ -189,6 +194,79 @@ const FIG = {
     out += txt(306, 143, t('we ask their prayers'), { rot: -90, cls: 'sm' }) + txt(340, 143, t('they pray for us'), { rot: 90, cls: 'sm' });
     return '<svg viewBox="0 0 360 306" role="img" aria-label="' + esc(t('The communion of saints: one family of God in heaven, in purgatory and on earth, joined by prayer.')) + '">' + out + '</svg>';
   },
+  // Lesson 10: what happens after death, and at the end of time.
+  afterdeath: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const col = i => 8 + (rtl ? 2 - i : i) * 118;
+    let out = ARROW + '<rect x="110" y="8" width="140" height="40" rx="20" class="box"/>' + txt(180, 33, t('Death'), { cls: 'nm' }) +
+      '<line x1="180" y1="50" x2="180" y2="70" class="spoke" marker-end="url(#arr)"/>' +
+      '<rect x="70" y="74" width="220" height="54" rx="14" class="box"/>' + txt(180, 97, t('Particular judgment'), { cls: 'nm' }) + txt(180, 117, t('right after death'), { cls: 'sm' });
+    const ends = [['Heaven', 'for ever|with God', 'core'], ['Purgatory', 'made clean,|then heaven', 'box'], ['Hell', 'chose to be|apart from God', 'box']];
+    ends.forEach(([name, body, cls], i) => {
+      const x = col(i);
+      out += '<line x1="180" y1="130" x2="' + (x + 52) + '" y2="160" class="spoke" marker-end="url(#arr)"/>' +
+        '<rect x="' + x + '" y="164" width="104" height="80" rx="14" class="' + cls + '"' + (i === 2 ? ' style="opacity:.75"' : '') + '/>' +
+        txt(x + 52, 188, t(name), { cls: 'nm' }) + lines(x + 52, 210, body, 'sm', 15, 'middle');
+    });
+    const a = col(1) + 52, b = col(0) + 52;
+    out += '<path d="M' + a + ' 246 C' + a + ' 268 ' + b + ' 268 ' + b + ' 250" class="spoke" fill="none" marker-end="url(#arr)"/>';
+    out += '<rect x="8" y="276" width="344" height="52" rx="14" class="core"/>' + txt(180, 298, t('At the end of time: Jesus comes again,'), { cls: 'edge' }) + txt(180, 317, t('our bodies rise, and the Last Judgment'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 336" role="img" aria-label="' + esc(t('After death comes the particular judgment, then heaven, purgatory leading to heaven, or hell. At the end of time Jesus comes again, our bodies rise, and the Last Judgment takes place.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
+  // Lesson 11 handout: the seven sacraments in three groups.
+  sacraments: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const cols = [['Initiation', ['Baptism', 'Confirmation', 'Holy Eucharist'], 'new life'], ['Healing', ['Reconciliation', 'Anointing|of the Sick'], 'healing'], ['Service', ['Matrimony', 'Holy Orders'], 'mission']];
+    let out = '<rect x="60" y="8" width="240" height="48" rx="24" class="core"/>' + txt(180, 30, t('Seven sacraments'), { cls: 'nm' }) + txt(180, 48, t('signs of grace from Christ'), { cls: 'sm' });
+    cols.forEach(([name, items, gift], i) => {
+      const x = 8 + (rtl ? 2 - i : i) * 118, cx = x + 52;
+      out += '<line x1="180" y1="58" x2="' + cx + '" y2="76" class="spoke"/>' +
+        '<rect x="' + x + '" y="78" width="104" height="186" rx="14" class="box"/>' + txt(cx, 102, t(name), { cls: 'nm' }) +
+        '<line x1="' + (x + 16) + '" y1="112" x2="' + (x + 88) + '" y2="112" class="spoke" style="opacity:.5"/>';
+      let y = 136;
+      items.forEach(it => { out += '<circle cx="' + cx + '" cy="' + (y - 14) + '" r="3" class="node"/>' + lines(cx, y + 2, it, 'lbl', 16, 'middle'); y += it.includes('|') ? 50 : 36; });
+      out += txt(cx, 252, t(gift), { cls: 'sm' });
+    });
+    out += txt(180, 290, t('They cover every stage of the Christian life'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 304" role="img" aria-label="' + esc(t('The seven sacraments in three groups: initiation (Baptism, Confirmation, Eucharist), healing (Reconciliation, Anointing of the Sick) and service (Matrimony, Holy Orders).')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
+  // Lesson 12, from the parish's My Rosary Book: the beads numbered 1 to 9.
+  rosary: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const cx = rtl ? 262 : 98, cy = 128, rx = 78, ry = 108, mx = cx, my = cy + ry, side = rtl ? -1 : 1;
+    let out = '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + rx + '" ry="' + ry + '" class="spoke" fill="none" style="opacity:.45"/>';
+    // Five decades: 5 large beads and 50 small ones spaced around the loop, leaving a gap at the medal.
+    const N = 55;
+    for (let k = 0; k < N; k++) {
+      const a = Math.PI / 2 + (k + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06;
+      const x = cx + side * rx * Math.cos(a), y = cy + ry * Math.sin(a), big = k % 11 === 0;
+      out += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + (big ? 6 : 3.2) + '" class="node"' + (big ? '' : ' style="opacity:.8"') + '/>';
+    }
+    out += '<ellipse cx="' + mx + '" cy="' + my + '" rx="11" ry="14" class="core"/>';
+    // The pendant: medal, Glory Be space, three small beads, large bead, crucifix.
+    const py = [my + 26, my + 40, my + 52, my + 64, my + 80];
+    out += '<line x1="' + mx + '" y1="' + (my + 14) + '" x2="' + mx + '" y2="' + (my + 96) + '" class="spoke" style="opacity:.45"/>';
+    out += [py[1], py[2], py[3]].map(y => '<circle cx="' + mx + '" cy="' + y + '" r="3.2" class="node"/>').join('') + '<circle cx="' + mx + '" cy="' + py[4] + '" r="6" class="node"/>';
+    out += '<path d="M' + mx + ' ' + (my + 92) + 'V' + (my + 132) + 'M' + (mx - 11) + ' ' + (my + 104) + 'H' + (mx + 11) + '" class="leg" style="stroke-width:5"/>';
+    // Number tags beside the beads, as in the booklet.
+    const tag = (n, x, y) => '<circle cx="' + x + '" cy="' + y + '" r="9" class="pill"/>' + txt(x, y + 4, String(n), { cls: 'is' });
+    const a1 = Math.PI / 2 + (0 + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06, a7 = Math.PI / 2 + (10.5 + 0.5) / N * 2 * Math.PI * 0.94 + Math.PI * 0.06;
+    out += tag(1, mx + 22 * side, my + 112) + tag(9, mx - 22 * side, my + 112) + tag(2, mx + 22 * side, py[4]) + tag(3, mx + 22 * side, py[2]) + tag(4, mx - 22 * side, py[1] - 4) +
+      tag(5, mx - 30 * side, my + 16) + tag(8, mx + 30 * side, my + 16);
+    const b1 = [cx + rx * Math.cos(a1), cy + ry * Math.sin(a1)], b7 = [cx + side * rx * Math.cos(a7), cy + ry * Math.sin(a7)];
+    out += tag(6, cx + side * (rx - 22) * Math.cos((a1 + a7) / 2), cy + (ry - 22) * Math.sin((a1 + a7) / 2)) + tag(7, b7[0] - side * 18 * Math.cos(a7), b7[1] - 18 * Math.sin(a7));
+    // The key.
+    const keys = [['1', "Sign of the Cross, Apostles' Creed"], ['2', 'Our Father'], ['3', 'Three Hail Marys'], ['4', 'Glory Be (and Fatima Prayer)'], ['5', 'Announce the mystery, Our Father'], ['6', 'Ten Hail Marys'], ['7', 'Glory Be, Fatima Prayer'], ['', 'Repeat 5 to 7 for each mystery'], ['8', 'Hail, Holy Queen, closing prayer'], ['9', 'Sign of the Cross']];
+    const kx = rtl ? 176 : 184;
+    let key = '';
+    keys.forEach(([n, s2], i) => {
+      const y = 22 + i * 34;
+      key += (n ? '<circle cx="' + (rtl ? kx - 9 : kx + 9) + '" cy="' + (y - 4) + '" r="9" class="pill"/>' + txt(rtl ? kx - 9 : kx + 9, y, n, { cls: 'is' }) : '') +
+        lines(rtl ? kx - 24 : kx + 24, y, t(s2).length > 20 ? wrap(t(s2)) : t(s2), n ? 'sm' : 'edge', 14, 'start');
+    });
+    out += rtl ? '<g style="direction:rtl">' + key + '</g>' : key;
+    return '<svg viewBox="0 0 360 380" role="img" aria-label="' + esc(t('How to pray the Rosary: on the crucifix the Sign of the Cross and the Creed; an Our Father, three Hail Marys and a Glory Be; then five decades, each an Our Father, ten Hail Marys, a Glory Be and the Fatima Prayer; then the Hail, Holy Queen and the Sign of the Cross.')) + '">' + out + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -228,12 +306,12 @@ export function art(file, caption) {
 }
 
 // Turns lesson paragraphs into HTML. Plain paragraphs stay paragraphs; a few simple markers add structure:
-// "## Heading", "### Subheading", "> Quote — Author", "- List item", "[[figure:name]]" and "[[art:File.jpg|Caption]]".
+// "## Heading", "### Subheading", "> Quote — Author", "- List item", "[[figure:name]]", "[[art:File.jpg|Caption]]" and "[[link:#/page|Label]]" (a link to a page in the app).
 export function lessonHtml(paras) {
   let html = '', list = [];
   const flush = () => { if (list.length) { html += '<ul class="lesson-list">' + list.map(li => '<li>' + li + '</li>').join('') + '</ul>'; list = []; } };
   paras.forEach(p => {
-    const fig = p.match(/^\[\[figure:([\w-]+)\]\]$/), pic = p.match(/^\[\[art:([^|\]]+)\|([^\]]+)\]\]$/);
+    const fig = p.match(/^\[\[figure:([\w-]+)\]\]$/), pic = p.match(/^\[\[art:([^|\]]+)\|([^\]]+)\]\]$/), go = p.match(/^\[\[link:(#\/[\w\/-]*)\|([^\]]+)\]\]$/);
     if (p.startsWith('- ')) {
       const m = p.slice(2).match(/^([^:]{2,40}):\s(.*)$/);
       list.push(m ? '<strong>' + esc(m[1]) + ':</strong> ' + esc(m[2]) : esc(p.slice(2)));
@@ -242,6 +320,7 @@ export function lessonHtml(paras) {
     flush();
     if (fig) html += figure(fig[1]);
     else if (pic) html += art(pic[1], pic[2]);
+    else if (go) html += '<a class="card row lesson-link" href="' + go[1] + '"><span class="grow"><span class="title">' + esc(go[2]) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
     else if (p.startsWith('### ')) html += '<h3 class="lh3">' + esc(p.slice(4)) + '</h3>';
     else if (p.startsWith('## ')) html += '<h2 class="lh">' + esc(p.slice(3)) + '</h2>';
     else if (p.startsWith('> ')) {
