@@ -703,6 +703,87 @@
         "What did you think about Mary before RCIA?",
         "Do you have a favorite saint, or one you'd like to know?",
         "How is asking a saint to pray for you like asking a friend?"
+      ],
+      "quiz": [
+        {
+          "q": "Do Catholics worship Mary?",
+          "options": [
+            "Yes",
+            "No: we honour her as Mother of God; worship belongs to God alone"
+          ],
+          "a": 1,
+          "why": "Devotion to Mary \"differs essentially from the adoration\" given to God, and fosters it (Catechism 971)."
+        },
+        {
+          "q": "The Immaculate Conception means...",
+          "options": [
+            "Jesus was conceived without a human father",
+            "Mary was preserved from original sin from the first moment of her conception",
+            "Mary never died"
+          ],
+          "a": 1,
+          "why": "Defined by Pope Pius IX in 1854 (Catechism 491). It is about Mary's own conception."
+        },
+        {
+          "q": "Why is Mary called Mother of God?",
+          "options": [
+            "She existed before God",
+            "Her Son Jesus is one divine Person, God the Son",
+            "It is only a poetic title"
+          ],
+          "a": 1,
+          "why": "\"The Church confesses that Mary is truly Mother of God (Theotokos)\" (Catechism 495)."
+        },
+        {
+          "q": "The Bible's \"brothers of Jesus\" are...",
+          "options": [
+            "Mary's other sons",
+            "Close relatives, as the Hebrew word allowed",
+            "Apostles only"
+          ],
+          "a": 1,
+          "why": "James and Joseph were sons of \"the other Mary\" (Catechism 500)."
+        },
+        {
+          "q": "\"Dormition\" means...",
+          "options": [
+            "Mary's falling asleep at the end of her earthly life",
+            "A Marian prayer",
+            "A church building"
+          ],
+          "a": 0,
+          "why": "The Eastern name for August 15; in the West we call it the Assumption."
+        },
+        {
+          "q": "When Catholics \"pray to\" a saint, they are...",
+          "options": [
+            "Worshipping the saint",
+            "Asking the saint to pray for them to God",
+            "Replacing Jesus"
+          ],
+          "a": 1,
+          "why": "Like asking a friend to pray for you. Christ is the one mediator (1 Timothy 2:5)."
+        },
+        {
+          "q": "Who is the principal patron of Canada?",
+          "options": [
+            "St. Anne",
+            "St. Joseph",
+            "St. Patrick"
+          ],
+          "a": 1,
+          "why": "His feast is March 19. St. Anne is patroness of Quebec."
+        },
+        {
+          "q": "The communion of saints joins...",
+          "options": [
+            "Only the saints in heaven",
+            "The Church on earth, in purgatory and in heaven",
+            "Only living Catholics"
+          ],
+          "a": 1,
+          "why": "One family in three places, joined by prayer (Catechism 954-959)."
+        }
       ]
     },
     "sym1-10": {
