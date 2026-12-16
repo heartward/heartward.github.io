@@ -152,6 +152,18 @@ const FIG = {
     });
     return '<svg viewBox="0 0 360 ' + (8 + H * 4 - 14) + '" role="img" aria-label="' + esc(t('Sin, then the waters of Baptism, then the journey through life, then eternal life in Heaven.')) + '">' + out + '</svg>';
   },
+  // Lesson 8 handout: the three ways the unity of the Church is made manifest, all from Jesus.
+  unity: () => {
+    const cols = [['Leadership', 'the 12 Apostles|and their|successors'], ['Common|worship', 'the liturgy and|sacraments'], ['Common|beliefs', 'what Jesus|taught, for all|nations']];
+    let out = '<path d="M20 70 L180 12 L340 70 Z" class="core"/>' + txt(180, 56, t('One Church'), { cls: 'god' });
+    const rtl = document.documentElement.dir === 'rtl';
+    cols.forEach(([name, body], i) => {
+      const x = 22 + (rtl ? 2 - i : i) * 108;
+      out += '<rect x="' + x + '" y="80" width="100" height="140" rx="10" class="box"/>' + lines(x + 50, 108, name, 'nm', 18, 'middle') + lines(x + 50, 166, body, 'sm', 16, 'middle');
+    });
+    out += '<rect x="12" y="230" width="336" height="50" rx="12" class="core"/>' + txt(180, 252, t('All three come from Jesus himself,'), { cls: 'edge' }) + txt(180, 270, t('instituted through human elements'), { cls: 'edge' });
+    return '<svg viewBox="0 0 360 288" role="img" aria-label="' + esc(t('The unity of the Church is made manifest in three ways: leadership, common worship and a common set of beliefs. All three come from Jesus himself.')) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -171,6 +183,7 @@ const CAPTION = {
   bridge: 'Sin opened a gap no human could close. Jesus, God and man, bridges it with his Cross.',
   ladder: 'God had a plan to restore humanity to Him and each other through certain leaders.',
   grace: 'Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.',
+  unity: 'Leadership, worship and belief: three bonds that hold the one Church together (Catechism 815).',
   covenants: 'Each covenant widens God\'s family, from one couple to the whole world. Jesus fulfills them all.'
 };
 

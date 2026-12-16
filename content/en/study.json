@@ -599,6 +599,89 @@
         "Have you ever thought you could follow Jesus without the Church? What changed?",
         "What has helped you feel at home in your parish, or what would?",
         "Why do you think Jesus built a Church instead of leaving only a book?"
+      ],
+      "quiz": [
+        {
+          "q": "Being \"spiritual but not religious\" is, Symbolon says, like...",
+          "options": [
+            "Reading without a book",
+            "Swimming without getting into the water",
+            "Running without shoes"
+          ],
+          "a": 1,
+          "why": "Jesus never meant us to follow him alone: he is the vine and we are the branches (John 15:5)."
+        },
+        {
+          "q": "The Church's two dimensions are...",
+          "options": [
+            "Old and new",
+            "Human and divine",
+            "Rich and poor"
+          ],
+          "a": 1,
+          "why": "Visible and invisible, earthly and heavenly: like Jesus, truly man and truly God (Catechism 779)."
+        },
+        {
+          "q": "Which is NOT one of the three ways the unity of the Church is made manifest?",
+          "options": [
+            "Leadership",
+            "Common worship",
+            "One language for everyone",
+            "Common set of beliefs"
+          ],
+          "a": 2,
+          "why": "Leadership, common worship and common beliefs, all from Jesus himself (Catechism 815)."
+        },
+        {
+          "q": "The four marks of the Church are...",
+          "options": [
+            "One, holy, catholic and apostolic",
+            "Old, large, Roman and rich",
+            "Faith, hope, love and peace"
+          ],
+          "a": 0,
+          "why": "We say them in the Creed every Sunday (Catechism 811)."
+        },
+        {
+          "q": "\"Catholic\" means...",
+          "options": [
+            "Roman",
+            "Universal",
+            "Ancient"
+          ],
+          "a": 1,
+          "why": "Christ calls all people from all places into the fullness of his Church."
+        },
+        {
+          "q": "The Church is holy because...",
+          "options": [
+            "Her members never sin",
+            "Christ makes her holy and gives salvation through her",
+            "She has beautiful buildings"
+          ],
+          "a": 1,
+          "why": "Jesus sought out sinners; the Church is a hospital for sinners, made holy by Christ."
+        },
+        {
+          "q": "Papal infallibility means...",
+          "options": [
+            "The Pope never sins",
+            "The Pope is kept from error when he officially defines faith or morals",
+            "Every word the Pope says is true"
+          ],
+          "a": 1,
+          "why": "A special grace of the Holy Spirit for official definitions (Catechism 891)."
+        },
+        {
+          "q": "Who are the successors of the apostles?",
+          "options": [
+            "The bishops, in communion with the Pope",
+            "Every Christian",
+            "Theologians"
+          ],
+          "a": 0,
+          "why": "The apostolic succession is unbroken from Peter and the Twelve to this day."
+        }
       ]
     },
     "sym1-09": {

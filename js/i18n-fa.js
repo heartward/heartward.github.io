@@ -1044,5 +1044,16 @@ export const FA = {
   "Eternal life in Heaven": "حیات جاودان در بهشت",
   "Sharing the very life of God for ever.": "شریک بودن در خودِ|حیات خدا برای همیشه.",
   "Sin, then the waters of Baptism, then the journey through life, then eternal life in Heaven.": "گناه، سپس آب‌های تعمید، سپس سفر زندگی، سپس حیات جاودان در بهشت.",
-  "Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.": "نمودار کلاس شما: روح‌القدس از راه آب‌های تعمید ما را از گناه بیرون می‌کشد، در سفر زندگی همراه ما است، و ما را به خانه، به بهشت، می‌رساند."
+  "Your class chart: through the waters of Baptism the Holy Spirit lifts us out of sin, walks with us through life, and brings us home to Heaven.": "نمودار کلاس شما: روح‌القدس از راه آب‌های تعمید ما را از گناه بیرون می‌کشد، در سفر زندگی همراه ما است، و ما را به خانه، به بهشت، می‌رساند.",
+  "One Church": "یک کلیسا",
+  "Leadership": "رهبری",
+  "Common worship": "پرستش|مشترک",
+  "Common beliefs": "باورهای|مشترک",
+  "the 12 Apostles and their successors": "دوازده رسول|و|جانشینانشان",
+  "the liturgy and sacraments": "آیین عبادی و|آیین‌های مقدس",
+  "what Jesus taught, for all nations": "آنچه عیسی|آموخت، برای|همهٔ امت‌ها",
+  "All three come from Jesus himself,": "هر سه از خود عیسی می‌آیند،",
+  "instituted through human elements": "که از راه عناصر انسانی برقرار شدند",
+  "The unity of the Church is made manifest in three ways: leadership, common worship and a common set of beliefs. All three come from Jesus himself.": "وحدت کلیسا از سه راه آشکار می‌شود: رهبری، پرستش مشترک و مجموعهٔ مشترک باورها. هر سه از خود عیسی می‌آیند.",
+  "Leadership, worship and belief: three bonds that hold the one Church together (Catechism 815).": "رهبری، پرستش و ایمان: سه پیوندی که کلیسای واحد را کنار هم نگه می‌دارند (کاتکیسم ۸۱۵)."
 };

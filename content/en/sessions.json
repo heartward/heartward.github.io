@@ -727,7 +727,7 @@
       "id": "sym1-08",
       "stage": "catechumenate",
       "title": "Why do I need the Church?",
-      "summary": "Jesus founded the Church as his Body and his family. Through her he gives us his word, his sacraments and each other.",
+      "summary": "Jesus founded the Church as his Body and his family. She is human and divine, united in leadership, worship and belief, and she is one, holy, catholic and apostolic. Through her he gives us his word, his sacraments and each other.",
       "prayers": [],
       "sources": [
         {
@@ -741,31 +741,109 @@
         {
           "title": "Catechism 748-870: the Church",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "John 15:1-11, the vine and the branches",
+          "url": "https://www.biblegateway.com/passage/?search=John+15&version=NRSVCE"
+        },
+        {
+          "title": "John 17:11-23, that they may be one",
+          "url": "https://www.biblegateway.com/passage/?search=John+17&version=NRSVCE"
+        },
+        {
+          "title": "Vatican II, Lumen Gentium (the Church)",
+          "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
+        },
+        {
+          "title": "Catechism 771-779 (human and divine), 811-870 (the four marks), 888-892 (teaching office)",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 1: Knowing the Faith · Session 8",
       "lesson": [
+        "Your handout asks: Why do we need the Church? It calls her \"the Mystery of the Catholic Church\": something we can see, and something more than we can see.",
         "Many people say, \"I believe in Jesus, but I don't need the Church.\" The Catholic answer is that Jesus himself founded the Church, and that we meet him in her.",
+        "[[art:Giovanni Paolo Panini - Interior of St. Peter's, Rome.jpg|Giovanni Paolo Panini, Interior of St. Peter's, Rome (about 1750): the church built over the tomb of St. Peter, the first pope]]",
+        "## Spiritual but not religious?",
+        "Many people today say they are \"spiritual but not religious.\" What do they mean? Some believe in God or a \"higher power\" but do not go to church. Others do not want to obey rules they see as \"man-made.\"",
+        "Symbolon answers, in short: however sincere these people are, spirituality and religion are woven together. Jesus never expected us to follow a spiritual path on our own, without a community. He described the spiritual life as a vine: he is the vine and we are the branches, and he means us to be united in his Church. Through our shared beliefs, our worship, and the apostles and their successors whom he left to guide us, we come to see the mystery of the Church. Then we realize that being spiritual without being religious is about as possible as swimming without getting into the water (Symbolon, paraphrased).",
+        "> I am the vine: you the branches. He that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing. If any one abide not in me, he shall be cast forth as a branch and shall wither: and they shall gather him up and cast him into the fire: and he burneth. If you abide in me and my words abide in you, you shall ask whatever you will: and it shall be done unto you. — John 15:5-7, Douay-Rheims",
+        "## The Church is the family of God!",
+        "> God has saved a people. There is no full identity without belonging to a people. No one is saved alone, as an isolated individual, but God attracts us looking at the complex web of relationships that take place in the human community. God enters into this dynamic, this participation in the web of human relationships. — Pope Francis (interview, 2013)",
+        "God did not plan to save us one by one, each on our own. From Abraham on, he gathered a people, and in Jesus he makes us one family: God is our Father, Jesus is our brother, Mary is our mother, and the baptized are brothers and sisters.",
         "## Jesus founded the Church",
         "Jesus chose twelve apostles, put Peter at their head, and gave him the keys of the kingdom (Matthew 16:18-19). He gave them his authority to teach, to forgive sins and to celebrate the Eucharist, and he sent them to all nations (Catechism 763-766).",
+        "> And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it. And I will give to thee the keys of the kingdom of heaven. — Matthew 16:18-19, Douay-Rheims",
         "The Church was born from the pierced side of Christ on the Cross, and she was shown to the world at Pentecost (Catechism 766-767).",
+        "## The Church has two dimensions: human and divine",
+        "These two dimensions can also be called visible and invisible, or earthly and heavenly (Catechism 771).",
+        "- Human (visible, earthly): people, buildings, a pope, bishops and parishes, rules and calendars, and sinners like us. You wrote انسانی (human) beside the picture: yes, the Church is truly human.",
+        "- Divine (invisible, heavenly): Christ is her head, the Holy Spirit is her soul, and through her God gives his own life in the sacraments.",
+        "Jesus himself is truly God and truly man. His Church is like him: a human body filled with divine life. This is why we call her a mystery.",
+        "> The Church is both visible and spiritual, a hierarchical society and the Mystical Body of Christ. She is one, yet formed of two components, human and divine. That is her mystery, which only faith can accept. — Catechism 779",
+        "### The Church is like a sacrament",
+        "In class you noted: sacrament. A sacrament is a visible sign that truly gives the invisible grace it shows. The Catechism says the Church herself is \"like a sacrament\": a visible sign and instrument of our union with God and of the unity of the whole human race (Catechism 775, quoting Vatican II, Lumen Gentium 1).",
+        "You also wrote: marriage is a sacrament. St. Paul uses marriage to explain the Church: Christ loves the Church as a husband loves his wife. And Christian marriage is itself one of the seven sacraments, a living sign of that love.",
+        "> For this cause shall a man leave his father and mother: and shall cleave to his wife. And they shall be two in one flesh. This is a great sacrament: but I speak in Christ and in the church. — Ephesians 5:31-32, Douay-Rheims",
         "## Images of the Church",
         "- The Body of Christ: Christ is the head and we are the members. Each member has a part to play (1 Corinthians 12; Catechism 787-795).",
         "- The Bride of Christ: Jesus loves the Church as a husband loves his wife, and gave himself up for her (Ephesians 5:25-27; Catechism 796).",
         "- The People of God and the family of God: we become God's children together, not alone (Catechism 781-786).",
         "- The Temple of the Holy Spirit: the Spirit lives in the Church and gives her life (Catechism 797-798).",
+        "## The three ways the unity of the Church is made manifest",
+        "[[figure:unity]]",
+        "- Leadership: through the 12 Apostles and their successors, the bishops, with the Pope, the successor of St. Peter.",
+        "- Common worship: the liturgy and sacraments that Jesus himself established while he was on earth.",
+        "- Common set of beliefs: Jesus commanded his followers to teach all the nations what he taught them (Matthew 28:19-20).",
+        "All three of these ways come from Jesus himself, which he instituted through human elements: real people, real water, bread and wine, real words. The first Christians already lived all three: \"they were persevering in the doctrine of the apostles and in the communication of the breaking of bread and in prayers\" (Acts 2:42, Douay-Rheims). The Catechism names the same three bonds of unity (Catechism 815).",
         "## Four marks",
         "In the Creed we say the Church is one, holy, catholic and apostolic (Catechism 811).",
+        "### One",
+        "The importance of the unity of the Church: unity is preserved through the teaching of the apostles, the liturgy, the Eucharist, and the common belief professed in the Creed.",
         "- One: one Lord, one faith, one Baptism, gathered around the Eucharist and the successor of Peter.",
+        "> And now I am not in the world, and these are in the world, and I come to thee. Holy Father, keep them in thy name whom thou hast given me: that they may be one, as we also are. — John 17:11, Douay-Rheims",
+        "### Holy",
+        "We are the Body of Christ. Christ is the Head and we are the members. The Church is holy because Jesus gave us salvation through the Church.",
+        "Jesus always associated with sinners while he walked the earth. He sought them out. He wanted all people to experience sanctifying grace through the Church. \"They that are in health need not a physician, but they that are ill\" (Matthew 9:12, Douay-Rheims). The Church is not a museum of perfect people but a hospital for sinners.",
         "- Holy: not because her members never sin, but because Christ makes her holy and gives her every means of holiness.",
+        "### Catholic",
+        "Catholic means universal. Christ called all people from all places into the fullness of the Catholic Church.",
         "- Catholic: universal. She has the fullness of the faith and is sent to every people in every age.",
+        "### Apostolic",
+        "The succession of the apostles has been unbroken from Jesus to St. Peter and the 12 Apostles until this very day. Every bishop was ordained by bishops before him, in a chain that goes back to the apostles. Pope Leo XIV, elected in 2025, is the 267th pope.",
         "- Apostolic: built on the apostles, and still led by their successors, the bishops in communion with the pope.",
+        "## Who teaches with Christ's authority?",
+        "Your handout includes a passage from Fr. Michael Gaitley, MIC (The 'One Thing' Is Three). In our own words, his main points are:",
+        "- Jesus' command to preach the Gospel to every creature belongs first of all to the bishops, the successors of the apostles. Teaching together with the Pope, the Bishop of Rome, they have a special teaching authority from their ordination.",
+        "- Priests work with the bishops and share in that teaching authority in a lesser way. Deacons help both bishops and priests in their mission to proclaim the Gospel.",
+        "- Every Catholic can and must give witness to the Gospel. But only the hierarchy (bishops, priests and deacons) does so with Christ's own teaching authority: God gives ordained ministers a special call, mission and sacramental grace to proclaim the Gospel with power.",
+        "- This does not mean every homily will be interesting, or that clergy are always right in their judgments and conduct. They are not.",
+        "- The Pope, as successor of St. Peter, does receive a special grace of the Holy Spirit to be free from error when he makes official declarations on faith and morals. This is called infallibility. It is not a promise that the Pope never sins or never makes a mistake in other things (Catechism 891).",
+        "- The bishops in union with the Pope are to be respected as witnesses of divine and Catholic truth, and the faithful accept their teaching on faith and morals with a religious assent. Gaitley calls this a great blessing.",
+        "Here is the Vatican II text those points come from:",
+        "> Bishops, teaching in communion with the Roman Pontiff, are to be respected by all as witnesses to divine and Catholic truth. In matters of faith and morals, the bishops speak in the name of Christ and the faithful are to accept their teaching and adhere to it with a religious assent of soul. — Vatican II, Lumen Gentium 25",
+        "Why is this a blessing? Gaitley points to what happened after Martin Luther broke away from the Catholic Church in the early 1500s. Today there are many thousands of separate Protestant churches and groups (estimates vary widely, depending on how they are counted). His conclusion: when the Church's teaching authority is rejected, unity breaks down and Christians split again and again; and Christ's teaching, cut off from the authority Christ gave, becomes confused and watered down.",
+        "Jesus said to his apostles: \"He that heareth you heareth me\" (Luke 10:16, Douay-Rheims).",
         "## Why I need her",
         "The Church gives us the Scriptures, the sacraments, the teaching that keeps the faith safe, and brothers and sisters to walk with. Faith is personal, but it is never private: we believe together (Catechism 166-169).",
         "> He cannot have God for his father, who has not the Church for his mother. — St. Cyprian of Carthage"
       ],
-      "reflection": "Who in your parish has helped you on your journey so far? Thank God for them, and think of one way you could help someone else there."
+      "reflection": "Who in your parish has helped you on your journey so far? Thank God for them, and think of one way you could help someone else there. Which of the three bonds of unity (leadership, worship, beliefs) do you find easiest to accept, and which is hardest?",
+      "deeper": [
+        {
+          "title": "What infallibility is, and what it is not",
+          "text": "Infallibility means the Holy Spirit keeps the Church from teaching error when she defines a matter of faith or morals for the whole Church. It applies to the Pope when he speaks ex cathedra (\"from the chair\" of Peter) and to the bishops together with him, above all at an Ecumenical Council (Catechism 891).\n\nIt does not mean the Pope is sinless, that he cannot make mistakes in science, politics or his personal opinions, or that every word he says is infallible. Solemn papal definitions are rare: the best known are the Immaculate Conception (1854) and the Assumption of Mary (1950)."
+        },
+        {
+          "title": "Other Christians",
+          "text": "Baptized Christians in other churches are truly our brothers and sisters in Christ, though not in full communion with the Catholic Church. Many elements of holiness and truth are found outside her visible structure, and they are gifts that belong to the Church of Christ and call toward unity (Catechism 817-822). Catholics pray and work for unity, as Jesus prayed \"that they all may be one\" (John 17:21)."
+        },
+        {
+          "title": "The Church in Canada",
+          "text": "In Canada the bishops work together in the Canadian Conference of Catholic Bishops (CCCB). Each diocese is led by its own bishop, and every parish belongs to a diocese. At every Mass the priest prays by name for the Pope and for your local bishop: listen for their names in the Eucharistic Prayer. That is the unity of leadership you learned about, spoken aloud."
+        }
+      ]
     },
     {
       "id": "sym1-09",
