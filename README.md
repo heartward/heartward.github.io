@@ -1,6 +1,6 @@
-# Heartward
+# RCIA Companion
 
-A free, offline companion for people walking the journey into the Catholic faith (RCIA), and for those who come back to it. Named for the disciples on the road to Emmaus (Luke 24:32).
+A free, offline companion for people walking the journey into the Catholic faith (RCIA), and for those who come back to it.
 
 Live at **https://heartward.github.io** (GitHub Pages, deployed from `main`).
 
@@ -73,7 +73,7 @@ Fork the repo and edit `content/parish.json`:
 }
 ```
 
-`notes` adds a parish note to a session by its id. `order` (optional) lists session ids in your parish's order; sessions not listed are hidden.
+`name` shows under the app name in the top bar; a parish name the person enters under Me, My parish takes its place. `notes` adds a parish note to a session by its id. `order` (optional) lists session ids in your parish's order; sessions not listed are hidden.
 
 After changing any file, bump `CACHE` in `sw.js` (for example `heartward-v4`) so returning visitors get the update.
 

@@ -245,7 +245,7 @@ export function confession() {
 
 // ---------- Reminder (calendar file) ----------
 export function reminder() {
-  let html = back('#/pray', t('Pray')) + head(t('Reminders'), t('Daily reminder'), t('Heartward has no server, so it uses your own phone calendar to remind you. Pick a time, download the event, and open it to add it to your calendar.'));
+  let html = back('#/pray', t('Pray')) + head(t('Reminders'), t('Daily reminder'), t('RCIA Companion has no server, so it uses your own phone calendar to remind you. Pick a time, download the event, and open it to add it to your calendar.'));
   html += '<div class="card"><label class="field"><span>' + esc(t('Daily prayer time')) + '</span><input type="time" id="rtime" value="' + esc(state.settings.reminder) + '"></label>' +
     '<button class="btn block" id="daily">' + icon('bell') + esc(t('Add daily prayer reminder')) + '</button></div>' +
     '<div class="card"><h2 class="h3">' + esc(t('Sunday Mass')) + '</h2><p class="muted small">' + esc(t('A weekly reminder on Saturday evening to plan for Sunday Mass.')) + '</p>' +
@@ -257,12 +257,12 @@ export function reminder() {
       const now = new Date();
       root.querySelector('#daily').onclick = () => {
         state.settings.reminder = root.querySelector('#rtime').value || '08:00'; save();
-        download('heartward-daily-prayer.ics', ics([{ date: now, time: state.settings.reminder, rrule: 'FREQ=DAILY', title: t('Time to pray'), desc: t('A few minutes with God. Open Heartward: https://heartward.github.io'), alarm: true }]), 'text/calendar');
+        download('rcia-companion-daily-prayer.ics', ics([{ date: now, time: state.settings.reminder, rrule: 'FREQ=DAILY', title: t('Time to pray'), desc: t('A few minutes with God. Open RCIA Companion: https://heartward.github.io'), alarm: true }]), 'text/calendar');
         toast(t('Open the downloaded file to add it'));
       };
       root.querySelector('#sunday').onclick = () => {
         const sat = new Date(now.getFullYear(), now.getMonth(), now.getDate() + ((6 - now.getDay() + 7) % 7));
-        download('heartward-sunday-mass.ics', ics([{ date: sat, time: '18:00', rrule: 'FREQ=WEEKLY;BYDAY=SA', title: t('Plan for Sunday Mass'), desc: t('Check your parish Mass times and read the Sunday Gospel.'), alarm: true }]), 'text/calendar');
+        download('rcia-companion-sunday-mass.ics', ics([{ date: sat, time: '18:00', rrule: 'FREQ=WEEKLY;BYDAY=SA', title: t('Plan for Sunday Mass'), desc: t('Check your parish Mass times and read the Sunday Gospel.'), alarm: true }]), 'text/calendar');
         toast(t('Open the downloaded file to add it'));
       };
     }

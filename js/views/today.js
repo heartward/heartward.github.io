@@ -91,7 +91,7 @@ function intro(first) {
   const feat = (href, ic, title, sub) => '<a class="intro-feat" href="' + href + '"><span class="ic">' + icon(ic) + '</span><span><strong>' + esc(title) + '</strong><span>' + esc(sub) + '</span></span></a>';
   const html =
     '<section class="hero intro" aria-labelledby="intro-h">' +
-    '<div class="kicker">' + esc(t('Welcome to Heartward')) + '</div>' +
+    '<div class="kicker">' + esc(t('Welcome to RCIA Companion')) + '</div>' +
     '<h1 id="intro-h">' + esc(t('Your companion on the road to the Catholic faith')) + '</h1>' +
     '<p>' + esc(t('Made for RCIA. Follow each class, learn the prayers by heart, and watch your path light up on the way to Easter.')) + '</p>' +
     road(progress()) +

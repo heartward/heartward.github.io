@@ -184,7 +184,7 @@ export function library(filter = 'all', q = '') {
   // In Persian the English title is searchable too, so a title heard in class can be found either way.
   const en = state.settings.lang === 'fa' ? data.bibleEn : null;
   const enTitle = s => { if (!en) return ''; const p = en.plans[s.plan]; const d = p && p.days ? p.days.find(x => x.id === s.id) : null; return d ? d.title + ' ' + d.ref + ' ' + d.intro : ''; };
-  let html = back('#/bible', t('Bible study')) + head(t('Bible study'), t('All Bible studies'), t('Every study in Heartward. Search by title or passage, or show only one series, such as the RCIA studies.')) +
+  let html = back('#/bible', t('Bible study')) + head(t('Bible study'), t('All Bible studies'), t('Every study in RCIA Companion. Search by title or passage, or show only one series, such as the RCIA studies.')) +
     '<div class="search-wrap">' + icon('search') + '<input type="search" id="bq" enterkeyhint="search" autocomplete="off" value="' + esc(q) + '" placeholder="' + esc(t('Search by title or passage')) + '" aria-label="' + esc(t('Search studies')) + '"></div>' +
     '<div class="chips study-filter" role="group" aria-label="' + esc(t('Show')) + '">' +
     [['all', t('All')]].concat(ids.map(id => [id, B().plans[id].short || B().plans[id].title])).map(([id, name]) =>

@@ -73,7 +73,7 @@ function results(q) {
 }
 
 export function view(q = '') {
-  const html = head('', t('Search Heartward'), '') +
+  const html = head('', t('Search RCIA Companion'), '') +
     '<div class="search-wrap">' + icon('search') + '<input type="search" id="s" enterkeyhint="search" autocomplete="off" value="' + esc(q) + '" placeholder="' + esc(t('Search sessions, prayers, questions, words and saints')) + '" aria-label="' + esc(t('Search')) + '"></div>' +
     '<div id="sr" aria-live="polite">' + (q ? results(q) : '') + '</div>';
   return {

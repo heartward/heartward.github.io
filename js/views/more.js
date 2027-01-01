@@ -82,7 +82,7 @@ export function examen() {
   let html = back('#/pray', t('Pray')) + head(t('Pray'), t('Evening Examen'), E.intro) +
     '<div class="listen-row">' + listenButton('exl', t('Guide me (with pauses)')) + '</div>' +
     '<ol class="road lectio">' + E.steps.map((s, i) => '<li><div class="stop"><span class="node">' + (i + 1) + '</span><span class="info"><span class="title">' + esc(s.name) + '</span><span class="sub" style="color:var(--text)">' + esc(s.text) + '</span></span></div></li>').join('') + '</ol>' +
-    '<p class="small muted">' + esc(t('With "Guide me", Heartward reads each step aloud and then waits quietly for about half a minute.')) + '</p>';
+    '<p class="small muted">' + esc(t('With "Guide me", RCIA Companion reads each step aloud and then waits quietly for about half a minute.')) + '</p>';
   return {
     html, title: t('Evening Examen'),
     bind(root) {

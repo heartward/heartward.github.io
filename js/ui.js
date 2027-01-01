@@ -72,7 +72,7 @@ export function download(name, text, type) {
 export function ics(events) {
   const z = n => String(n).padStart(2, '0');
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Heartward//EN', 'CALSCALE:GREGORIAN'];
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RCIA Companion//EN', 'CALSCALE:GREGORIAN'];
   events.forEach((e, i) => {
     const d = e.date;
     const dt = d.getFullYear() + z(d.getMonth() + 1) + z(d.getDate());

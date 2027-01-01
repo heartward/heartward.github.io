@@ -34,7 +34,7 @@ export function view() {
     '</ul><div class="section-title"><h2>' + esc(t('App')) + '</h2></div><ul class="list card tight">' +
     row('#/settings', 'gear', t('Settings and backup'), t('Text size, theme, voice speed')) +
     row('#/share', 'share', t('Share with your class'), t('A welcome page, link and QR code')) +
-    '</ul><p class="notice">' + esc(t('Heartward is a free companion and does not replace your parish program. Lessons are drafts meant to be reviewed by a catechist or priest. Your data stays only on this device.')) + '</p>';
+    '</ul><p class="notice">' + esc(t('RCIA Companion is free and does not replace your parish program. Lessons are drafts meant to be reviewed by a catechist or priest. Your data stays only on this device.')) + '</p>';
   return { html, title: t('Me') };
 }
 function stat(n, label) { return '<div class="tile" style="min-height:0;gap:2px"><span style="font-family:var(--serif);font-size:1.5rem;font-weight:600">' + esc(n) + '</span><span class="ts">' + esc(label) + '</span></div>'; }
@@ -79,7 +79,7 @@ export function habits() {
 
 const DATE_FIELDS = [['baptism', 'Baptism'], ['reception', 'Reception into the Church'], ['confirmation', 'Confirmation'], ['communion', 'First Communion']];
 export function dates() {
-  let html = back('#/me', t('Me')) + head(t('Me'), t('My dates'), t('Remember the days God worked in your life. Heartward will celebrate them with you on the Today page each year.'));
+  let html = back('#/me', t('Me')) + head(t('Me'), t('My dates'), t('Remember the days God worked in your life. RCIA Companion will celebrate them with you on the Today page each year.'));
   html += '<div class="card">' + DATE_FIELDS.map(([k, label]) => '<label class="field"><span>' + esc(t(label)) + '</span><input type="date" data-d="' + k + '" value="' + esc(state.dates[k] || '') + '"></label>').join('') +
     '<p class="small muted" style="margin:0">' + esc(t('Fill in the ones that apply to you, including planned dates.')) + '</p></div>' +
     '<button class="btn ghost block" id="ics">' + icon('calendar') + esc(t('Add anniversaries to my calendar')) + '</button>';
@@ -92,7 +92,7 @@ export function dates() {
         const s = mySaint();
         if (s) { const [m, d] = s.feast.split('-').map(Number); ev.push({ date: new Date(new Date().getFullYear(), m - 1, d), rrule: 'FREQ=YEARLY', title: t('Feast of') + ' ' + s.name }); }
         if (!ev.length) { toast(t('Add a date first')); return; }
-        download('heartward-anniversaries.ics', ics(ev), 'text/calendar'); toast(t('Open the downloaded file to add it'));
+        download('rcia-companion-anniversaries.ics', ics(ev), 'text/calendar'); toast(t('Open the downloaded file to add it'));
       };
     }
   };
@@ -145,7 +145,7 @@ export function parish() {
     '<label class="field"><span>' + esc(t('When classes meet')) + '</span><input type="text" name="meets" value="' + esc(state.parish.meets) + '" placeholder="' + esc(t('e.g. Tuesdays at 7 pm')) + '"></label>' +
     '<label class="field"><span>' + esc(t('Program')) + '</span><input type="text" value="' + esc(P.program || 'Symbolon') + '" disabled></label>' +
     '<button class="btn block" type="submit">' + esc(t('Save')) + '</button></form>' +
-    '<p class="small muted">' + esc(t('Parish leaders: Heartward can be set up for your whole group by editing one file (content/parish.json) with your parish name, contacts, session order and notes for each session.')) + '</p>';
+    '<p class="small muted">' + esc(t('Parish leaders: RCIA Companion can be set up for your whole group by editing one file (content/parish.json) with your parish name, contacts, session order and notes for each session.')) + '</p>';
   return {
     html, title: t('My parish'),
     bind(root) { root.querySelector('#pf').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); state.parish = { name: String(f.get('name') || '').trim(), meets: String(f.get('meets') || '').trim() }; save(); toast(t('Saved')); location.hash = '#/me'; }; }
@@ -167,7 +167,7 @@ export function settings() {
     '<p class="small muted" style="margin:10px 0 0">' + esc(t('Persian shows the whole app right to left. Each prayer can also be shown in English, to pray along at Mass.')) + '</p>' + '</div>' +
     '<div class="section-title"><h2>' + esc(t('Backup')) + '</h2></div><div class="card"><p class="small muted">' + esc(t('Your progress, journal and dates are saved only on this device. Save a backup file before changing phones or clearing your browser.')) + '</p>' +
     '<div class="btn-row" style="margin:0"><button class="btn soft" id="bk">' + icon('download') + esc(t('Save backup')) + '</button><button class="btn ghost" id="rs">' + icon('upload') + esc(t('Restore')) + '</button><input type="file" id="rf" accept="application/json,.json"></div></div>' +
-    '<div class="section-title"><h2>' + esc(t('About')) + '</h2></div><div class="card flat small muted"><p>' + esc(t('Heartward is free, has no ads and no accounts, and works offline. Named for the disciples on the road to Emmaus, whose hearts burned within them as they walked with Jesus (Luke 24:32).')) + '</p><p>' + esc(t('Content is a draft for review by a catechist or priest. Always follow what your parish teaches.')) + '</p>' +
+    '<div class="section-title"><h2>' + esc(t('About')) + '</h2></div><div class="card flat small muted"><p>' + esc(t('RCIA Companion is free, has no ads and no accounts, and works offline.')) + '</p><p>' + esc(t('Content is a draft for review by a catechist or priest. Always follow what your parish teaches.')) + '</p>' +
       '<p style="margin:0">' + esc(t('Version')) + ' <span id="appver">…</span> · <button class="linkish" id="appupd">' + esc(t('Check for updates')) + '</button></p></div>';
   return {
     html, title: t('Settings'),
@@ -180,7 +180,7 @@ export function settings() {
         upd.disabled = true; toast(t('Checking…'));
         navigator.serviceWorker.getRegistration().then(r => r ? r.update().then(() => r) : null).then(r => {
           upd.disabled = false;
-          if (r && (r.installing || r.waiting)) toast(t('A new version is downloading. Heartward will restart in a moment.'));
+          if (r && (r.installing || r.waiting)) toast(t('A new version is downloading. RCIA Companion will restart in a moment.'));
           else toast(t('You have the latest version.'));
         }).catch(() => { upd.disabled = false; toast(t('Could not check. Are you online?')); });
       };
@@ -193,20 +193,21 @@ export function settings() {
       });
       const vt = root.querySelector('#vtest');
       if (vt) vt.onclick = () => speak([t('Our Father, who art in heaven, hallowed be thy name.')]);
-      root.querySelector('#bk').onclick = () => download('heartward-backup-' + localISO(new Date()) + '.json', JSON.stringify({ app: 'heartward', version: 2, state }, null, 2), 'application/json');
+      // app stays 'heartward', the former name, so backups saved before the rename still restore.
+      root.querySelector('#bk').onclick = () => download('rcia-companion-backup-' + localISO(new Date()) + '.json', JSON.stringify({ app: 'heartward', version: 2, state }, null, 2), 'application/json');
       const rf = root.querySelector('#rf');
       root.querySelector('#rs').onclick = () => rf.click();
       rf.onchange = () => {
         const f = rf.files && rf.files[0]; if (!f) return;
         f.text().then(txt => { const o = JSON.parse(txt); if (!o || o.app !== 'heartward' || !o.state) throw 0; replaceState(o.state); applySettings(); toast(t('Backup restored')); rerender(); })
-          .catch(() => toast(t('That file is not a Heartward backup')));
+          .catch(() => toast(t('That file is not an RCIA Companion backup')));
       };
     }
   };
 }
 
 export function share() {
-  const html = back('#/me', t('Me')) + head(t('Share'), t('Share with your class'), t('Heartward is free for anyone. Your sponsor or classmates can scan this code with their phone camera, or you can send them the link. It opens a short welcome page.')) +
+  const html = back('#/me', t('Me')) + head(t('Share'), t('Share with your class'), t('RCIA Companion is free for anyone. Your sponsor or classmates can scan this code with their phone camera, or you can send them the link. It opens a short welcome page.')) +
     '<div class="qr" id="qr" role="img" aria-label="' + esc(t('QR code for')) + ' ' + WELCOME_URL + '"></div>' +
     '<p class="center" style="font-weight:600">' + APP_URL.replace('https://', '').replace(/\/$/, '') + '</p>' +
     '<div class="btn-row"><button class="btn block" id="sh">' + icon('share') + esc(t('Share link')) + '</button><button class="btn ghost block" id="cp">' + icon('link') + esc(t('Copy link')) + '</button></div>' +
@@ -220,7 +221,7 @@ export function share() {
         root.querySelector('#qr').innerHTML = qr.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
       } catch (e) { root.querySelector('#qr').textContent = WELCOME_URL; }
       root.querySelector('#sh').onclick = () => {
-        if (navigator.share) navigator.share({ title: 'Heartward', text: t('A free companion for RCIA: lessons, prayers and the Rosary on your phone.'), url: WELCOME_URL }).catch(() => {});
+        if (navigator.share) navigator.share({ title: 'RCIA Companion', text: t('A free companion for RCIA: lessons, prayers and the Rosary on your phone.'), url: WELCOME_URL }).catch(() => {});
         else root.querySelector('#cp').click();
       };
       root.querySelector('#cp').onclick = () => {
@@ -236,7 +237,7 @@ export function welcome() {
   const feat = (ic, title, sub) => '<li><div class="row"><span class="lead">' + icon(ic) + '</span><span class="grow"><span class="title">' + esc(title) + '</span><span class="sub">' + esc(sub) + '</span></span></div></li>';
   const html =
     '<section class="welcome-hero"><img src="icon.svg" alt="" width="64" height="64"><div class="kicker">' + esc(pname ? t('For') + ' ' + pname : t('Welcome')) + '</div>' +
-    '<h1>' + esc(t('Welcome to Heartward')) + '</h1>' +
+    '<h1>' + esc(t('Welcome to RCIA Companion')) + '</h1>' +
     '<p>' + esc(t('A free companion for anyone walking toward the Catholic faith in RCIA, for sponsors walking beside them, and for Catholics coming home.')) + '</p>' +
     '<blockquote>' + esc(t('"Were not our hearts burning within us while he spoke to us on the way?"')) + '<cite>' + esc(t('Luke 24:32')) + '</cite></blockquote></section>' +
     '<div class="section-title"><h2>' + esc(t('What is inside')) + '</h2></div><ul class="list card tight">' +
@@ -250,6 +251,6 @@ export function welcome() {
     '<li><strong>iPhone:</strong> ' + esc(t('open this page in Safari, tap the Share button, then "Add to Home Screen."')) + '</li>' +
     '<li><strong>Android:</strong> ' + esc(t('open it in Chrome, tap the ⋮ menu, then "Add to Home screen" or "Install app."')) + '</li></ol>' +
     '<div class="btn-row" style="margin-top:20px"><a class="btn block" href="#/journey">' + icon('road') + esc(t('Start the journey')) + '</a><a class="btn ghost block" href="#/pray">' + icon('candle') + esc(t('Explore prayers')) + '</a></div>' +
-    '<p class="small muted center" style="margin-top:18px">' + esc(t('Heartward does not replace your parish program. Always follow what your catechist and priest teach.')) + '</p>';
+    '<p class="small muted center" style="margin-top:18px">' + esc(t('RCIA Companion does not replace your parish program. Always follow what your catechist and priest teach.')) + '</p>';
   return { html, title: t('Welcome') };
 }

@@ -116,7 +116,7 @@ export function saint(id) {
     '<header class="page-head"><div class="kicker">' + esc(t('Feast day')) + ': ' + esc(feastLabel(s)) + '</div><h1>' + esc(s.name) + '</h1><p class="muted">' + esc(s.years) + ' · ' + esc(t('Patron of')) + ' ' + esc(s.patron) + '</p></header>' +
     '<div class="reading"><p>' + esc(s.story) + '</p></div>' +
     '<div class="btn-row"><button class="btn block ' + (mine ? 'ok' : '') + '" id="pick">' + (mine ? icon('check') + esc(t('My patron saint')) : icon('star') + esc(t('Choose as my patron'))) + '</button></div>' +
-    '<p class="small muted">' + esc(t('On your saint\'s feast day, Heartward will remind you on the Today page.')) + '</p>';
+    '<p class="small muted">' + esc(t('On your saint\'s feast day, RCIA Companion will remind you on the Today page.')) + '</p>';
   return {
     html, title: s.name,
     bind(root) {

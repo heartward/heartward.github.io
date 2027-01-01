@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Heartward</title>
+  <title>RCIA Companion</title>
   <meta name="description" content="A free companion for people walking the journey into the Catholic faith: sessions, prayers, guides and answers, all on your phone.">
   <meta name="theme-color" content="#f7f1e6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16181f" media="(prefers-color-scheme: dark)">
@@ -15,9 +15,9 @@
 <body>
   <a class="skip" href="#view">Skip to content</a>
   <header class="topbar">
-    <a href="#/" class="brand" aria-label="Heartward home">
+    <a href="#/" class="brand" aria-label="RCIA Companion home">
       <img src="icon.svg" alt="" width="28" height="28">
-      <span class="brand-text"><span>Heartward</span><small>Your RCIA companion</small></span>
+      <span class="brand-text"><span>RCIA Companion</span><small hidden></small></span>
     </a>
     <a id="search-btn" class="icon-btn" href="#/search" aria-label="Search"></a>
   </header>
@@ -33,7 +33,7 @@
     setTimeout(function () {
       var v = document.getElementById('view');
       if (!v || !v.querySelector('.loading')) return;
-      v.innerHTML = '<div class="empty"><h2>Still loading</h2><p>Heartward may have saved an old copy. Tap below to get the newest version. Your progress and journal are kept.</p><button class="btn" id="fixload">Reload Heartward</button></div>';
+      v.innerHTML = '<div class="empty"><h2>Still loading</h2><p>RCIA Companion may have saved an old copy. Tap below to get the newest version. Your progress and journal are kept.</p><button class="btn" id="fixload">Reload RCIA Companion</button></div>';
       document.getElementById('fixload').onclick = function () {
         var jobs = [];
         if (window.caches) jobs.push(caches.keys().then(function (k) { return Promise.all(k.filter(function (n) { return n !== 'heartward-art'; }).map(function (n) { return caches.delete(n); })); }));
