@@ -23,6 +23,35 @@ export function riteDates(now = new Date()) {
 }
 export function daysToVigil(now = new Date()) { return Math.round((riteDates(now).vigil - day(now)) / 864e5); }
 
+// The student's track and the getting-ready items that apply to it. Before a track is chosen only the shared items count.
+export const riteTrack = () => state.rites.track === 'catechumen' || state.rites.track === 'candidate' ? state.rites.track : '';
+export function readyItems() {
+  const tr = riteTrack();
+  return data.extras.rites.checklist.items.filter(i => tr ? i.tracks.includes(tr) : i.tracks.length > 1);
+}
+// The next rite with a fixed date (Election, the three Scrutinies, the Vigil), and how many items are still open before it.
+export function readyLeft(now = new Date()) {
+  const R = riteDates(now), d0 = day(now), tr = riteTrack(), W = data.extras.rites.steps;
+  const title = id => W.find(x => x.id === id).title;
+  const election = tr === 'candidate' ? W.find(x => x.id === 'election').walk.candidate.name : title('election');
+  // Candidates do not go through the Scrutinies, so their next rite after the Call is the Vigil.
+  const rites = [{ date: R.lent1, name: election }]
+    .concat(tr === 'candidate' ? [] : R.scrutinies.map((d, i) => ({ date: d, name: [t('First'), t('Second'), t('Third')][i] + ' ' + t('Scrutiny') })))
+    .concat([{ date: R.vigil, name: title('vigil') }]);
+  const next = rites.find(r => r.date >= d0);
+  const left = readyItems().filter(i => !(state.rites.todo || {})[i.id]).length;
+  return next ? { next, left } : null;
+}
+
+function walkHtml(st, tr) {
+  const w = st.walk && st.walk[tr];
+  if (!w) return '';
+  return '<div class="walk"><h3 class="h4">' + esc(t('What happens')) + '</h3><ol class="steps">' + w.order.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>' +
+    '<h3 class="h4">' + esc(t('What is said')) + '</h3><ul class="say">' + w.say.map(x => '<li><strong>' + esc(x.who) + ':</strong> ' + esc(x.words) + '</li>').join('') + '</ul>' +
+    '<h3 class="h4">' + esc(t('Where you stand')) + '</h3><p>' + esc(w.stand) + '</p>' +
+    '<h3 class="h4">' + esc(t('What to bring or wear')) + '</h3><p>' + esc(w.bring) + '</p></div>';
+}
+
 function stepDates(st, R) {
   switch (st.when) {
     case 'parish': { const v = state.rites.acceptance; return v ? { start: parseISO(v), end: parseISO(v), label: fmtDate(parseISO(v)) } : { label: t('Date set by your parish') }; }
@@ -42,13 +71,21 @@ export function rites() {
   html += '<section class="card countdown"><div class="cd-num">' + (n > 0 ? n : n === 0 ? '🕯' : '✓') + '</div><div><div class="eyebrow">' + esc(t('Easter Vigil')) + ' ' + R.year + '</div>' +
     '<strong>' + esc(n > 1 ? n + ' ' + t('days to go') : n === 1 ? t('Tomorrow night') : n === 0 ? t('Tonight!') : t('Christ is risen! You are in the fifty days of Easter.')) + '</strong>' +
     '<div class="small muted">' + esc(fmtDate(R.vigil)) + '</div></div></section>';
+  const tr = riteTrack(), C = X.checklist;
+  html += '<div class="seg-control" role="group" aria-label="' + esc(t('My track')) + '" style="margin:14px 0">' + Object.keys(X.tracks).map(k =>
+    '<button type="button" data-track="' + k + '" aria-pressed="' + (tr === k) + '">' + esc(X.tracks[k].label) + '<span class="small muted" style="display:block;font-weight:400">' + esc(X.tracks[k].sub) + '</span></button>').join('') + '</div>';
+  const items = readyItems(), todo = state.rites.todo || {}, open = items.filter(i => !todo[i.id]).length;
+  html += '<section class="card"><h2 class="h3">' + esc(C.title) + ' <span class="tag gold">' + (items.length - open) + ' / ' + items.length + '</span></h2>' +
+    items.map(i => '<label class="check"><input type="checkbox" data-todo="' + i.id + '"' + (todo[i.id] ? ' checked' : '') + '> <span class="grow">' + esc(i.text) + '</span>' +
+      (i.link ? '<a class="icon-btn" href="' + i.link + '" aria-label="' + esc(i.text) + '">' + icon('chevron') + '</a>' : '') + '</label>').join('') + '</section>';
   html += '<ol class="rites">';
   X.steps.forEach(st => {
     const D = stepDates(st, R);
     const status = !D.start ? '' : d0 > D.end ? 'past' : d0 >= D.start ? 'now' : 'soon';
     html += '<li class="rite ' + status + '"><span class="node">' + (status === 'past' ? icon('check') : icon(st.id === 'vigil' ? 'candle' : 'dove')) + '</span><div class="card">' +
       '<div class="eyebrow">' + esc(D.label) + (status === 'now' ? ' · <span class="tag gold">' + esc(t('Now')) + '</span>' : '') + '</div>' +
-      '<h2 class="h3">' + esc(st.title) + '</h2><p>' + esc(st.about) + '</p><p class="small muted" style="margin:0">' + esc(st.tip) + '</p>' +
+      '<h2 class="h3">' + esc(tr && st.walk && st.walk[tr].name || st.title) + '</h2><p>' + esc(tr && st.walk && st.walk[tr].about || st.about) + '</p><p class="small muted" style="margin:0">' + esc(st.tip) + '</p>' +
+      (tr && st.walk ? acc(t('Step by step'), walkHtml(st, tr)) : '') +
       (st.when === 'parish' ? '<label class="field" style="margin:12px 0 0"><span>' + esc(t('My date (if you know it)')) + '</span><input type="date" id="acc-date" value="' + esc(state.rites.acceptance || '') + '"></label>' : '') +
       '</div></li>';
   });
@@ -57,6 +94,12 @@ export function rites() {
   return {
     html, title: t('Steps along the way'),
     bind(root) {
+      root.querySelectorAll('[data-track]').forEach(b => b.onclick = () => { state.rites.track = b.dataset.track; save(); rerender(); });
+      root.querySelectorAll('[data-todo]').forEach(c => c.onchange = () => {
+        state.rites.todo = state.rites.todo || {};
+        if (c.checked) state.rites.todo[c.dataset.todo] = true; else delete state.rites.todo[c.dataset.todo];
+        save(); rerender();
+      });
       const a = root.querySelector('#acc-date');
       if (a) a.onchange = () => { state.rites.acceptance = a.value; save(); toast(t('Saved')); rerender(); };
       root.querySelector('#rics').onclick = () => {

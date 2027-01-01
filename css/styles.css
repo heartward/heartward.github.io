@@ -802,3 +802,10 @@ details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
 [dir="rtl"] details.ex-more > summary svg.i { transform: scaleX(-1); }
 [dir="rtl"] details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
 #wl button.row { width: 100%; background: none; border: 0; font: inherit; color: inherit; text-align: start; cursor: pointer; }
+
+/* Rite walkthroughs */
+.walk h3 { margin: 16px 0 6px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-ink); }
+.walk ol.steps { padding: 0 0 0 20px; }
+.walk ul.say { margin: 0; padding: 0; list-style: none; }
+.walk ul.say li { margin: 6px 0; padding-inline-start: 12px; border-inline-start: 3px solid var(--accent-soft); }
+.walk p { margin: 0; }
