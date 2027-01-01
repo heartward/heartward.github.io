@@ -103,7 +103,7 @@
               }
             ],
             "stand": "You stand in front of the assembly, facing the priest, with your sponsor beside you and a hand on your shoulder. Kneel or bow only if your parish does.",
-            "bring": "Dress as for Sunday Mass. Read that Sunday's Gospel beforehand. Your sponsor comes with you and needs to be there for all three Scrutinies."
+            "bring": "Dress as for Sunday Mass. Your sponsor comes with you and needs to be there for all three Scrutinies."
           },
           "candidate": {
             "order": [
@@ -142,7 +142,7 @@
               "You and the other elect come forward with your sponsors after the readings.",
               "The priest addresses the elect and then the Creed is said or sung. You listen carefully, with your sponsor beside you. The priest then prays over you.",
               "The Lord's Prayer is presented through the Gospel reading itself, Matthew 6:9-13. You listen, and the priest prays over you.",
-              "You are asked to learn both by heart. You will say the Creed at the Easter Vigil."
+              "You are asked to learn both by heart."
             ],
             "say": [
               {
@@ -297,8 +297,8 @@
         "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
       },
       {
-        "title": "Rite of Christian Initiation of Adults: the ritual text and the USCCB's guide",
-        "url": "https://www.usccb.org/beliefs-and-teachings/who-we-teach/rite-of-christian-initiation-of-adults"
+        "title": "USCCB: Christian Initiation of Adults",
+        "url": "https://www.usccb.org/beliefs-and-teachings/who-we-teach/christian-initiation-of-adults"
       }
     ],
     "tracks": {
