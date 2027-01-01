@@ -17,12 +17,11 @@
         "tip": "Your parish often has a short Rite of Sending at Mass that morning, before you go to the cathedral.",
         "walk": {
           "catechumen": {
-            "name": "Rite of Election",
             "order": [
               "Your parish may first hold a short Rite of Sending at Mass. The community prays for you and your sponsor, and you are sent to the bishop.",
               "At the cathedral you come in with your sponsor and sit with the other catechumens from your parish. The bishop greets everyone and the Liturgy of the Word is read.",
               "After the homily, each parish is called. Your sponsor and your catechist are asked to speak for you: have you listened to God's word, begun to walk in his presence, and shared in prayer with the community.",
-              "The bishop turns to you and asks whether you wish to enter fully into the life of the Church through Baptism, Confirmation and the Eucharist.",
+              "The bishop turns to you and asks whether you wish to enter fully into the life of the Church through Baptism, Confirmation and the Eucharist. The catechumens answer together.",
               "You give your name and write or sign it in the Book of the Elect, or it is written for you. Your sponsor stands beside you, with a hand on your shoulder.",
               "The bishop tells you that you are chosen and will be initiated at the Easter Vigil. From now on you are called one of the elect.",
               "The community prays for you. The elect are then sent out with a blessing, usually before the Eucharist is prepared."
@@ -33,8 +32,8 @@
                 "words": "They have. (answering the bishop's questions about you)"
               },
               {
-                "who": "You",
-                "words": "I do. (when the bishop asks if you wish to be initiated)"
+                "who": "You and the other catechumens",
+                "words": "We do. (when the bishop asks if you wish to be initiated)"
               },
               {
                 "who": "You",
@@ -52,9 +51,9 @@
             "name": "Call to Continuing Conversion",
             "order": [
               "You come in with your sponsor and sit with the other baptized candidates from your parish, often with the catechumens.",
-              "After the homily the bishop or priest calls the candidates forward together. Your sponsor is asked whether you have listened to God's word and grown in prayer and in the life of the community.",
-              "The bishop asks whether you wish to go on being prepared to be received into full communion. You answer for yourself.",
-              "You are welcomed as a baptized Christian who is on the way, and the community prays over you and your sponsor. You do not sign the Book of the Elect, and you are not called one of the elect.",
+              "After the homily the bishop or priest calls the candidates forward together. Your sponsor and your catechist are asked whether you have listened to God's word and grown in prayer and in the life of the community.",
+              "The bishop recognizes before everyone that you have come to know God's call and are preparing to be received into full communion.",
+              "The community prays over you and your sponsor. You do not sign the Book of the Elect, and you are not called one of the elect.",
               "The candidates and elect are sent out with a blessing when the Eucharist begins, as your parish directs."
             ],
             "say": [
@@ -64,15 +63,12 @@
               },
               {
                 "who": "You",
-                "words": "I do. (when the bishop asks if you wish to be received)"
-              },
-              {
-                "who": "Everyone",
-                "words": "Thanks be to God."
+                "words": "Thanks be to God. (after the bishop's words of recognition)"
               }
             ],
             "stand": "You stand with your sponsor beside the catechumens, in the group your parish shows you.",
-            "bring": "Dress as for Sunday Mass and arrive early. Bring your sponsor and your baptismal certificate if your parish has not got a copy yet, and any form they asked you to return."
+            "bring": "Dress as for Sunday Mass and arrive early. Bring your sponsor and your baptismal certificate if your parish has not got a copy yet, and any form they asked you to return.",
+            "about": "On the first Sunday of Lent the bishop, usually at the cathedral, calls baptized candidates together with the catechumens. Your sponsor and your catechist speak for you, and you are welcomed as a baptized Christian who is preparing to be received into full communion. You are not enrolled in the Book of the Elect."
           }
         }
       },
@@ -84,9 +80,8 @@
         "tip": "Before each one, read that Sunday's Gospel and ask: what do I want Jesus to heal in me?",
         "walk": {
           "catechumen": {
-            "name": "The Scrutinies",
             "order": [
-              "The Scrutiny takes place at Sunday Mass after the Gospel and the homily. The Gospels are the woman at the well, the man born blind, and the raising of Lazarus.",
+              "The Scrutiny takes place at Sunday Mass after the Gospel and the homily.",
               "The priest invites the elect and their sponsors to come forward and stand together in front of the assembly.",
               "You bow your head or kneel, and everyone prays in silence for you.",
               "Your sponsor puts a hand on your shoulder. The community prays intercessions for the elect and the priest says one prayer of healing over you.",
@@ -111,7 +106,6 @@
             "bring": "Dress as for Sunday Mass. Read that Sunday's Gospel beforehand. Your sponsor comes with you and needs to be there for all three Scrutinies."
           },
           "candidate": {
-            "name": "The Scrutinies",
             "order": [
               "The Scrutinies are prayers for the unbaptized elect. As a baptized candidate, you do not go through them yourself.",
               "You are at the same Sunday Mass. You stay in your seat with the assembly while the elect and their sponsors come forward.",
@@ -130,7 +124,8 @@
               }
             ],
             "stand": "You stay with the assembly in your seat. You may sit with your sponsor, and stand, sit and kneel with everyone else.",
-            "bring": "Dress as for Sunday Mass. Bring your sponsor. If your parish holds a penitential rite, ask your priest what to prepare."
+            "bring": "Dress as for Sunday Mass. Bring your sponsor. If your parish holds a penitential rite, ask your priest what to prepare.",
+            "about": "The Scrutinies are prayers for the unbaptized elect on the third, fourth and fifth Sundays of Lent. As a baptized candidate you do not go through them, but you are at the same Mass and pray for the elect."
           }
         }
       },
@@ -142,12 +137,11 @@
         "tip": "Practice both in the Pray tab with Listen and Say it after me.",
         "walk": {
           "catechumen": {
-            "name": "The Creed and the Lord's Prayer",
             "order": [
               "The Presentation of the Creed is usually in the third week of Lent, at a weekday Mass or a gathering with the parish, and the Presentation of the Lord's Prayer in the fifth week. Your parish sets the day.",
               "You and the other elect come forward with your sponsors after the readings.",
               "The priest addresses the elect and then the Creed is said or sung. You listen carefully, with your sponsor beside you. The priest then prays over you.",
-              "For the Lord's Prayer, the priest introduces it after the Gospel, and then the prayer is said. You listen and pray in your heart.",
+              "The Lord's Prayer is presented through the Gospel reading itself, Matthew 6:9-13. You listen, and the priest prays over you.",
               "You are asked to learn both by heart. You will say the Creed at the Easter Vigil."
             ],
             "say": [
@@ -157,14 +151,13 @@
               },
               {
                 "who": "Everyone",
-                "words": "The Creed or the Lord's Prayer, said together by the assembly"
+                "words": "The Creed, said together by the assembly"
               }
             ],
             "stand": "You stand in front with your sponsor beside you, facing the priest.",
-            "bring": "Dress as for Mass. Practice in the Pray tab with Listen and Say it after me."
+            "bring": "Dress as for Mass."
           },
           "candidate": {
-            "name": "The Creed and the Lord's Prayer",
             "order": [
               "The Presentations are rites for the unbaptized elect. As a baptized candidate, you do not have a separate rite.",
               "Many parishes invite candidates to come along, and the Creed and the Lord's Prayer are part of the Mass every Sunday.",
@@ -178,7 +171,8 @@
               }
             ],
             "stand": "Wherever your parish places you. Usually in your seat with your sponsor.",
-            "bring": "Dress as for Mass. Practice both prayers in the Pray tab with Listen and Say it after me."
+            "bring": "Dress as for Mass.",
+            "about": "During Lent the Church hands the Creed and the Lord's Prayer to the unbaptized elect. As a baptized candidate you do not have these rites, and you already know both prayers from Mass."
           }
         }
       },
@@ -190,7 +184,6 @@
         "tip": "It is a long Mass, often two to three hours. Eat beforehand, arrive early, and if your parish baptizes by immersion bring a change of clothes and a towel.",
         "walk": {
           "catechumen": {
-            "name": "The Easter Vigil",
             "order": [
               "Service of Light. Everyone gathers outside or at the back of the dark church. The Easter fire is blessed and the Easter candle is lit. The candle is carried in and everyone lights a small candle from it.",
               "Liturgy of the Word. Seven readings from the Old Testament tell the story of salvation, then the Gloria and the Gospel of the Resurrection.",
@@ -212,7 +205,7 @@
               },
               {
                 "who": "You",
-                "words": "Amen. (after you are baptized)"
+                "words": "Amen. (when you are given the white garment and the lit candle)"
               },
               {
                 "who": "The priest",
@@ -223,15 +216,22 @@
                 "words": "Amen. (when you are confirmed)"
               },
               {
+                "who": "The priest",
+                "words": "Peace be with you."
+              },
+              {
+                "who": "You",
+                "words": "And with your spirit."
+              },
+              {
                 "who": "You",
                 "words": "Amen. (to \"The Body of Christ\", and again to \"The Blood of Christ\")"
               }
             ],
             "stand": "At the start you stand with your sponsor among the assembly, each holding a candle. At the font you stand or kneel in front with your sponsor beside you. Afterwards you go back to your seat.",
-            "bring": "Wear simple clothes that are easy to change out of, and shoes you can slip off. The white garment is provided, and many parishes give you one. If you are baptized by immersion bring a towel and a change of clothes. Eat beforehand and arrive early. The Vigil is long, often two to three hours. Your sponsor wears Sunday best and comes with you."
+            "bring": "Wear simple clothes that are easy to change out of, and shoes you can slip off. The white garment is given to you at the font. Your sponsor wears Sunday best and comes with you."
           },
           "candidate": {
-            "name": "The Easter Vigil",
             "order": [
               "Service of Light. Everyone gathers in the dark church or outside. The Easter fire is blessed and the Easter candle is lit and carried in. Everyone lights a small candle from it.",
               "Liturgy of the Word. The readings tell the story of salvation, followed by the Gospel of the Resurrection.",
@@ -241,6 +241,10 @@
               "The general intercessions follow. You receive Holy Communion, possibly for the first time as a Catholic, with your sponsor beside you."
             ],
             "say": [
+              {
+                "who": "Everyone",
+                "words": "I do. (when the assembly renews its baptismal promises)"
+              },
               {
                 "who": "You",
                 "words": "I believe and profess all that the holy Catholic Church believes, teaches, and proclaims to be revealed by God."
@@ -258,16 +262,20 @@
                 "words": "Amen. (when you are confirmed)"
               },
               {
-                "who": "You",
-                "words": "Amen. (to \"The Body of Christ\", and again to \"The Blood of Christ\")"
+                "who": "The priest",
+                "words": "Peace be with you."
               },
               {
-                "who": "Everyone",
-                "words": "I do. (when the assembly renews its baptismal promises)"
+                "who": "You",
+                "words": "And with your spirit."
+              },
+              {
+                "who": "You",
+                "words": "Amen. (to \"The Body of Christ\", and again to \"The Blood of Christ\")"
               }
             ],
             "stand": "You sit with the assembly and your sponsor during the readings. At the reception, you stand near the font with your sponsor beside you, and then go back to your seat.",
-            "bring": "Wear Sunday best. You need not change clothes, since you are not baptized again. Bring your baptismal certificate if your parish has not got a copy. Celebrate the sacrament of Penance (Confession) before the Vigil. Eat beforehand and arrive early. The Vigil is long, often two to three hours."
+            "bring": "Wear Sunday best. You need not change clothes, since you are not baptized again. Bring your baptismal certificate if your parish has not got a copy. Celebrate the sacrament of Penance (Confession) before the Vigil."
           }
         }
       },
@@ -287,6 +295,10 @@
       {
         "title": "Catechism 1247–1249: Baptism of adults",
         "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+      },
+      {
+        "title": "Rite of Christian Initiation of Adults: the ritual text and the USCCB's guide",
+        "url": "https://www.usccb.org/beliefs-and-teachings/who-we-teach/rite-of-christian-initiation-of-adults"
       }
     ],
     "tracks": {

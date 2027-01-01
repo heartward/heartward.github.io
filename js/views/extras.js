@@ -32,10 +32,12 @@ export function readyItems() {
 // The next rite with a fixed date (Election, the three Scrutinies, the Vigil), and how many items are still open before it.
 export function readyLeft(now = new Date()) {
   const R = riteDates(now), d0 = day(now), tr = riteTrack(), W = data.extras.rites.steps;
-  const name = id => { const w = W.find(x => x.id === id).walk; return (w[tr || 'catechumen'] || w.catechumen).name; };
-  const rites = [{ date: R.lent1, name: name('election') }]
-    .concat(R.scrutinies.map((d, i) => ({ date: d, name: [t('First'), t('Second'), t('Third')][i] + ' ' + t('Scrutiny') })))
-    .concat([{ date: R.vigil, name: name('vigil') }]);
+  const title = id => W.find(x => x.id === id).title;
+  const election = tr === 'candidate' ? W.find(x => x.id === 'election').walk.candidate.name : title('election');
+  // Candidates do not go through the Scrutinies, so their next rite after the Call is the Vigil.
+  const rites = [{ date: R.lent1, name: election }]
+    .concat(tr === 'candidate' ? [] : R.scrutinies.map((d, i) => ({ date: d, name: [t('First'), t('Second'), t('Third')][i] + ' ' + t('Scrutiny') })))
+    .concat([{ date: R.vigil, name: title('vigil') }]);
   const next = rites.find(r => r.date >= d0);
   const left = readyItems().filter(i => !(state.rites.todo || {})[i.id]).length;
   return next ? { next, left } : null;
@@ -82,7 +84,7 @@ export function rites() {
     const status = !D.start ? '' : d0 > D.end ? 'past' : d0 >= D.start ? 'now' : 'soon';
     html += '<li class="rite ' + status + '"><span class="node">' + (status === 'past' ? icon('check') : icon(st.id === 'vigil' ? 'candle' : 'dove')) + '</span><div class="card">' +
       '<div class="eyebrow">' + esc(D.label) + (status === 'now' ? ' · <span class="tag gold">' + esc(t('Now')) + '</span>' : '') + '</div>' +
-      '<h2 class="h3">' + esc(tr && st.walk ? st.walk[tr].name : st.title) + '</h2><p>' + esc(st.about) + '</p><p class="small muted" style="margin:0">' + esc(st.tip) + '</p>' +
+      '<h2 class="h3">' + esc(tr && st.walk && st.walk[tr].name || st.title) + '</h2><p>' + esc(tr && st.walk && st.walk[tr].about || st.about) + '</p><p class="small muted" style="margin:0">' + esc(st.tip) + '</p>' +
       (tr && st.walk ? acc(t('Step by step'), walkHtml(st, tr)) : '') +
       (st.when === 'parish' ? '<label class="field" style="margin:12px 0 0"><span>' + esc(t('My date (if you know it)')) + '</span><input type="date" id="acc-date" value="' + esc(state.rites.acceptance || '') + '"></label>' : '') +
       '</div></li>';
