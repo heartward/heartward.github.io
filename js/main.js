@@ -1,4 +1,4 @@
-import { loadData } from './data.js';
+import { loadData, data } from './data.js';
 import { state } from './store.js';
 import { icon } from './icons.js';
 import { t, isRTL, localizeDigits } from './ui.js';
@@ -54,14 +54,26 @@ function renderChrome() {
   const tabs = [['#/', 'home', 'Today', 'today'], ['#/journey', 'road', 'Journey', 'journey'], ['#/pray', 'candle', 'Pray', 'pray'], ['#/learn', 'book', 'Learn', 'learn'], ['#/me', 'user', 'Me', 'me']];
   document.getElementById('tabbar').setAttribute('aria-label', t('Main'));
   document.getElementById('tabbar').innerHTML = tabs.map(([h, ic, label, id]) => '<a href="' + h + '" data-tab="' + id + '">' + icon(ic) + '<span>' + t(label) + '</span></a>').join('');
-  const b = document.querySelector('.brand'); if (b) { b.setAttribute('aria-label', t('Heartward home')); b.querySelector('small').textContent = t('Your RCIA companion'); b.querySelector('.brand-text > span').textContent = t('Heartward'); }
+  const b = document.querySelector('.brand'); if (b) { b.setAttribute('aria-label', t('RCIA Companion home')); b.querySelector('.brand-text > span').textContent = t('RCIA Companion'); }
+  renderParishName();
   document.querySelector('.skip').textContent = t('Skip to content');
   const s = document.getElementById('search-btn');
   s.innerHTML = icon('search'); s.setAttribute('aria-label', t('Search'));
 }
 
+// The church name comes from the parish setting, never the code, so a parish can change it; the person's own entry wins.
+// Also run on every render: content/parish.json arrives after the first draw, and the person can change their parish.
+function renderParishName() {
+  const small = document.querySelector('.brand small');
+  if (!small) return;
+  const name = state.parish.name || (data.parish && data.parish.name) || '';
+  small.textContent = name;
+  small.hidden = !name;
+}
+
 let lastPath = null;
 export function render() {
+  renderParishName();
   const hash = location.hash.replace(/^#\/?/, '');
   const [route, ...args] = hash.split('/').map(decodeURIComponent);
   const [fn, tab] = routes[route] || routes[''];
@@ -74,7 +86,7 @@ export function render() {
     // Move keyboard and screen-reader focus to the new page (not on first load).
     if (lastPath !== null) view.focus({ preventScroll: true });
     window.scrollTo(0, 0); lastPath = hash;
-    document.title = (out.title ? out.title + ' · ' : '') + t('Heartward');
+    document.title = (out.title ? out.title + ' · ' : '') + t('RCIA Companion');
   }
   document.querySelectorAll('#tabbar a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (out.bind) out.bind(view);
@@ -99,7 +111,7 @@ document.addEventListener('heartward:render', () => { if (ready) render(); });
 applySettings();
 loadData().then(() => { ready = true; render(); }).catch(err => {
   console.error(err);
-  document.getElementById('view').innerHTML = '<div class="empty"><h2>' + t('Could not load') + '</h2><p>' + t('Please check your connection and reload. After the first visit, Heartward works offline.') + '</p></div>';
+  document.getElementById('view').innerHTML = '<div class="empty"><h2>' + t('Could not load') + '</h2><p>' + t('Please check your connection and reload. After the first visit, RCIA Companion works offline.') + '</p></div>';
 });
 
 // Updates: an installed app on a phone is usually resumed rather than reopened, so look for a new version

@@ -65,7 +65,7 @@ export function rites() {
           .concat(R.scrutinies.map((d, i) => ({ date: d, title: ['First', 'Second', 'Third'][i] + ' Scrutiny', desc })))
           .concat([{ date: R.vigil, title: 'Easter Vigil', desc }]);
         if (state.rites.acceptance) ev.unshift({ date: parseISO(state.rites.acceptance), title: 'Rite of Acceptance', desc });
-        download('heartward-rites.ics', ics(ev), 'text/calendar'); toast(t('Open the downloaded file to add it'));
+        download('rcia-companion-rites.ics', ics(ev), 'text/calendar'); toast(t('Open the downloaded file to add it'));
       };
     }
   };

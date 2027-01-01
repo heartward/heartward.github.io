@@ -1,4 +1,4 @@
-/* Heartward — warm candlelight palette, light and dark */
+/* RCIA Companion — warm candlelight palette, light and dark */
 :root {
   --bg: #f6f0e5;
   --bg-2: #efe5d3;
@@ -99,6 +99,7 @@ svg.i { width: 1.25em; height: 1.25em; flex: none; stroke: currentColor; fill: n
   border: 0; background: transparent; border-radius: 50%; cursor: pointer; color: var(--text);
 }
 .icon-btn:hover { background: var(--surface-2); }
+.topbar .icon-btn { flex: none; } /* a long parish name wraps instead of shrinking the search button's tap area */
 
 main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; }
 .loading { color: var(--muted); text-align: center; margin-top: 30vh; }

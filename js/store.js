@@ -1,5 +1,5 @@
 // All personal data lives in this browser only (localStorage). Nothing is ever sent anywhere.
-const KEY = 'heartward:v1';
+const KEY = 'heartward:v1'; // the app's former name; renaming the key would lose everyone's saved progress
 // Languages offered in Settings. Persian (fa) is right to left and covers the whole app.
 // Spanish is switched off for now; set SPANISH to true to bring it back (js/i18n-es.js, content/es/).
 export const SPANISH = false;

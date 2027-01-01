@@ -1,6 +1,6 @@
 {
-  "name": "Heartward",
-  "short_name": "Heartward",
+  "name": "RCIA Companion",
+  "short_name": "RCIA Companion",
   "description": "A companion for the journey into the Catholic faith: sessions, prayers and answers.",
   "start_url": "./",
   "scope": "./",
