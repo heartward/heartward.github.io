@@ -830,15 +830,11 @@ details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
 .mass-line .hid.peek { color: var(--accent-ink); background: transparent; }
 .mass-season { margin: 8px 0 0; font-size: .88rem; color: var(--muted); }
 .mass-season.now { color: var(--accent-ink); font-weight: 600; }
-.at-mass { display: flex; flex-direction: column; min-height: calc(100vh - 160px); min-height: calc(100dvh - 160px); }
 .at-top { display: flex; justify-content: space-between; align-items: center; }
 .at-count { font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
 .at-title { margin: 8px 0 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
 .at-title h1 { margin: 0; }
-.at-lines { flex: 1; }
 .at-line { font-family: var(--serif); font-size: 1.55rem; line-height: 1.5; margin: 0 0 18px; }
 .at-line.priest { color: var(--muted); font-size: 1.3rem; }
 .at-line.people { font-weight: 700; }
-.at-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 8px; position: sticky; bottom: calc(72px + env(safe-area-inset-bottom)); }
-.at-nav .btn { justify-content: center; min-height: 56px; font-size: 1.1rem; }
-.at-nav .btn.ghost { background: var(--surface); }
+.at-mass .mass-season { margin: 0 0 16px; }

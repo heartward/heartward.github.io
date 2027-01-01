@@ -93,14 +93,18 @@ export function massPeople() {
         root.querySelector('#lvl-name').textContent = '(' + t(names[+lvl.value]) + ')';
       };
       lvl.oninput = draw;
-      root.querySelectorAll('.mass-line.people').forEach(el => el.onclick = e => { if (e.target.classList.contains('hid')) e.target.classList.toggle('peek'); });
-      const all = parts.flatMap(p => p.lines);
-      bindListen(root, 'say', () => all.map(l => l.text), { gap: () => 400 });
+      root.querySelectorAll('.mass-line.people').forEach(el => {
+        el.onclick = e => { if (e.target.classList.contains('hid')) e.target.classList.toggle('peek'); };
+        el.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('hid')) { e.preventDefault(); e.target.classList.toggle('peek'); } };
+      });
+      bindListen(root, 'say', () => parts.flatMap(p => p.lines).map(l => l.text), { gap: () => 400 });
       // Only the priest's lines are read; the pause after each is as long as the reply takes to say.
       const rate = { slow: 1.3, fast: .85 }[state.settings.rate] || 1;
       let cues = [], k = 0;
       bindListen(root, 'rep', () => {
-        cues = all.map((l, j) => [l, all[j + 1]]).filter(([l]) => l.who !== 'People').map(([l, reply]) => ({ text: l.text, words: reply && reply.who === 'People' ? reply.text.split(/\s+/).length : 1 }));
+        // A part that opens with the people's words is cued by its name, so it is practiced too.
+        cues = parts.flatMap(p => p.lines.map((l, j) => l.who === 'People' ? (j ? null : { text: p.name, reply: l }) : { text: l.text, reply: p.lines[j + 1] }).filter(Boolean))
+          .map(c => ({ text: c.text, words: c.reply && c.reply.who === 'People' ? c.reply.text.split(/\s+/).length : 1 }));
         k = 0; return cues.map(c => c.text);
       }, { gap: () => 900 + cues[k++].words * 480 * rate });
     }
@@ -118,12 +122,13 @@ document.addEventListener('visibilitychange', () => { if (/^#\/mass-at\//.test(l
 export function massAt(n) {
   const parts = massParts(), total = parts.length;
   const i = Math.min(Math.max((parseInt(n, 10) || 1), 1), total), p = parts[i - 1];
+  const now = (p.seasons || []).includes(thisSeason());
   const html = '<div class="at-mass"><div class="at-top"><a class="back" href="#/mass">' + icon('back') + esc(t('Mass guide')) + '</a><span class="at-count">' + i + ' / ' + total + '</span></div>' +
     '<div class="at-title"><h1>' + esc(p.name) + '</h1>' + postureTag(p) + '</div>' +
-    '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
-    seasonNote(p) +
-    '<div class="at-nav">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span></span>') +
-    (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div>';
+    (now ? seasonNote(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
+    (now ? '' : seasonNote(p)) + '</div>' +
+    '<div class="rosary-nav"><div class="in">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span class="btn ghost" aria-hidden="true" style="visibility:hidden"></span>') +
+    (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div><div class="rosary-pad"></div>';
   return {
     html, title: p.name,
     bind() {

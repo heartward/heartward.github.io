@@ -547,7 +547,7 @@
         "posture": "sit",
         "lines": [
           {
-            "who": "Priest",
+            "who": "Reader",
             "text": "The word of the Lord."
           },
           {
@@ -555,7 +555,7 @@
             "text": "Thanks be to God."
           }
         ],
-        "seasonNote": "After the psalm, the people repeat the short response the cantor sings or the reader says (the refrain). It is printed in the worship aid."
+        "seasonNote": "After each verse of the psalm, the people repeat the short refrain the cantor sings or the reader says."
       },
       {
         "id": "gospel",
@@ -665,11 +665,6 @@
             "who": "People",
             "text": "It is right and just."
           }
-        ],
-        "seasonNote": "In Advent the Preface speaks of waiting for Christ, and in Lent of the forty days. The dialogue is the same.",
-        "seasons": [
-          "advent",
-          "lent"
         ]
       },
       {
@@ -707,7 +702,7 @@
             "text": "Save us, Savior of the world, for by your Cross and Resurrection you have set us free."
           }
         ],
-        "seasonNote": "The parish uses one of the three acclamations. Each is said after the priest says \"The mystery of faith.\""
+        "seasonNote": "The parish uses one of the three acclamations."
       },
       {
         "id": "great-amen",
@@ -778,7 +773,7 @@
         "id": "lamb-of-god",
         "name": "Lamb of God",
         "group": "Communion Rite",
-        "posture": "kneel",
+        "posture": "stand",
         "lines": [
           {
             "who": "People",
@@ -792,8 +787,7 @@
             "who": "People",
             "text": "Lamb of God, you take away the sins of the world, grant us peace."
           }
-        ],
-        "seasonNote": "In some Canadian parishes everyone stays standing until all have received."
+        ]
       },
       {
         "id": "not-worthy",
@@ -818,7 +812,7 @@
             "text": "Amen."
           }
         ],
-        "seasonNote": "The last two lines are for those who receive Communion."
+        "seasonNote": "In many Canadian parishes everyone kneels after the Lamb of God; in some, everyone stays standing until all have received. The last two lines are for those who receive Communion."
       },
       {
         "id": "dismissal",
@@ -851,7 +845,7 @@
             "text": "Thanks be to God."
           }
         ],
-        "seasonNote": "The priest may instead say \"Go in peace.\" In the Easter season he adds \"alleluia, alleluia\" and so do the people."
+        "seasonNote": "The priest may instead say \"Go in peace.\" On Easter Sunday, through its Octave and on Pentecost, \"alleluia, alleluia\" is added, and the people add it too."
       }
     ]
   }
