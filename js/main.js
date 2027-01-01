@@ -73,6 +73,8 @@ function renderThemeButton() {
 document.getElementById('theme-btn').addEventListener('click', () => {
   state.settings.theme = effectiveMode() === 'dark' ? 'light' : 'dark';
   save(); applySettings();
+  // The open Settings page keeps its own Appearance control; a full render would drop typing on other pages.
+  document.querySelectorAll('[data-k="theme"]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.settings.theme)));
 });
 if (systemDark) systemDark.addEventListener('change', () => { if (state.settings.theme === 'system') applySettings(); });
 

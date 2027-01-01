@@ -1,5 +1,4 @@
-/* RCIA Companion — warm candlelight palette, light and dark */
-/* Basilica: emerald and brass. Dark values live once in the block below and again in the Auto media query. */
+/* RCIA Companion — Basilica palette, light and dark. Emerald and brass. Dark values live once in the block below and again in the Auto media query. */
 :root {
   --bg: #f2f0e9;
   --bg-2: #e9e6db;
@@ -106,8 +105,8 @@ svg.i { width: 1.25em; height: 1.25em; flex: none; stroke: currentColor; fill: n
   border: 0; background: transparent; border-radius: 50%; cursor: pointer; color: var(--text);
 }
 .icon-btn:hover { background: var(--surface-2); }
-.topbar .icon-btn { flex: none; }
-.topbar #theme-btn { margin-inline-end: -4px; } /* a long parish name wraps instead of shrinking the search button's tap area */
+.topbar .icon-btn { flex: none; } /* a long parish name wraps instead of shrinking the search button's tap area */
+.topbar #theme-btn { margin-inline-end: -4px; }
 
 main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; }
 .loading { color: var(--muted); text-align: center; margin-top: 30vh; }
@@ -450,12 +449,11 @@ ol.steps li { margin: 4px 0; }
 /* The road runs from the reading start, so it is mirrored in Persian to match the labels. */
 [dir="rtl"] .hero .road { transform: scaleX(-1); }
 .road-stops { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0; margin: 0; font-size: .7rem; line-height: 1.25; }
-.road-stops li { opacity: .8; }
-.road-stops li { overflow-wrap: break-word; text-wrap: balance; }
+.road-stops li { opacity: .8; overflow-wrap: break-word; text-wrap: balance; }
 .road-stops li:nth-child(2), .road-stops li:nth-child(3) { text-align: center; }
 .road-stops li:last-child { text-align: end; }
 .road-stops .reached { opacity: 1; color: #fff; }
-.road-stops li.here { color: var(--glow); font-weight: 700; opacity: 1; }
+.road-stops .here { color: var(--glow); font-weight: 700; opacity: 1; }
 .btn.glow { background: var(--glow); color: #1d1606; }
 .btn.ghost-light { background: transparent; color: #f6efe2; border: 1px solid rgba(255, 255, 255, .28); }
 .intro-feats { display: grid; gap: 10px; }
