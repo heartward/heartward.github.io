@@ -57,12 +57,13 @@ export function mass() {
   return { html, title: t(m.title) };
 }
 
-// The people's parts of the Mass. The Creed shows the text of its prayer page so the two cannot differ.
+const CREEDS = ['apostles-creed', 'nicene-creed'];
+// The people's parts of the Mass. The Creeds show the text of their prayer pages so the two cannot differ.
 function massParts() {
   return data.guides.massPeople.parts.map(p => {
-    if (p.prayer !== 'nicene-creed') return p;
+    if (!CREEDS.includes(p.prayer)) return p;
     const pr = byId(data.prayers, p.prayer);
-    return Object.assign({}, p, { lines: pr.text.split(/\n\n+/).map(x => ({ role: 'People', text: x.replace(/\n/g, ' ') })) });
+    return Object.assign({}, p, { verses: true, lines: pr.text.split('\n').filter(x => x.trim()).map(x => ({ role: 'People', text: x })) });
   });
 }
 const thisSeason = () => season(new Date());
@@ -125,7 +126,7 @@ export function massAt(n) {
   const now = (p.seasons || []).includes(thisSeason());
   const html = '<div class="at-mass"><div class="at-top"><a class="back" href="#/mass">' + icon('back') + esc(t('Mass guide')) + '</a><span class="at-count">' + i + ' / ' + total + '</span></div>' +
     '<div class="at-title"><h1>' + esc(p.name) + '</h1>' + postureTag(p) + '</div>' +
-    (now ? note(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
+    (now ? note(p) : '') + '<div class="at-lines' + (p.verses ? ' verses' : '') + '">' + p.lines.map((l, j) => '<p class="at-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
     (now ? '' : note(p)) + '</div>' +
     '<div class="rosary-nav"><div class="in">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span class="btn ghost" aria-hidden="true" style="visibility:hidden"></span>') +
     (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div><div class="rosary-pad"></div>';

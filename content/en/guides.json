@@ -594,12 +594,19 @@
         ]
       },
       {
-        "id": "creed",
-        "name": "Creed",
+        "id": "creed-apostles",
+        "name": "Apostles' Creed",
         "group": "Liturgy of the Word",
         "posture": "stand",
         "lines": [],
-        "note": "Most Sundays the Nicene Creed is said; the Apostles' Creed may be used instead, especially in Lent and the Easter season.",
+        "prayer": "apostles-creed"
+      },
+      {
+        "id": "creed",
+        "name": "Nicene Creed",
+        "group": "Liturgy of the Word",
+        "posture": "stand",
+        "lines": [],
         "prayer": "nicene-creed"
       },
       {

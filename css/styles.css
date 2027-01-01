@@ -836,3 +836,4 @@ details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
 .at-line.priest { color: var(--muted); font-size: 1.3rem; }
 .at-line.people { font-weight: 700; }
 .at-mass .mass-season { margin: 0 0 16px; }
+.at-lines.verses .at-line { margin-bottom: 8px; }
