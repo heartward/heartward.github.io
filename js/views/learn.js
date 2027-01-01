@@ -63,7 +63,7 @@ function massParts() {
   return data.guides.massPeople.parts.map(p => {
     if (!CREEDS.includes(p.prayer)) return p;
     const pr = byId(data.prayers, p.prayer);
-    return Object.assign({}, p, { verses: true, lines: pr.text.split('\n').filter(x => x.trim()).map(x => ({ role: 'People', text: x })) });
+    return Object.assign({}, p, { verses: true, lines: pr.text.split(/\n\s*\n/).flatMap((sec, k) => sec.split('\n').filter(x => x.trim()).map((x, i) => ({ role: 'People', text: x, gap: k > 0 && i === 0 }))) });
   });
 }
 const thisSeason = () => season(new Date());
@@ -81,7 +81,7 @@ export function massPeople() {
   parts.forEach((p, i) => {
     if (p.group !== group) { if (group) html += '</div>'; group = p.group; html += '<div class="mass-group">' + esc(t(group)) + '</div><div class="card tight">'; }
     html += '<div class="mass-part"><div class="mass-part-head"><a href="#/mass-at/' + (i + 1) + '"><strong>' + esc(p.name) + '</strong></a>' + postureTag(p) + '</div>' +
-      p.lines.map((l, j) => '<p class="mass-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + '<span class="say" data-text="' + esc(l.text) + '">' + esc(l.text) + '</span></p>').join('') +
+      p.lines.map((l, j) => '<p class="mass-line ' + (l.role === 'People' ? 'people' : 'priest') + (l.gap ? ' gap' : '') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + '<span class="say" data-text="' + esc(l.text) + '">' + esc(l.text) + '</span></p>').join('') +
       note(p) + (p.prayer ? '<a class="small" href="#/prayer/' + p.prayer + '">' + esc(byId(data.prayers, p.prayer).title) + '</a>' : '') + '</div>';
   });
   html += '</div>';
@@ -126,7 +126,7 @@ export function massAt(n) {
   const now = (p.seasons || []).includes(thisSeason());
   const html = '<div class="at-mass"><div class="at-top"><a class="back" href="#/mass">' + icon('back') + esc(t('Mass guide')) + '</a><span class="at-count">' + i + ' / ' + total + '</span></div>' +
     '<div class="at-title"><h1>' + esc(p.name) + '</h1>' + postureTag(p) + '</div>' +
-    (now ? note(p) : '') + '<div class="at-lines' + (p.verses ? ' verses' : '') + '">' + p.lines.map((l, j) => '<p class="at-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
+    (now ? note(p) : '') + '<div class="at-lines' + (p.verses ? ' verses' : '') + '">' + p.lines.map((l, j) => '<p class="at-line ' + (l.role === 'People' ? 'people' : 'priest') + (l.gap ? ' gap' : '') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
     (now ? '' : note(p)) + '</div>' +
     '<div class="rosary-nav"><div class="in">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span class="btn ghost" aria-hidden="true" style="visibility:hidden"></span>') +
     (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div><div class="rosary-pad"></div>';
