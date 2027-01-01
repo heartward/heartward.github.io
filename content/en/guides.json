@@ -599,6 +599,7 @@
         "group": "Liturgy of the Word",
         "posture": "stand",
         "lines": [],
+        "note": "The parish says one of the two creeds.",
         "prayer": "apostles-creed"
       },
       {
@@ -607,6 +608,7 @@
         "group": "Liturgy of the Word",
         "posture": "stand",
         "lines": [],
+        "note": "The parish says one of the two creeds.",
         "prayer": "nicene-creed"
       },
       {
