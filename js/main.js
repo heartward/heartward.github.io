@@ -24,7 +24,7 @@ const routes = {
   journey: [journey.view, 'journey'], session: [journey.session, 'journey'],
   'first-year': [journey.firstYear, 'journey'], 'welcome-back': [journey.welcomeBack, 'journey'],
   pray: [pray.view, 'pray'], prayer: [pray.prayer, 'pray'], rosary: [pray.rosary, 'pray'], confession: [pray.confession, 'pray'], reminder: [pray.reminder, 'pray'],
-  learn: [learn.view, 'learn'], questions: [learn.questions, 'learn'], mass: [learn.mass, 'learn'], basics: [learn.basics, 'learn'],
+  learn: [learn.view, 'learn'], questions: [learn.questions, 'learn'], mass: [learn.mass, 'learn'], 'mass-people': [learn.massPeople, 'learn'], 'mass-at': [learn.massAt, 'learn'], basics: [learn.basics, 'learn'],
   glossary: [learn.glossary, 'learn'], saints: [learn.saints, 'learn'], saint: [learn.saint, 'learn'], calendar: [learn.calendar, 'learn'],
   me: [me.view, 'me'], journal: [me.journal, 'me'], habits: [me.habits, 'me'], dates: [me.dates, 'me'], friends: [me.friends, 'me'],
   involved: [me.involved, 'me'], settings: [me.settings, 'me'], share: [me.share, 'me'], welcome: [me.welcome, ''], parish: [me.parish, 'me'],

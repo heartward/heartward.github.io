@@ -446,5 +446,413 @@
       "sorrowful",
       "joyful"
     ]
+  },
+  "massPeople": {
+    "title": "The people's parts of the Mass",
+    "parts": [
+      {
+        "id": "greeting",
+        "name": "Greeting",
+        "group": "Introductory Rites",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "In the name of the Father, and of the Son, and of the Holy Spirit."
+          },
+          {
+            "who": "People",
+            "text": "Amen."
+          },
+          {
+            "who": "Priest",
+            "text": "The Lord be with you."
+          },
+          {
+            "who": "People",
+            "text": "And with your spirit."
+          }
+        ]
+      },
+      {
+        "id": "penitential-act",
+        "name": "Penitential Act",
+        "group": "Introductory Rites",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "Brothers and sisters, let us acknowledge our sins, and so prepare ourselves to celebrate the sacred mysteries."
+          },
+          {
+            "who": "People",
+            "text": "I confess to almighty God and to you, my brothers and sisters, that I have greatly sinned, in my thoughts and in my words, in what I have done and in what I have failed to do, through my fault, through my fault, through my most grievous fault; therefore I ask blessed Mary ever-Virgin, all the Angels and Saints, and you, my brothers and sisters, to pray for me to the Lord our God."
+          },
+          {
+            "who": "Priest",
+            "text": "May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life."
+          },
+          {
+            "who": "People",
+            "text": "Amen."
+          },
+          {
+            "who": "Priest",
+            "text": "Lord, have mercy."
+          },
+          {
+            "who": "People",
+            "text": "Lord, have mercy."
+          },
+          {
+            "who": "Priest",
+            "text": "Christ, have mercy."
+          },
+          {
+            "who": "People",
+            "text": "Christ, have mercy."
+          },
+          {
+            "who": "Priest",
+            "text": "Lord, have mercy."
+          },
+          {
+            "who": "People",
+            "text": "Lord, have mercy."
+          }
+        ],
+        "prayer": "confiteor"
+      },
+      {
+        "id": "gloria",
+        "name": "Gloria",
+        "group": "Introductory Rites",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "People",
+            "text": "Glory to God in the highest, and on earth peace to people of good will. We praise you, we bless you, we adore you, we glorify you, we give you thanks for your great glory, Lord God, heavenly King, O God, almighty Father. Lord Jesus Christ, Only Begotten Son, Lord God, Lamb of God, Son of the Father, you take away the sins of the world, have mercy on us; you take away the sins of the world, receive our prayer; you are seated at the right hand of the Father, have mercy on us. For you alone are the Holy One, you alone are the Lord, you alone are the Most High, Jesus Christ, with the Holy Spirit, in the glory of God the Father. Amen."
+          }
+        ],
+        "seasonNote": "Not said in Advent or Lent. It returns at Christmas and on Easter Sunday, and on feasts and solemnities that fall in these seasons.",
+        "seasons": [
+          "advent",
+          "lent"
+        ]
+      },
+      {
+        "id": "readings",
+        "name": "Responses to the readings",
+        "group": "Liturgy of the Word",
+        "posture": "sit",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The word of the Lord."
+          },
+          {
+            "who": "People",
+            "text": "Thanks be to God."
+          }
+        ],
+        "seasonNote": "After the psalm, the people repeat the short response the cantor sings or the reader says (the refrain). It is printed in the worship aid."
+      },
+      {
+        "id": "gospel",
+        "name": "Gospel",
+        "group": "Liturgy of the Word",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The Lord be with you."
+          },
+          {
+            "who": "People",
+            "text": "And with your spirit."
+          },
+          {
+            "who": "Priest",
+            "text": "A reading from the holy Gospel according to N."
+          },
+          {
+            "who": "People",
+            "text": "Glory to you, O Lord."
+          },
+          {
+            "who": "Priest",
+            "text": "The Gospel of the Lord."
+          },
+          {
+            "who": "People",
+            "text": "Praise to you, Lord Jesus Christ."
+          }
+        ],
+        "seasonNote": "In Lent, the Alleluia before the Gospel is replaced by another acclamation, such as \"Praise to you, Lord Jesus Christ, King of endless glory.\"",
+        "seasons": [
+          "lent"
+        ]
+      },
+      {
+        "id": "creed",
+        "name": "Creed",
+        "group": "Liturgy of the Word",
+        "posture": "stand",
+        "lines": [],
+        "seasonNote": "Most Sundays the Nicene Creed is said; the Apostles' Creed may be used instead, especially in Lent and the Easter season.",
+        "prayer": "nicene-creed"
+      },
+      {
+        "id": "gifts",
+        "name": "Preparation of the gifts",
+        "group": "Liturgy of the Eucharist",
+        "posture": "sit",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the bread we offer you: fruit of the earth and work of human hands, it will become for us the bread of life."
+          },
+          {
+            "who": "People",
+            "text": "Blessed be God for ever."
+          },
+          {
+            "who": "Priest",
+            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the wine we offer you: fruit of the vine and work of human hands, it will become our spiritual drink."
+          },
+          {
+            "who": "People",
+            "text": "Blessed be God for ever."
+          },
+          {
+            "who": "Priest",
+            "text": "Pray, brothers and sisters, that my sacrifice and yours may be acceptable to God, the almighty Father."
+          },
+          {
+            "who": "People",
+            "text": "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church."
+          }
+        ],
+        "seasonNote": "The priest often says the first two blessings quietly, and then the people do not answer. Everyone stands for \"Pray, brothers and sisters.\""
+      },
+      {
+        "id": "preface",
+        "name": "Preface dialogue",
+        "group": "Liturgy of the Eucharist",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The Lord be with you."
+          },
+          {
+            "who": "People",
+            "text": "And with your spirit."
+          },
+          {
+            "who": "Priest",
+            "text": "Lift up your hearts."
+          },
+          {
+            "who": "People",
+            "text": "We lift them up to the Lord."
+          },
+          {
+            "who": "Priest",
+            "text": "Let us give thanks to the Lord our God."
+          },
+          {
+            "who": "People",
+            "text": "It is right and just."
+          }
+        ],
+        "seasonNote": "In Advent the Preface speaks of waiting for Christ, and in Lent of the forty days. The dialogue is the same.",
+        "seasons": [
+          "advent",
+          "lent"
+        ]
+      },
+      {
+        "id": "holy",
+        "name": "Holy, Holy, Holy",
+        "group": "Liturgy of the Eucharist",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "People",
+            "text": "Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest. Blessed is he who comes in the name of the Lord. Hosanna in the highest."
+          }
+        ]
+      },
+      {
+        "id": "mystery-of-faith",
+        "name": "Mystery of Faith",
+        "group": "Liturgy of the Eucharist",
+        "posture": "kneel",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The mystery of faith."
+          },
+          {
+            "who": "People",
+            "text": "We proclaim your Death, O Lord, and profess your Resurrection until you come again."
+          },
+          {
+            "who": "People",
+            "text": "When we eat this Bread and drink this Cup, we proclaim your Death, O Lord, until you come again."
+          },
+          {
+            "who": "People",
+            "text": "Save us, Savior of the world, for by your Cross and Resurrection you have set us free."
+          }
+        ],
+        "seasonNote": "The parish uses one of the three acclamations. Each is said after the priest says \"The mystery of faith.\""
+      },
+      {
+        "id": "great-amen",
+        "name": "Great Amen",
+        "group": "Liturgy of the Eucharist",
+        "posture": "kneel",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "Through him, and with him, and in him, O God, almighty Father, in the unity of the Holy Spirit, all glory and honour is yours, for ever and ever."
+          },
+          {
+            "who": "People",
+            "text": "Amen."
+          }
+        ]
+      },
+      {
+        "id": "lords-prayer",
+        "name": "The Lord's Prayer",
+        "group": "Communion Rite",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "At the Savior's command and formed by divine teaching, we dare to say:"
+          },
+          {
+            "who": "People",
+            "text": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+          },
+          {
+            "who": "Priest",
+            "text": "Deliver us, Lord, we pray, from every evil, graciously grant peace in our days, that, by the help of your mercy, we may be always free from sin and safe from all distress, as we await the blessed hope and the coming of our Savior, Jesus Christ."
+          },
+          {
+            "who": "People",
+            "text": "For the kingdom, the power and the glory are yours now and for ever."
+          }
+        ],
+        "prayer": "our-father"
+      },
+      {
+        "id": "peace",
+        "name": "Sign of peace",
+        "group": "Communion Rite",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The peace of the Lord be with you always."
+          },
+          {
+            "who": "People",
+            "text": "And with your spirit."
+          },
+          {
+            "who": "Priest",
+            "text": "Let us offer each other the sign of peace."
+          },
+          {
+            "who": "People",
+            "text": "Peace be with you."
+          }
+        ]
+      },
+      {
+        "id": "lamb-of-god",
+        "name": "Lamb of God",
+        "group": "Communion Rite",
+        "posture": "kneel",
+        "lines": [
+          {
+            "who": "People",
+            "text": "Lamb of God, you take away the sins of the world, have mercy on us."
+          },
+          {
+            "who": "People",
+            "text": "Lamb of God, you take away the sins of the world, have mercy on us."
+          },
+          {
+            "who": "People",
+            "text": "Lamb of God, you take away the sins of the world, grant us peace."
+          }
+        ],
+        "seasonNote": "In some Canadian parishes everyone stays standing until all have received."
+      },
+      {
+        "id": "not-worthy",
+        "name": "Lord, I am not worthy",
+        "group": "Communion Rite",
+        "posture": "kneel",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb."
+          },
+          {
+            "who": "People",
+            "text": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed."
+          },
+          {
+            "who": "Priest",
+            "text": "The Body of Christ."
+          },
+          {
+            "who": "People",
+            "text": "Amen."
+          }
+        ],
+        "seasonNote": "The last two lines are for those who receive Communion."
+      },
+      {
+        "id": "dismissal",
+        "name": "Dismissal",
+        "group": "Concluding Rites",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Priest",
+            "text": "The Lord be with you."
+          },
+          {
+            "who": "People",
+            "text": "And with your spirit."
+          },
+          {
+            "who": "Priest",
+            "text": "May almighty God bless you, the Father, and the Son, and the Holy Spirit."
+          },
+          {
+            "who": "People",
+            "text": "Amen."
+          },
+          {
+            "who": "Priest",
+            "text": "Go forth, the Mass is ended."
+          },
+          {
+            "who": "People",
+            "text": "Thanks be to God."
+          }
+        ],
+        "seasonNote": "The priest may instead say \"Go in peace.\" In the Easter season he adds \"alleluia, alleluia\" and so do the people."
+      }
+    ]
   }
 }
