@@ -41,10 +41,31 @@
       "title": "Welcome: the road to Emmaus",
       "summary": "Every journey of faith starts with Jesus walking beside us, often before we recognize him.",
       "lesson": [
+        "[[art:Caravaggio - Supper at Emmaus.jpg|Caravaggio, Supper at Emmaus (1601), National Gallery, London. The disciples see who it is at the moment he breaks the bread.]]",
+        "## A walk that turned into a meeting",
         "On the first Easter Sunday, two disciples walked home from Jerusalem to a village called Emmaus, about seven miles (11 km) away. They were sad and confused: Jesus had died, and they did not understand the news that he was alive.",
         "A stranger joined them on the road. He listened to them, then explained the Scriptures, showing how everything pointed to Jesus. When they reached the village they begged him, \"Stay with us.\" At supper he took bread, blessed it, broke it, and gave it to them. Their eyes were opened: it was Jesus.",
         "Later they said to each other, \"Were not our hearts burning within us while he spoke to us on the way?\" That is the heart of this journey. You will hear the Scriptures, ask questions, walk with others, and come to the table of the Eucharist. Jesus is already walking with you, even on the days you do not see him.",
-        "You do not need to have everything figured out. The disciples on the road were full of doubts. Bring your questions; that is what this time is for."
+        "> Was not our heart burning within us, whilst he spoke in this way, and opened to us the scriptures? — Luke 24:32, Douay-Rheims",
+        "## What the story teaches",
+        "- Jesus comes first. The disciples did not find him; he drew near and walked with them (Luke 24:15). In the same way, God is the one who seeks you. Your interest in the faith is already an answer to him.",
+        "- He asks before he teaches. \"What are these discourses that you hold one with another as you walk?\" (Luke 24:17). Jesus wants to hear your real story, with its sadness and its doubts, before he says anything.",
+        "- The Word, then the bread. He opened the Scriptures first, and then he was known in the breaking of the bread (Luke 24:35). The Mass has the same two halves: the Liturgy of the Word and the Liturgy of the Eucharist (Catechism 1346-1347).",
+        "- They went back. The disciples got up at once and returned to Jerusalem to tell the others (Luke 24:33). Someone who has met Jesus wants to share it.",
+        "## The road ahead",
+        "The Church has walked this road with new Christians since the first centuries. The Rite of Christian Initiation of Adults (RCIA) has four stages and three steps between them (Catechism 1229-1233):",
+        "- Inquiry: you ask questions and meet Jesus, with no pressure. This is where you are now. It ends with the Rite of Acceptance.",
+        "- Catechumenate: you learn the faith week by week, pray, and take part in the life of the parish. It leads to the Rite of Election, usually near the start of Lent.",
+        "- Purification and Enlightenment: the forty days of Lent, when you prepare your heart for the sacraments. It ends at the Easter Vigil.",
+        "- Mystagogy: from Easter to Pentecost, when you learn from the inside what you have received.",
+        "At the Easter Vigil, adults who are not yet baptized receive Baptism, Confirmation and the Eucharist in one night. Those already baptized in another Christian church are received into full communion, make their first Confession, and receive Confirmation and Communion. You will hear more about each step as you come to it, and you can see them all in the Journey tab.",
+        "## You are not walking alone",
+        "Two disciples walked together, and that matters. In RCIA you have a team: a priest or deacon, catechists who teach, a sponsor or godparent who walks beside you, and a whole parish praying for you. Ask your sponsor what first drew them to the faith. The app can also help between classes with a short step for every day.",
+        "## Your questions are welcome",
+        "You do not need to have everything figured out. The disciples on the road were full of doubts. Bring your questions; that is what this time is for.",
+        "Nobody will ask you to pretend to believe more than you do. Write down what puzzles you, what attracts you and what worries you. Bring it to class or to your sponsor. Honest questions are the way in.",
+        "## A prayer for this week",
+        "Jesus' own simple request is enough: \"Stay with us.\" Make the Sign of the Cross, say those three words, and then spend a minute in quiet. The Sign of the Cross is where every Catholic prayer begins (Catechism 2157)."
       ],
       "reflection": "What brought you to begin this journey? What are you hoping to find?",
       "prayers": [
@@ -54,9 +75,31 @@
         {
           "title": "Luke 24:13-35, the road to Emmaus",
           "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1229-1233: the stages of Christian initiation",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1346-1347: the Mass follows the pattern of Emmaus",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "deeper": [
+        {
+          "title": "Who was the second disciple?",
+          "text": "Luke names only one of the two, Cleopas (Luke 24:18). The other is left unnamed. Many readers have taken that as an invitation: the second traveller could be you. The Church has always read the story as being about every disciple."
+        },
+        {
+          "title": "Why did they not recognize him?",
+          "text": "Luke says \"their eyes were held, that they should not know him\" (Luke 24:16). The risen Jesus is really himself, but his body is glorified, and recognizing him takes faith as well as sight. Notice how they know him: not by his face but by what he does, breaking the bread."
+        },
+        {
+          "title": "How to read a Gospel passage",
+          "text": "Read it slowly, twice. Ask: what happens? Who is speaking? What is Jesus doing? Then ask what he might be saying to you today. Try this with Luke 24:13-35 this week. The app's Bible section has a short guide for reading the Gospels."
+        }
+      ]
     },
     {
       "id": "s02",
@@ -64,15 +107,36 @@
       "title": "Who is God?",
       "summary": "God made us for himself, and has shown us who he is.",
       "lesson": [
+        "## The question behind all questions",
         "Every person carries a longing for something more: for meaning, for love that lasts, for truth. The Church teaches that this desire is written in our hearts because we were made by God and for God. Saint Augustine put it this way: \"Our heart is restless until it rests in you.\"",
+        "> Thou hast made us for thyself, O Lord, and our heart is restless, until it rest in thee. — St. Augustine, Confessions 1.1",
+        "The Catechism begins here. The desire for God is written in the human heart, because God created us and keeps calling us to himself (Catechism 27). People express it in every culture: in prayer, sacrifice, ritual and the search for meaning. That search is not a failure of the modern mind. It is what being human looks like.",
+        "## How we come to know God",
         "We can know something about God by looking at creation and by listening to our conscience. But God did not leave us guessing. He revealed himself step by step: to Abraham, to Moses, through the prophets, and fully in Jesus Christ.",
+        "- Creation: the order and beauty of the world point beyond themselves to a Creator (Catechism 31-35). \"The heavens shew forth the glory of God, and the firmament declareth the work of his hands\" (Psalm 18:2, Douay-Rheims).",
+        "- Conscience: the inner voice that tells us to love the good points to a lawgiver who made us to do good (Catechism 33).",
+        "- Reason: the human mind, by itself, can know that God exists. But reason alone cannot tell us who God is or what he wants for us (Catechism 36-38).",
+        "That is why God spoke. What we call revelation is God taking the first step toward us, in words and deeds, so that we might know him as he is (Catechism 50-53). The whole story is told in the Bible, and you will spend a session on it later.",
+        "## Who God is",
         "Christians believe in one God who is a communion of love: Father, Son, and Holy Spirit. That is why we begin our prayers \"in the name of the Father, and of the Son, and of the Holy Spirit.\"",
-        "Most importantly, God is not distant. \"God is love\" (1 John 4:8). He knows your name and wants a relationship with you."
+        "Two things are worth holding on to from the start, and a third matters most.",
+        "- God is one. There is one God, the creator of heaven and earth, all-powerful and all-good (Catechism 198-202).",
+        "- God is three Persons. The Father, the Son and the Holy Spirit are not three gods, and not one God wearing three masks. Each is fully God, and each is a different Person, living in perfect love. This is the mystery of the Trinity, the central mystery of the Christian faith (Catechism 232-237, 253-256). You will meet it again in the Creed and in the first Symbolon session.",
+        "Most importantly, God is not distant. \"God is love\" (1 John 4:8). He knows your name and wants a relationship with you.",
+        "> He that loveth not, knoweth not God: for God is charity. — 1 John 4:8, Douay-Rheims",
+        "If God is a communion of persons who give themselves to each other, then it makes sense that he made us to share in that love. Love, in the Christian view, is not an extra feature of God. It is who he is.",
+        "## God knows your name",
+        "At the burning bush God told Moses his own name, \"I am who am\" (Exodus 3:14, Douay-Rheims). The God who simply is, is also the God who says through the prophet Isaiah: \"Fear not, for I have redeemed thee, and called thee by thy name: thou art mine\" (Isaiah 43:1). He is not a distant force. He is a Father, and in Jesus he has a human face (John 14:9).",
+        "## What about doubt?",
+        "Doubt is not the same as unbelief. Many saints went through long dry periods. Asking hard questions honestly, of God and of people who know the faith, is part of growing. One father in the Gospels said it plainly to Jesus: \"I do believe, Lord: help my unbelief\" (Mark 9:23, Douay-Rheims). Bring your doubts to prayer and to class.",
+        "## Try this",
+        "Once this week, go outside and look at something made, such as a tree, a sunset or a child. Then say the Glory Be slowly. It praises the three Persons, and it is one of the shortest prayers in the Church."
       ],
       "reflection": "When have you felt a longing for God, or sensed that there must be something more?",
       "prayers": [
         "sign-of-the-cross",
-        "glory-be"
+        "glory-be",
+        "act-of-faith"
       ],
       "sources": [
         {
@@ -82,9 +146,31 @@
         {
           "title": "Catechism, paragraphs 27-49: our desire for God",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 198-260: I believe in one God, and the Trinity",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Exodus 3:1-15, the burning bush",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3&version=NRSVCE"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "deeper": [
+        {
+          "title": "Proofs of God's existence",
+          "text": "Thomas Aquinas gave five ways of reasoning from the world to God, for example from motion to a first mover, and from things that might not exist to one that must. Catholics do not say faith rests only on such arguments, but the Church teaches that human reason can reach God (Catechism 31-36). You will find plain-language answers in the Learn tab, under faith and reason."
+        },
+        {
+          "title": "Why do Christians say \"Father\"?",
+          "text": "Jesus called God Abba, \"Father\", and taught us to do the same (Mark 14:36; Matthew 6:9). The Church teaches that God is not male or female, and yet the Father is the source of all, and no human father is a full picture of him (Catechism 239). The title tells us that we belong to him."
+        },
+        {
+          "title": "What is a mystery?",
+          "text": "In Catholic use a mystery is not a puzzle to solve but a truth so rich that we never finish exploring it. We can know it truly, but never completely. Augustine said that if you can fully understand it, it is not God."
+        }
+      ]
     },
     {
       "id": "s03",
@@ -92,16 +178,40 @@
       "title": "Prayer: talking with God",
       "summary": "Prayer is simply a conversation with God who loves you. Anyone can start today.",
       "lesson": [
+        "## What prayer is",
         "Prayer is lifting your heart and mind to God. It does not need special words; you can talk to God as you would to someone who loves you. Saint Thérèse of Lisieux called prayer \"a surge of the heart, a simple look turned toward heaven.\"",
+        "> For me, prayer is a surge of the heart, it is a simple look turned toward heaven, it is a cry of recognition and of love, embracing both trial and joy. — St. Thérèse of Lisieux, Catechism 2558",
+        "Prayer is not a technique. It is the meeting of God's thirst for us with ours for him (Catechism 2560). God seeks us, and our prayer is a reply. If you have ever whispered \"help\" or \"thank you\" without quite knowing to whom, you have already prayed.",
+        "## Ways to pray",
         "Catholics pray in many ways: in our own words, with traditional prayers like the Our Father, with the Bible, in silence, and together at Mass. Traditional prayers are helpful when we do not know what to say; they have been prayed by millions of people before us.",
+        "- Our own words: talk to God as to a friend, about anything.",
+        "- Traditional prayers: the Our Father, Hail Mary, Glory Be and others, in the Pray tab. Learning them by heart gives you words for days when you have none.",
+        "- The Bible: pray slowly with a short Gospel passage, a way called Lectio Divina (\"divine reading\"). Read, think, answer and rest.",
+        "- Silence: simply being with God, with no words. Saints called this the prayer of the heart.",
+        "- Together: the Mass is the greatest prayer of the Church, and family, parish and friends can pray together too (Catechism 2623-2625).",
+        "## The prayer Jesus gave",
         "When the disciples asked Jesus, \"Lord, teach us to pray,\" he gave them the Our Father. It is the perfect place to start. Try praying it slowly once a day this week, thinking about each line.",
-        "A simple daily habit: when you wake up, make the Sign of the Cross and offer your day to God. Before sleep, think back over the day, thank God for one good thing, and say sorry for anything you regret."
+        "The Our Father sums up the whole Gospel, and you will receive it formally as a gift from the Church during Lent (Catechism 2761-2765). Its first words turn us toward God: \"Our Father, who art in heaven, hallowed be thy name.\" Its later petitions bring our needs to him: daily bread, forgiveness, protection.",
+        "## Jesus prayed",
+        "The Gospels often show Jesus praying alone: \"rising very early, going out, he went into a desert place: and there he prayed\" (Mark 1:35, Douay-Rheims). If the Son of God needed time alone with his Father, so do we. He also gave plain advice: \"But thou when thou shalt pray, enter into thy chamber, and having shut the door, pray to thy Father in secret: and thy Father who seeth in secret, will repay thee\" (Matthew 6:6).",
+        "## A pattern you can use",
+        "[[figure:acts]]",
+        "This is sometimes remembered as ACTS, from the first letters: Adoration, Contrition, Thanksgiving, Supplication. It follows the natural order of a conversation with someone greater than ourselves: who you are, I am sorry, thank you, please. Catholics also pray with the whole Church, for others as well as for ourselves, which is called intercession (Catechism 2629-2636).",
+        "## A habit that lasts",
+        "A simple daily habit: when you wake up, make the Sign of the Cross and offer your day to God. Before sleep, think back over the day, thank God for one good thing, and say sorry for anything you regret.",
+        "- Choose one time and place, and keep it small. Five minutes that happen are better than thirty that do not.",
+        "- Expect distraction. Every person who prays struggles with it. When your mind wanders, gently bring it back (Catechism 2729).",
+        "- Use the app: the Pray tab has prayers to read aloud or learn by heart, with a practice mode.",
+        "- Bring your sponsor into it. Ask them how they pray, and ask them to pray for you by name.",
+        "\"Pray without ceasing\" (1 Thessalonians 5:17, Douay-Rheims). The goal is not to say many words but to live each day aware that God is near."
       ],
       "reflection": "What would help you make a few minutes of prayer part of your day?",
       "prayers": [
         "our-father",
         "sign-of-the-cross",
-        "grace-before-meals"
+        "grace-before-meals",
+        "morning-offering",
+        "night-prayer"
       ],
       "sources": [
         {
@@ -111,9 +221,31 @@
         {
           "title": "Catechism, paragraphs 2558-2565: what is prayer?",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Mark 1:35-39, Jesus prays early in the morning",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+1&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 2558-2565, 2623-2649: the forms of prayer",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "deeper": [
+        {
+          "title": "Does God hear me?",
+          "text": "Yes, but not always in the way we expect. The Catechism teaches that God always hears and always answers, although his answer is sometimes \"not yet\" or a different good than the one we asked for (Catechism 2734-2737). Jesus told us to keep asking: \"Ask, and it shall be given you\" (Matthew 7:7, Douay-Rheims). Prayer changes us, and that is often the first answer."
+        },
+        {
+          "title": "Why do Catholics pray to saints?",
+          "text": "Catholics ask saints to pray for us, just as we ask a friend to pray for us. The saints are not dead but alive in Christ, so we are still one family (Catechism 2683-2684). You will meet this in the session on Mary and the saints. For now, note that we do not pray to them as to God."
+        },
+        {
+          "title": "A five-minute start",
+          "text": "Make the Sign of the Cross. Read one sentence from a Gospel. Stay quiet for one minute and ask what it says to you. Say the Our Father slowly. End with the Sign of the Cross. Try this each morning for a week and notice what changes."
+        }
+      ]
     },
     {
       "id": "sym1-01",
@@ -1530,7 +1662,8 @@
       "summary": "In the Eucharist Jesus gives us himself: his Body and Blood, soul and divinity, under the appearance of bread and wine.",
       "prayers": [
         "o-sacrament",
-        "anima-christi"
+        "anima-christi",
+        "act-of-faith"
       ],
       "sources": [
         {
@@ -1544,33 +1677,83 @@
         {
           "title": "Catechism 1322-1419: the Eucharist",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Luke 22:14-20, the Last Supper",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+22&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1373-1381: the presence of Christ in the Eucharist",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 2",
       "lesson": [
+        "[[art:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg|Leonardo da Vinci, The Last Supper (1495-1498), Santa Maria delle Grazie, Milan. Jesus has just said that one of the twelve will betray him; the apostles react.]]",
         "The Church calls the Eucharist \"the source and summit of the Christian life\" (Catechism 1324). Every other sacrament and all the Church's work lead to it and flow from it, because the Eucharist is Jesus himself.",
         "## Jesus promised it",
         "After feeding five thousand people, Jesus said: \"I am the living bread which came down from heaven. If any man eat of this bread, he shall live for ever\" (John 6:51, Douay-Rheims). Many followers left because the teaching was hard, but Jesus did not soften it (John 6:60-69).",
+        "> I am the living bread which came down from heaven. If any man eat of this bread, he shall live for ever: and the bread that I will give, is my flesh, for the life of the world. — John 6:51, Douay-Rheims",
+        "His listeners argued: \"How can this man give us his flesh to eat?\" Jesus did not say it was a figure of speech. He said it again, more strongly: \"Except you eat the flesh of the Son of man, and drink his blood, you shall not have life in you\" (John 6:53). Many walked away. He let them go, and turned to the twelve: \"Will you also go away?\" Peter answered: \"Lord, to whom shall we go? thou hast the words of eternal life\" (John 6:67-69). The Church has stayed with Peter's answer.",
         "## Jesus gave it",
         "At the Last Supper he took bread and said, \"This is my body,\" and took the cup and said, \"This is my blood of the new testament\" (Matthew 26:26-28). He told the apostles, \"Do this in commemoration of me\" (Luke 22:19).",
+        "The four accounts of the Last Supper, in Matthew, Mark, Luke and St. Paul, agree on the heart of it. Paul wrote only about twenty years after the Resurrection: \"The chalice of benediction which we bless, is it not the communion of the blood of Christ? And the bread which we break, is it not the partaking of the body of the Lord?\" (1 Corinthians 10:16). From the beginning the first Christians \"were persevering in the doctrine of the apostles, and in the communication of the breaking of bread, and in prayers\" (Acts 2:42).",
         "## Truly present",
         "At Mass, by the words of Christ spoken by the priest and the power of the Holy Spirit, the bread and wine become the Body and Blood of Christ. They still look and taste like bread and wine, but their reality has changed. The Church calls this transubstantiation (Catechism 1373-1377).",
         "Jesus is present whole and entire, Body, Blood, soul and divinity, in each part of the consecrated host and in the cup (Catechism 1374, 1377). That is why we kneel, genuflect to the tabernacle, and keep silence in church.",
+        "Christ is present in many ways: in the gathered people, in his Word, in the priest and most of all in the Eucharistic species (Catechism 1373). The Church calls this presence \"real\", not because the others are unreal, but because here Christ is present whole and entire, God and man (Catechism 1374).",
+        "The Church does not explain this by saying it is only a symbol. But neither does she say the bread is physically changed into flesh as we would see under a microscope. The accidents (what we see, smell, taste and measure) stay. The substance (what the thing most deeply is) becomes Christ. This is the difference between appearance and reality, and it is why the Church uses the word transubstantiation, a word from the thirteenth century that gave a name to the faith of the first (Catechism 1376).",
+        "- The host is adored outside Mass too, in the tabernacle and at Eucharistic adoration (Catechism 1378-1381).",
+        "- Even a small piece of the host, and a single drop from the chalice, is the whole Christ (Catechism 1377).",
         "## A sacrifice and a meal",
         "- A sacrifice: the Mass makes present the one sacrifice of Christ on the Cross. It is not repeated, but offered again in an unbloody way (Catechism 1366-1367).",
         "- A meal: Jesus feeds us with himself, uniting us to him and to each other (Catechism 1391-1396).",
+        "Think of the Passover. The Jewish people each year remembered and shared in the night they were set free from Egypt, and the sacrifice of the lamb was eaten by the family. Jesus is the new Lamb. At Mass, the once-for-all sacrifice of Calvary is made present to us, and we are invited to eat. That is why the priest says, just before Communion, \"Behold the Lamb of God, behold him who takes away the sins of the world.\" And we answer, \"Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed\" (Matthew 8:8).",
+        "## What Communion does",
+        "- It unites us with Christ: \"He that eateth my flesh, and drinketh my blood, abideth in me, and I in him\" (John 6:56; Catechism 1391)",
+        "- It separates us from sin, and strengthens us against future sin. It wipes away venial sins and keeps us from mortal sin (Catechism 1393-1395).",
+        "- It makes us one Church, one Body. \"For we, being many, are one bread, one body, all that partake of one bread\" (1 Corinthians 10:17; Catechism 1396)",
+        "- It commits us to the poor. We cannot receive Christ in the sacrament and ignore him in the hungry (Catechism 1397).",
         "## Receiving well",
-        "Catholics prepare to receive Communion by being in a state of grace (going to Confession first after a serious sin) and fasting for one hour beforehand (Catechism 1385-1387). Until your First Communion at Easter you can come forward for a blessing or make a spiritual communion from your seat."
+        "Catholics prepare to receive Communion by being in a state of grace (going to Confession first after a serious sin) and fasting for one hour beforehand (Catechism 1385-1387). Until your First Communion at Easter you can come forward for a blessing or make a spiritual communion from your seat.",
+        "- Catholics receive in the hand or on the tongue. Before receiving, we bow, and the priest or minister says \"The Body of Christ\", and we answer \"Amen\". Amen means \"yes, I believe\".",
+        "- Only those who have received full initiation, or who are fully in communion with the Catholic Church, receive Communion. That is not a judgment on anyone else. It reflects that Communion is both a sign of union with Christ and of unity with the Church (Catechism 1398-1401). If you are a catechumen or candidate, you wait for the Easter Vigil, and the wait itself is a way of preparing.",
+        "- Your Easter obligation: all Catholics who have come to the use of reason must receive Communion at least once a year, during Easter time (Catechism 2042).",
+        "## Adoration: time with him",
+        "Many parishes offer Eucharistic adoration, an hour or more in quiet before the consecrated host. You do not need to know what to say. A farmer once told St. John Vianney, the parish priest of Ars, what he did during his long hours in church: \"I look at him, and he looks at me\" (Catechism 2715). Try it once before Easter."
       ],
-      "reflection": "Spend a few quiet minutes before the tabernacle this week. Tell Jesus what you are looking forward to about your First Communion."
+      "reflection": "Spend a few quiet minutes before the tabernacle this week. Tell Jesus what you are looking forward to about your First Communion.",
+      "deeper": [
+        {
+          "title": "Why \"Eucharist\"?",
+          "text": "The word means \"thanksgiving\", from the Greek. It echoes Jesus' own thanks over the bread and cup (Luke 22:19). The same sacrament is also called the Lord's Supper, the Breaking of Bread, Holy Communion and the Holy Sacrifice of the Mass (Catechism 1328-1332)."
+        },
+        {
+          "title": "\"The first to believe was the Church\"",
+          "text": "In the early Church, Ignatius of Antioch (died about AD 107) wrote that some heretics \"do not confess that the Eucharist is the flesh of our Saviour Jesus Christ\". From the first centuries, Christians took John 6 and the Last Supper literally. The Church did not invent the teaching in the Middle Ages; she gave it a philosophical name."
+        },
+        {
+          "title": "What about a non-Catholic at Mass?",
+          "text": "Visitors are welcome at Mass, and you can cross your arms over your chest to receive a blessing at Communion. The Orthodox and some others, whose faith in the Eucharist and priesthood is the same, may receive in certain circumstances, but that is a matter for a priest to decide (Catechism 1398-1401)."
+        },
+        {
+          "title": "Fasting before Communion",
+          "text": "The Church asks us to fast from food and drink, except water and medicine, for one hour before receiving. It is a small sign of reverence. The sick, the elderly and those caring for them are not bound by it (Catechism 1387; Code of Canon Law 919)."
+        }
+      ]
     },
     {
       "id": "sym2-03",
       "stage": "catechumenate",
       "title": "A walk through the Mass",
       "summary": "The Mass has two main parts: the Liturgy of the Word, where God speaks to us, and the Liturgy of the Eucharist, where Jesus gives himself.",
-      "prayers": [],
+      "prayers": [
+        "confiteor",
+        "apostles-creed",
+        "anima-christi",
+        "o-sacrament"
+      ],
       "sources": [
         {
           "title": "Luke 24:13-35, the road to Emmaus",
@@ -1579,30 +1762,81 @@
         {
           "title": "Catechism 1345-1355: the celebration of the Eucharist",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1345-1355: the Mass in the early Church, and the order of the celebration",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 2177-2195: the Lord's Day",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 3",
       "lesson": [
         "The Mass follows the same pattern as the road to Emmaus: Jesus explained the Scriptures to the two disciples, and then they recognized him in the breaking of the bread (Luke 24:13-35; Catechism 1346-1347). The app's Mass guide under Learn walks through every step.",
+        "[[figure:mass]]",
+        "The Mass is the same in every Catholic church in the world. Whether you are in a cathedral, a country chapel or a hospital, you will find the same four parts, and the same readings for the day. The Mass is also one of the oldest things Christians do. Around AD 155, St. Justin Martyr described a Sunday gathering in Rome with readings, a homily, prayers, the bread and wine brought forward, and Communion sent to the absent, and it is close to what we do today (Catechism 1345).",
         "## Introductory Rites",
         "We make the Sign of the Cross, the priest greets us, and we ask God's mercy in the Penitential Act (\"Lord, have mercy\"). On Sundays outside Advent and Lent we sing the Gloria, and the priest says the Opening Prayer (Collect).",
+        "- Entrance: a song or antiphon, and the procession. The priest kisses the altar, which stands for Christ.",
+        "- Greeting: \"The Lord be with you.\" And with your spirit.",
+        "- Penitential Act: we admit we need mercy (the Confiteor, or Lord, have mercy). It is not the same as Confession and does not forgive mortal sin, but it places us humbly before God.",
+        "- Collect: the priest \"collects\" the prayers of the people and offers them in one prayer.",
         "## Liturgy of the Word",
         "- First Reading: usually from the Old Testament.",
         "- Responsorial Psalm: a sung or spoken prayer from the Psalms.",
         "- Second Reading: on Sundays, from the letters of the New Testament.",
         "- Gospel: we stand, because Christ himself speaks. The Alleluia greets it (except in Lent).",
         "- Homily, Creed and Prayer of the Faithful: the priest explains the readings, we profess our faith, and we pray for the Church and the world.",
+        "The readings follow a three-year cycle for Sundays (A, B and C) and a two-year cycle on weekdays, so that over three years you hear most of the Bible. Look up next Sunday's readings in the app's Today or week page and read them before Mass. The Gospel is the high point: we stand, sign our forehead, lips and heart with a small cross, and say in our hearts \"May the Lord be in my mind, on my lips and in my heart\".",
+        "At the Creed we stand and say what the whole Church believes. The Prayer of the Faithful (the Intercessions) brings the needs of the world to God. Sunday is the day the Church specially listens and prays for others (Catechism 1349).",
         "## Liturgy of the Eucharist",
         "- Preparation of the gifts: bread and wine are brought to the altar.",
         "- Eucharistic Prayer: the heart of the Mass. It includes the Holy, Holy, Holy, the words of consecration, and the Great Amen. Most people kneel.",
         "- Communion Rite: the Our Father, the sign of peace, the Lamb of God, and Holy Communion.",
+        "### Step by step",
+        "- The priest says \"Pray, brethren...\" and we answer, \"May the Lord accept the sacrifice at your hands, for the praise and glory of his name, for our good and the good of all his holy Church.\"",
+        "- The Eucharistic Prayer begins with the dialogue \"Lift up your hearts. We lift them up to the Lord.\" The Holy, Holy, Holy joins our voices to the angels. Then the priest asks the Father to send the Holy Spirit on the gifts, and repeats Jesus' own words over the bread and the cup. The bell rings, and we adore (Catechism 1352-1354).",
+        "- After the consecration we say the Mystery of Faith, proclaiming that Christ has died, Christ is risen, Christ will come again. The prayer ends with the Great Amen, the most important Amen in the Mass. Sing it loudly.",
+        "- In the Communion Rite we pray the Our Father, offer each other a sign of peace, and sing the Lamb of God while the priest breaks the host. Then \"Behold the Lamb of God\" and our reply, \"Lord, I am not worthy...\". Those who receive Communion walk forward. Others may cross their arms for a blessing, or pray quietly in their pew (Catechism 1355).",
         "## Concluding Rites",
         "The priest blesses us and sends us out: \"Go forth, the Mass is ended,\" or \"Go in peace.\" The word Mass comes from this sending: we carry Christ into the week (Catechism 1332).",
+        "After Communion we sit or kneel in silence to thank Jesus. Many Catholics say the Anima Christi at this moment. It is a good habit to stay until the closing hymn, and not to leave early. The Mass is not finished until we are sent.",
+        "## Signs and postures",
+        "- Stand for the Gospel, the Creed, the Eucharistic acclamations and the prayers of the priest: a sign of respect and readiness.",
+        "- Sit for the first and second readings, the homily and the preparation of gifts: we listen.",
+        "- Kneel at the consecration and at other times the Church asks. It is adoration, and a sign of humility.",
+        "- If you cannot kneel or stand, you may sit. What matters is that your heart is there.",
+        "- Genuflect (touch one knee to the floor) toward the tabernacle when you enter and leave your pew, where a tabernacle is near, as we kneel to greet a king. Bow if you cannot genuflect.",
         "## Taking part",
-        "Taking part does not mean doing everything perfectly. Listen, sing, say the responses, and offer your own week to God with the bread and wine at the altar."
+        "Taking part does not mean doing everything perfectly. Listen, sing, say the responses, and offer your own week to God with the bread and wine at the altar.",
+        "\"Full, conscious and active participation\" is the Church's phrase (Sacrosanctum Concilium 14). It is more about the heart than the hands: listen, sing, answer, pray silently, and unite your week with the bread and wine at the altar. Many people find it easiest to arrive ten minutes early, to read the Sunday Gospel beforehand, and to stay after to talk to someone new.",
+        "## Three things to try",
+        "- Sit near the front once and watch the altar.",
+        "- Learn the people's responses by heart. They are in the Mass guide under Learn.",
+        "- Read the Sunday Gospel on Saturday night, and listen to how the homily speaks of it."
       ],
-      "reflection": "Next Sunday, pay attention to one part of the Mass you usually rush past. What did you notice?"
+      "reflection": "Next Sunday, pay attention to one part of the Mass you usually rush past. What did you notice?",
+      "deeper": [
+        {
+          "title": "The Mass is the same Mass",
+          "text": "The Catholic Church has many rites, such as the Roman, Byzantine and Maronite, but what the Church believes about the Eucharist is the same in all of them. A Catholic in Toronto, Kyiv or Beirut can kneel at the same mystery (Catechism 1200-1209). In Canada you will find the Mass in English, French and many other languages."
+        },
+        {
+          "title": "What about the music and silence?",
+          "text": "Music serves the prayer: the Church says sacred music is a treasure of great value (Catechism 1156-1158). Silence is just as much a part of the Mass: before it begins, after the readings, after the homily and after Communion. It is where we let the words sink in."
+        },
+        {
+          "title": "\"Why does the priest face that way?\"",
+          "text": "In some parishes the priest faces the people, and in others he stands with the people facing the altar, toward the Lord and the East, the direction from which Christ will come. Both are lawful, and in both the priest acts in the person of Christ for the whole assembly (Catechism 1348)."
+        },
+        {
+          "title": "Sunday obligation",
+          "text": "Catholics are obliged to attend Mass on Sundays and holy days of obligation unless they are ill or have a serious reason (Catechism 2180-2183). It is not a rule for its own sake. The Sunday Mass is the weekly gathering of the family around the table."
+        }
+      ]
     },
     {
       "id": "sym2-04",
@@ -1611,7 +1845,9 @@
       "summary": "Jesus heals us through two sacraments: Penance (Confession) forgives our sins, and the Anointing of the Sick strengthens the seriously ill.",
       "prayers": [
         "act-of-contrition",
-        "confiteor"
+        "act-of-contrition-short",
+        "confiteor",
+        "eternal-rest"
       ],
       "sources": [
         {
@@ -1625,33 +1861,95 @@
         {
           "title": "Catechism 1420-1532: the sacraments of healing",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Mark 2:1-12, the paralytic forgiven and healed",
+          "url": "https://www.biblegateway.com/passage/?search=Mark+2&version=NRSVCE"
+        },
+        {
+          "title": "James 5:13-16, anointing the sick",
+          "url": "https://www.biblegateway.com/passage/?search=James+5&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1499-1532: the Anointing of the Sick",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 4",
       "lesson": [
+        "[[art:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg|Rembrandt, The Return of the Prodigal Son (about 1668), Hermitage Museum, Saint Petersburg. The father's hands rest on his son's shoulders.]]",
         "Even after Baptism we still sin. Jesus knew this, so he gave us two sacraments of healing (Catechism 1420-1421).",
+        "Jesus' first public words were a call to turn back: \"The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel\" (Mark 1:15, Douay-Rheims). Repentance did not end with Baptism. The Church calls the sacrament of Penance by several names, because each shows a side of it: conversion, penance, confession, forgiveness and reconciliation (Catechism 1423-1424).",
+        "## The father who runs",
+        "Jesus told the story of a son who demanded his inheritance, wasted it, and came home hungry and ashamed with a speech prepared. The ending is the whole point:",
+        "> And rising up, he came to his father. And when he was yet a great way off, his father saw him, and was moved with compassion, and running to him fell upon his neck, and kissed him. — Luke 15:20, Douay-Rheims",
+        "The son barely begins his speech before the father interrupts. He calls for the best robe, a ring and a feast: \"because this my son was dead, and is come to life again; was lost, and is found\" (Luke 15:24). That is how God receives us in the confessional. Nothing in the story says the father made him grovel, and nothing suggests the son could have pretended nothing happened. He had to get up and go home.",
         "## Jesus forgives through the Church",
         "On Easter evening Jesus breathed on the apostles and said: \"Receive ye the Holy Ghost. Whose sins you shall forgive, they are forgiven them\" (John 20:22-23, Douay-Rheims). Priests share this power from the apostles (Catechism 1441-1445).",
+        "Jesus forgave sins himself, and the scribes asked the right question: \"Who can forgive sins, but God only?\" (Mark 2:7). Jesus showed he was God by forgiving, and then he gave the power to the men he sent. The Church has always understood that the priest does not forgive by his own power. He acts \"in the person of Christ\" (Catechism 1441-1442, 1461-1466). Think of it this way: we sinned against God and against his people, so it makes sense that God forgives us through his people.",
         "## The parts of Confession",
+        "[[figure:reconcile]]",
         "- Contrition: being truly sorry for our sins, out of love for God or fear of losing him, and resolving not to sin again (Catechism 1451-1454).",
         "- Confession: telling our sins to the priest, especially every serious (mortal) sin we remember (Catechism 1455-1458).",
         "- Absolution: the priest, acting in the person of Christ, forgives our sins (Catechism 1449).",
         "- Penance: a prayer or action to help repair the harm and heal our hearts (Catechism 1459-1460).",
+        "Each step has its own place. Before you go in, take time to examine your life in the light of the Ten Commandments and the Beatitudes. The Pray tab has an examination of conscience you can use. In the confessional, the priest will help you. He will not be shocked, and many priests hear the same things every day. You can also simply say, \"It has been a long time since my last confession,\" and he will lead you.",
+        "- You make the Sign of the Cross, and the priest welcomes you and may read a short Scripture.",
+        "- You say how long since your last Confession, then confess your sins simply and honestly. When you have finished, you can say, \"For these and all my sins, I am sorry.\"",
+        "- The priest may offer a few words of advice, and gives you a penance.",
+        "- You say an Act of Contrition, for example the one in the Pray tab.",
+        "- The priest says the words of absolution, ending \"I absolve you from your sins in the name of the Father, and of the Son, and of the Holy Spirit.\" You answer, \"Amen.\"",
+        "- You do the penance soon, and give thanks.",
         "The priest can never reveal what he hears. This is called the seal of confession, and it has no exceptions (Catechism 1467).",
+        "The Church teaches that all serious (mortal) sins must be confessed, and that everyone who has reached the age of reason should go at least once a year (Catechism 1456-1457). Going more often, for example once a month, is a great help for growing in holiness. Venial sins need not be confessed but it is good to do so (Catechism 1458).",
+        "## If you have been baptized already",
+        "Adults who were baptized as Christians before RCIA (for example as Anglicans, Lutherans, Baptists or Orthodox) make a first Confession before they are received into the Church, usually during Lent, at a time arranged by the parish. It is a gift: it tells you that before you receive Communion, your past has been forgiven, and the Easter Vigil begins a clean page. Catechumens who are not yet baptized do not go to Confession. Baptism washes away all sin and all punishment (Catechism 1263).",
         "There is a step-by-step Confession guide and an Act of Contrition in the Pray tab. People already baptized in another church usually make their first Confession before Easter.",
+        "## What Confession gives",
+        "- Reconciliation with God: the grace of friendship with him restored (Catechism 1468-1470).",
+        "- Reconciliation with the Church: our sins wound the whole body, and the priest also represents it.",
+        "- Peace and a quiet conscience, and strength against sin (Catechism 1496).",
+        "- Freedom from eternal punishment, if we had committed mortal sin.",
         "## Anointing of the Sick",
         "This sacrament is for anyone seriously ill, facing major surgery, or weakened by old age, not only for the dying (Catechism 1514-1515). The priest lays hands on the sick person and anoints their forehead and hands with blessed oil (James 5:14-15).",
-        "It gives strength, peace and courage, unites the sick person's suffering with Christ's, forgives sins, and sometimes brings bodily healing if that is good for the soul (Catechism 1520-1523)."
+        "It gives strength, peace and courage, unites the sick person's suffering with Christ's, forgives sins, and sometimes brings bodily healing if that is good for the soul (Catechism 1520-1523).",
+        "> Is any man sick among you? Let him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up: and if he be in sins, they shall be forgiven him. — James 5:14-15, Douay-Rheims",
+        "Since the Second Vatican Council the Church has emphasized that this is the sacrament of the living. It is not to be put off until the last minute, and it can be repeated if the illness gets worse or returns (Catechism 1514-1515). The Church also describes a sacrament for those near death: Viaticum, which means \"food for the journey\", is a last Holy Communion given with prayers (Catechism 1524-1525).",
+        "- Only a priest or bishop can give the Anointing (Catechism 1516).",
+        "- The oil is blessed by the bishop at the Chrism Mass during Holy Week.",
+        "- Families can call the parish at any time. Tell the priest the person is in the hospital or at home, and he will come.",
+        "Jesus healed the sick throughout the Gospels, and sent his apostles to do the same: \"And they cast out many devils, and anointed with oil many that were sick, and healed them\" (Mark 6:13). The Church continues that work, and it gives you a reason to visit the sick and pray for them."
       ],
-      "reflection": "Look at the examination of conscience in the app. What is one thing you would like Jesus to heal in you?"
+      "reflection": "Look at the examination of conscience in the app. What is one thing you would like Jesus to heal in you?",
+      "deeper": [
+        {
+          "title": "\"Why tell a priest, and not God directly?\"",
+          "text": "You can, and should, always speak to God. But Jesus chose to give his apostles a share in his authority to forgive (John 20:22-23), and God usually works through visible signs that we can see, hear and touch. The sacrament gives a certainty that private sorrow cannot: you hear the words of forgiveness spoken to you."
+        },
+        {
+          "title": "The seal of confession",
+          "text": "A priest may never reveal what he hears in Confession, even to save his own life or to avoid prison. The Church teaches that breaking the seal is among the gravest offenses a priest can commit and carries the severest penalty (Catechism 1467). This is why many people find it easier to confess than to tell a friend."
+        },
+        {
+          "title": "Mortal and venial sin, briefly",
+          "text": "A mortal sin has three conditions: grave matter, full knowledge and deliberate consent (Catechism 1857). Venial sins wound our love for God but do not break it. A person who is worried about the difference can simply ask the priest. Scrupulous people, who fear they have sinned when they have not, should also ask him: God wants us to have peace."
+        },
+        {
+          "title": "What is an indulgence?",
+          "text": "Even after sin is forgiven, there can remain a need for healing, which the Church calls temporal punishment. An indulgence is a way the Church, drawing on the merits of Christ and the saints, helps us to be healed (Catechism 1471-1479). It is not buying forgiveness, and it is not a big part of the Catholic life. You will hear about it again in the lesson on the last things."
+        }
+      ]
     },
     {
       "id": "sym2-05",
       "stage": "catechumenate",
       "title": "Matrimony and Holy Orders",
       "summary": "Matrimony and Holy Orders are sacraments of service: they give grace to build up the Church through a life given for others.",
-      "prayers": [],
+      "prayers": [
+        "hail-mary",
+        "jesus-mary-joseph"
+      ],
       "sources": [
         {
           "title": "Genesis 2:18-24, the two become one flesh",
@@ -1664,28 +1962,82 @@
         {
           "title": "Catechism 1533-1666: Holy Orders and Matrimony",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "John 2:1-11, the wedding at Cana",
+          "url": "https://www.biblegateway.com/passage/?search=John+2&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1601-1666: the sacrament of Matrimony",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1536-1589: the sacrament of Holy Orders",
+          "url": "https://www.vatican.va/archive/ENG0015/__P4R.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 5",
       "lesson": [
+        "[[art:Raffaello - Spozalizio - Web Gallery of Art.jpg|Raphael, The Marriage of the Virgin (1504), Brera Gallery, Milan. Joseph places the ring on Mary's finger while the priest joins their hands.]]",
         "Two sacraments are directed to the salvation of others: Holy Orders and Matrimony. They give a special mission in the Church and the grace to live it (Catechism 1534-1535).",
+        "Both sacraments are about giving yourself away. A man who is ordained gives his life to the whole Church, and a husband and wife give their lives to each other and to their children. In both, the Church is built up by a love that does not count the cost (Catechism 1534).",
         "## Matrimony",
         "In marriage a man and a woman give themselves to each other for their whole lives, open to children. Between baptized people this covenant is a sacrament: a sign of Christ's love for his Church (Ephesians 5:31-32; Catechism 1601).",
+        "## God made us for each other",
+        "The Bible opens and closes with a wedding. In Genesis, God sees that \"it is not good for man to be alone\" and gives Adam a partner: \"Wherefore a man shall leave father and mother, and shall cleave to his wife: and they shall be two in one flesh\" (Genesis 2:18, 24, Douay-Rheims). The last pages of Revelation show the Church as the bride of the Lamb (Revelation 19:7, 21:2). Marriage, says the Catechism, was established by God at creation and is for the good of the spouses and the begetting and education of children (Catechism 1601, 1603).",
+        "Jesus began his public ministry at a wedding in Cana (John 2:1-11), and raised marriage to the dignity of a sacrament. St. Paul called it \"a great sacrament\" because it points to Christ and his Church (Ephesians 5:32; Catechism 1613-1617). When a man and a woman make the vow in front of the Church, Christ himself joins them.",
+        "> What therefore God hath joined together, let no man put asunder. — Mark 10:9, Douay-Rheims",
+        "## What makes a marriage",
         "- The couple themselves are the ministers: they give the sacrament to each other by their free consent, with the priest or deacon as the Church's witness (Catechism 1623, 1630).",
+        "- Free consent: each person freely chooses the other, with no pressure. If consent was missing or seriously defective, the marriage is not valid (Catechism 1625-1632).",
         "- Marriage is one (faithful), lasting until death, and open to life (Catechism 1643-1654).",
         "- The family is a \"domestic church,\" the first place where children learn to pray and believe (Catechism 1655-1658).",
+        "Catholic marriage has two purposes that belong together: the good of the spouses and the openness to children. Fidelity means a single, exclusive love. Indissolubility means that a valid sacramental marriage, once consummated, cannot be dissolved by any human authority. It reflects the faithful love of Christ, who never leaves his Church (Catechism 1638-1642, 1646-1651).",
+        "### Getting married in the Church",
+        "- Preparation: most dioceses ask couples to meet with the priest and take a marriage preparation course several months in advance.",
+        "- The ceremony: vows spoken in front of a priest or deacon and two witnesses, usually during Mass. The couple exchange rings.",
+        "## If you have been married before",
         "If you are already married, or were married before, talk with your RCIA leader or priest. The parish helps each couple check their situation before Easter.",
+        "The Church presumes every marriage is valid until shown otherwise, including marriages of people who were not Catholic at the time. If someone is divorced and wants to marry again, or is now married to a person who was previously married, the parish will ask the diocesan marriage tribunal to look at whether the first marriage was valid. If the tribunal finds it was not, the Church issues a declaration of nullity. An annulment does not say the children are illegitimate, nor that the first relationship was not real. It says that something needed for the sacrament was missing at the time. This process can take months, and is one reason to speak to your RCIA team early. If you are living with someone you are not married to, talk to the priest as well. He will help you find a way forward with respect and mercy (Catechism 1650-1651).",
         "## Holy Orders",
         "Holy Orders is the sacrament through which the mission Christ gave the apostles continues in the Church. It has three degrees (Catechism 1536, 1554):",
         "- Bishops: successors of the apostles, with the fullness of the sacrament.",
         "- Priests: co-workers of the bishops, who celebrate the sacraments, preach and lead parishes.",
         "- Deacons: ordained for service, who baptize, preach, witness marriages and serve the poor.",
         "A priest acts \"in the person of Christ the Head\" when he celebrates the sacraments (Catechism 1548). Like Baptism and Confirmation, Holy Orders leaves a permanent mark.",
+        "## Jesus chose twelve",
+        "Jesus called twelve men, and sent them: \"As the Father hath sent me, I also send you\" (John 20:21, Douay-Rheims). The apostles chose helpers and successors by laying on hands, as we see in Acts 6:6 and 1 Timothy 4:14. This line has continued unbroken in the Church, and it is called apostolic succession. It is why Catholics can trust that the sacraments we receive go back to Christ (Catechism 861-862, 1555-1558).",
+        "## The priest in daily life",
+        "- He is a shepherd of souls: he prays for the parish, sits with the dying, visits the sick and listens.",
+        "- He does what only a priest can do: celebrate Mass, hear Confession, anoint the sick, and usually give absolution and blessings.",
+        "- Priests in the Latin Church are normally celibate. The Church also has married priests in the Eastern Catholic Churches, and in some cases when a married Protestant minister is received. Celibacy is a gift of the whole self to God. It is not a law of nature, and it is the Church's choice (Catechism 1579-1580).",
+        "- Only baptized men are ordained, following the way Christ chose his twelve. The Church teaches that she has no authority to change this, and that it says nothing about the dignity or holiness of women (Catechism 1577-1578).",
+        "## Every priest is a sinner",
+        "A priest is human and can fail. Because the sacraments work by Christ's power and not the priest's own goodness, a priest's sin does not take away the grace of the sacraments (Catechism 1584). Pray for your priests. They need it.",
         "## Every vocation",
-        "Every Christian has a vocation, a call from God. Whether married, ordained, in religious life or single, each of us is called to give our life in love."
+        "Every Christian has a vocation, a call from God. Whether married, ordained, in religious life or single, each of us is called to give our life in love.",
+        "There are many ways to answer God's call besides marriage and ordination: consecrated religious life (as a sister, brother or monk), a consecrated single life in the world, the single life offered to God, and the call to a particular service in the parish (Catechism 914-933). Every path includes the same command: to love as Christ loved. You do not have to know your vocation yet. Pray, serve and ask God what he has in mind, and ask your sponsor how they discovered theirs."
       ],
-      "reflection": "Pray this week for a married couple you admire, and for your parish priest."
+      "reflection": "Pray this week for a married couple you admire, and for your parish priest.",
+      "deeper": [
+        {
+          "title": "Why is a marriage between two baptized people a sacrament?",
+          "text": "Because baptism makes the two people members of Christ. Their love then becomes part of his love for the Church, and God's grace is given through it (Catechism 1617). A valid marriage between two people who are not baptized is a natural good, and the Church honors it as such. When they become Catholic, it is recognized, and becomes a sacrament if both are baptized."
+        },
+        {
+          "title": "\"What is the difference between a priest and a minister?\"",
+          "text": "The Church teaches that the ordained priesthood differs in kind, not only in degree, from the common priesthood of all the baptized (Catechism 1547). All Christians offer spiritual sacrifices and share Christ's mission. The ordained priest acts in the person of Christ the Head in a way others cannot: at Mass and in the sacraments."
+        },
+        {
+          "title": "Marriage and the domestic church",
+          "text": "The family is the first place children learn to pray, to forgive, and to love (Catechism 1655-1657). If you are married, you can bring the fruits of RCIA into your home by praying together at meals, and reading the Sunday Gospel. If you are single, your home and friendships can also be a small church."
+        },
+        {
+          "title": "Pray for vocations",
+          "text": "The Church asks all Catholics to pray for more priests, deacons, and consecrated men and women. Jesus told his disciples, \"The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest\" (Luke 10:2, Douay-Rheims)."
+        }
+      ]
     },
     {
       "id": "sym2-06",
@@ -1693,7 +2045,10 @@
       "title": "A Catholic moral vision",
       "summary": "God's commandments are not a cage but a path to happiness. Virtue and grace make that path possible.",
       "prayers": [
-        "act-of-charity"
+        "act-of-charity",
+        "act-of-hope",
+        "act-of-faith",
+        "act-of-contrition"
       ],
       "sources": [
         {
@@ -1707,17 +2062,36 @@
         {
           "title": "Catechism 1691-1876 (life in Christ) and 2052-2082 (the commandments)",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Matthew 19:16-22, the rich young man",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+19&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1749-1761: the morality of human acts",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 6",
       "lesson": [
+        "[[art:Bloch-SermonOnTheMount.jpg|Carl Bloch, The Sermon on the Mount (1877), Frederiksborg Castle, Denmark. Jesus teaches the crowd on the hillside.]]",
         "Every person wants to be happy. The Catholic moral life starts there: God made us for happiness, and he shows us the way to it (Catechism 1718-1719).",
+        "Many people think of Catholic morality as a list of forbidden things. The Church starts somewhere else: with a person, Jesus Christ, who shows us what it is to be fully human. The moral life is the way we answer his call to follow him (Catechism 1691-1698).",
         "## The Beatitudes",
         "Jesus began his Sermon on the Mount with the Beatitudes: \"Blessed are the poor in spirit… blessed are the meek… blessed are the merciful…\" (Matthew 5:3-12). They describe the face of Jesus himself and the true happiness he offers (Catechism 1716-1717).",
+        "> Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are the meek: for they shall possess the land. Blessed are they that mourn: for they shall be comforted. Blessed are they that hunger and thirst after justice: for they shall have their fill. Blessed are the merciful: for they shall obtain mercy. Blessed are the clean of heart: for they shall see God. Blessed are the peacemakers: for they shall be called the children of God. — Matthew 5:3-9, Douay-Rheims",
+        "The Beatitudes do not add up to a set of rules. They are a picture of the happiness Jesus offers and of the kind of person who receives it. The word \"blessed\" means \"happy\", but a deeper happiness than a good mood. It is being close to God. The Catechism says the Beatitudes answer the natural desire for happiness that God has placed in every heart (Catechism 1718-1719). The life of holiness is therefore not a burden but the road to joy.",
         "## Freedom and conscience",
         "- Freedom: real freedom is not doing whatever we feel like, but being able to choose the good. The more we do good, the freer we become (Catechism 1731-1733).",
         "- Conscience: the inner voice that tells us to do good and avoid evil. It must be formed by God's word and the Church's teaching, and then we must follow it (Catechism 1776-1785).",
+        "Freedom is not the power to do whatever we want. It is the power to choose good, and the more we choose good, the freer we become (Catechism 1731, 1733). Think of a pianist: years of practice give her the freedom to play the music she hears in her mind. A person who is always doing what they feel like in the moment is often not free but driven.",
+        "Conscience is sometimes treated as \"my opinion\". The Church teaches that it is a judgment of reason that tells us what is good here and now (Catechism 1778). It can be wrong, so it must be formed: by Scripture, the teaching of the Church, prayer, good advice, and an honest look at ourselves. And it must be obeyed, so no one should ever act against a certain conscience (Catechism 1790-1794).",
+        "## What makes an act good",
+        "[[figure:moral]]",
+        "Good intentions are not enough. The Church says an act is good only if the act itself is good, the reason for it is good, and the circumstances are suitable. Some acts, such as murder or adultery, are always wrong, whatever the intention, because they go against the good of the person (Catechism 1750-1761). Circumstances can make a wrong act worse or less blameworthy, but never make a wrong act right.",
+        "## The natural law and the New Law",
+        "God wrote a law into the human heart, so that everyone, believer or not, can know the basics of right and wrong. It is called the natural law (Catechism 1954-1960). Moses received the Ten Commandments to make this clear. Jesus gave the New Law, which is the Sermon on the Mount, and gave the grace of the Holy Spirit to keep it (Catechism 1965-1974).",
         "## The Ten Commandments",
         "The first three are about loving God; the other seven are about loving our neighbour (Catechism 2067). Jesus summed them up in two great commandments: love God with all your heart, and love your neighbour as yourself (Matthew 22:37-40).",
         "- I am the Lord your God: you shall not have strange gods before me.",
@@ -1730,21 +2104,58 @@
         "- You shall not bear false witness against your neighbour.",
         "- You shall not covet your neighbour's wife.",
         "- You shall not covet your neighbour's goods.",
+        "A rich young man once asked Jesus what he must do to have eternal life. Jesus said: \"keep the commandments\" (Matthew 19:17, Douay-Rheims), and the young man said he had. Then Jesus looked at him with love and invited him to follow him with all he had. The commandments are the beginning, not the end, of the road. In the Sermon on the Mount, Jesus goes deeper: not only \"thou shalt not kill\" but do not nurse anger; not only not adultery but do not look at others as objects (Matthew 5:21-28). The two great commandments are the heart of all of them: \"Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole mind... Thou shalt love thy neighbour as thyself\" (Matthew 22:37-39, Douay-Rheims).",
         "## Virtues",
         "A virtue is a firm habit of doing good (Catechism 1803).",
+        "Just as an athlete trains, a Christian builds habits. The moral life is not a string of single choices but a character grown over years (Catechism 1803-1804).",
         "- The cardinal virtues, which we grow in by practice: prudence, justice, fortitude and temperance (Catechism 1805-1809).",
         "- The theological virtues, gifts God pours into us: faith, hope and charity. The greatest of these is charity (1 Corinthians 13:13; Catechism 1812-1829).",
+        "### The four cardinal virtues in a sentence",
+        "- Prudence: seeing what is truly good in a given situation and choosing the right way to do it. It is sometimes called the charioteer of the virtues.",
+        "- Justice: giving God and neighbour what is due to them.",
+        "- Fortitude: the courage to do good when it is hard, and to endure.",
+        "- Temperance: moderation in pleasure, so that our desires serve us instead of ruling us.",
+        "A bad habit is called a vice. The seven capital sins (pride, greed, lust, envy, gluttony, anger and sloth) are the roots from which other sins grow (Catechism 1866). The answer to each is a virtue: humility, generosity, chastity, kindness, temperance, patience and diligence.",
         "## Sin and mercy",
-        "Sin is a failure to love God and neighbour. Mortal sin is a grave matter done with full knowledge and deliberate consent; it cuts us off from God's grace until we repent. Venial sin weakens our love but does not break it (Catechism 1854-1863). God's mercy is always greater than our sin."
+        "Sin is a failure to love God and neighbour. Mortal sin is a grave matter done with full knowledge and deliberate consent; it cuts us off from God's grace until we repent. Venial sin weakens our love but does not break it (Catechism 1854-1863). God's mercy is always greater than our sin.",
+        "Sin is never only private. It hurts me, it hurts others, and it hurts the body of Christ (Catechism 1868-1869). But the Church says more about grace than about sin. \"Where sin abounded, grace did more abound\" (Romans 5:20, Douay-Rheims). The sacraments, especially Confession and the Eucharist, give us help to keep going, and we start again every time we fall.",
+        "## How to grow",
+        "- Pray each day, and ask the Holy Spirit to help you see what is good.",
+        "- Examine your conscience each evening. Ask: where did I love well today, and where did I fail?",
+        "- Go to Confession regularly, and receive the Eucharist.",
+        "- Find a person who will speak the truth to you kindly: a sponsor, priest, or friend.",
+        "- Choose one virtue to practice for a month."
       ],
-      "reflection": "Which of the Beatitudes speaks to you most right now? Which virtue would you like to grow in?"
+      "reflection": "Which of the Beatitudes speaks to you most right now? Which virtue would you like to grow in?",
+      "deeper": [
+        {
+          "title": "What is the difference between a sin and a mistake?",
+          "text": "A sin is a free choice against the love of God and neighbour. A mistake is an error without that choice, or an act of ignorance that you are not responsible for. The Church teaches that we are responsible for what we do freely and with knowledge, and not for what we do under real ignorance or pressure (Catechism 1735-1737, 1860)."
+        },
+        {
+          "title": "Is the conscience always right?",
+          "text": "A person must follow their conscience, even if it is mistaken. But if they are mistaken through their own neglect, for example by never trying to learn what is right, they are still responsible (Catechism 1790-1794). That is why the Church asks us to form our conscience and not simply trust a feeling."
+        },
+        {
+          "title": "How do the Commandments look in Catholic and Protestant lists?",
+          "text": "The Catholic and Lutheran lists follow St. Augustine and divide the last commandment into two (covet the neighbour's wife, covet his goods), while most other Protestant and Jewish traditions count the bans on idols as a separate commandment. The content is the same (Catechism 2066)."
+        },
+        {
+          "title": "The works that make us holy",
+          "text": "The Church lists five precepts, the basic duties of a Catholic: attend Mass on Sundays and holy days, confess serious sins at least once a year, receive Communion at Easter, fast and abstain on the days appointed, and help provide for the needs of the Church (Catechism 2041-2043)."
+        }
+      ]
     },
     {
       "id": "sym2-07",
       "stage": "catechumenate",
       "title": "A love that lasts: discovering authentic love",
       "summary": "Real love is not just a feeling. It is a gift of self, willing the good of the other, and it comes from God who is love.",
-      "prayers": [],
+      "prayers": [
+        "act-of-charity",
+        "peace-prayer",
+        "morning-offering"
+      ],
       "sources": [
         {
           "title": "1 Corinthians 13, love is patient",
@@ -1757,33 +2168,86 @@
         {
           "title": "Catechism 2331-2359: chastity and love",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Pope Benedict XVI, Deus Caritas Est (God is Love), 2005",
+          "url": "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+        },
+        {
+          "title": "Catechism 2331-2359: the vocation to chastity",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 7",
       "lesson": [
         "The word love is used for everything from pizza to marriage. The Church helps us see what real love is, because we were made in the image of God, and \"God is love\" (1 John 4:8).",
+        "> Man cannot live without love. He remains a being that is incomprehensible for himself, his life is senseless, if love is not revealed to him, if he does not encounter love. — St. John Paul II, Redemptor Hominis 10",
         "## Love is a gift of self",
         "Love is more than a feeling, though feelings are good. To love is to will the good of another and to give ourselves for them (Catechism 1766). Jesus showed what that means: \"Greater love than this no man hath, that a man lay down his life for his friends\" (John 15:13, Douay-Rheims).",
+        "The Second Vatican Council said the same: a human being \"cannot fully find himself except through a sincere gift of himself\" (Gaudium et Spes 24). This is a paradox at the heart of Christian life: we become most ourselves by giving ourselves away. The cross is its greatest sign.",
         "## Using versus loving",
         "The opposite of love is not only hate; it is also using. Using someone means treating them as a means to get something for ourselves. Love sees each person as someone willed by God for their own sake, never as an object (Catechism 2284, 2357-2359).",
+        "John Paul II, before he was pope, wrote that the opposite of love is not hate but use (Love and Responsibility). It can happen in small ways. We use a friend who is always useful, a spouse who keeps the house, a colleague we flatter. The question to ask of any relationship is: am I treating this person as a gift I am called to serve, or as something I want to get? Love says, \"It's good that you exist\" (the philosopher Josef Pieper). Using says, \"You are good for me.\"",
+        "## Different kinds of love",
+        "The Greek language used several words where English uses only one, and the Church has used them to speak about love.",
+        "- Philia: friendship, a shared life and shared goods. Jesus called his disciples friends (John 15:15).",
+        "- Eros: the desire that draws us to beauty and to another person. It is good, and it needs to be purified and lifted, not switched off (Deus Caritas Est 3-8).",
+        "- Agape: self-giving love that wants the good of the other with no condition. It is God's own love, poured into our hearts by the Holy Spirit (Romans 5:5; Deus Caritas Est 3-8).",
+        "- Storge: the natural affection of family, such as parents and children.",
+        "Pope Benedict XVI taught that these are not rivals. Eros needs agape to become mature love, and agape needs eros to be something warm and human (Deus Caritas Est 7). A marriage that lasts has all of them.",
         "## What love looks like",
         "St. Paul describes it: love is patient and kind; it is not jealous, proud or rude; it does not seek its own interests; it bears all things, believes all things, hopes all things, endures all things (1 Corinthians 13:4-7).",
+        "> Charity is patient, is kind: charity envieth not, dealeth not perversely; is not puffed up; Is not ambitious, seeketh not her own, is not provoked to anger, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth with the truth; Beareth all things, believeth all things, hopeth all things, endureth all things. — 1 Corinthians 13:4-7, Douay-Rheims",
+        "A useful exercise is to put your own name where the word love appears: \"I am patient, I am kind, I am not jealous.\" It may feel like an accusation. That is the point. We do not yet love this way, and we do not fully love this way without Christ, who is the model. The Douay-Rheims above says \"charity\", the old English word for this kind of love, from the Latin caritas.",
         "## Made for communion",
         "God created us male and female, equal in dignity and made for each other (Genesis 1:27; Catechism 369-372). Our whole person, body and soul, is made for communion with God and with others. That is why love involves the body as well as the heart.",
+        "Catholic teaching says the body is not a tool or a costume. It is part of who I am. What I do with my body expresses and shapes my whole self (Catechism 362-365). Our male and female bodies show that we are made for a gift of self and for receiving another: to be, as the Catechism says, \"in communion\" (Catechism 2333-2335). Men and women are equal in dignity and different in a way that is meant to complement, not to compete.",
+        "## Dating, friendship and loving well",
+        "- Aim for friendship first. Ask whether you can trust the other person, whether they want the good for you, and whether you are becoming better around them.",
+        "- Look for signs of real love and signs of use: respect for your no, patience, generosity, truthfulness, and a shared faith. Be wary of pressure, jealousy and secrecy.",
+        "- Date with a goal. The Church says the time of engagement is a time of preparation and discernment, not a trial marriage (Catechism 2350).",
+        "- Keep faith at the centre: pray together, go to Mass, and talk honestly about the future.",
+        "- If you are in a relationship now, bring it into your prayer and talk to your sponsor or priest. They have heard it all.",
         "## Chastity is for everyone",
         "Chastity is the virtue that brings our desires into harmony with real love, so that we can give ourselves freely and not be ruled by our urges. Every Christian is called to it, in a way that fits their state of life: married, single, or consecrated (Catechism 2337-2349).",
+        "The word chastity can sound like a rule. The Church uses it in a positive sense: it is the virtue that lets me be whole, with my body and my heart in harmony, so that I can give myself honestly (Catechism 2337). It needs self-mastery, which is learned, and it is never achieved by willpower alone. Practical helps are prayer, Confession, friendship, keeping fit, and avoiding the occasions of sin (Catechism 2339-2341).",
         "## Where love comes from",
-        "We can only love this way with God's help. \"We love, because he first loved us\" (1 John 4:19). Prayer and the sacraments are where we receive the love we are meant to give away."
+        "We can only love this way with God's help. \"We love, because he first loved us\" (1 John 4:19). Prayer and the sacraments are where we receive the love we are meant to give away.",
+        "Everything in this lesson would be an impossible ideal if love were only our effort. The Christian message is that love comes first from God. He loved us when we were not lovable, and his Holy Spirit pours his love into us (Romans 5:5). That is why the Church tells us to pray and to go to the sacraments before we try to love better. We receive what we are to give away.",
+        "## One practice",
+        "This week, choose one person and one way to love them the way Paul describes. Do it quietly, and notice how it changes you."
       ],
-      "reflection": "Think of someone who has loved you with a self-giving love. How can you love one person like that this week?"
+      "reflection": "Think of someone who has loved you with a self-giving love. How can you love one person like that this week?",
+      "deeper": [
+        {
+          "title": "\"Love is a decision\"",
+          "text": "Feelings come and go, but a promise holds. This is why the Church teaches that marriage is a covenant, a permanent gift, and not a contract to be renewed while convenient. The feeling often follows the decision to love, not the other way round. Good marriages are built on the daily choice to serve."
+        },
+        {
+          "title": "Theology of the Body",
+          "text": "In the 1980s Pope John Paul II gave 129 short talks at the Wednesday audiences on the meaning of the human body in God's plan. They are called the Theology of the Body. He said the body \"makes visible what is invisible\" (general audience, February 20, 1980). You will hear more about them in the next session."
+        },
+        {
+          "title": "Singleness and love",
+          "text": "Not everyone marries, and the Church honors the single life and the consecrated life as vocations of love in their own right (Catechism 2348-2349, 914-933). Jesus himself lived a chaste, celibate life and showed that it is possible to be fully human and fully loving without marriage."
+        },
+        {
+          "title": "What does it mean to be made in God's image?",
+          "text": "The Church says that human beings are made in the image of God, who is a communion of persons. So we are made to love, and to be loved (Catechism 356-357, 2331). When we give ourselves honestly, we reflect something of the Trinity."
+        }
+      ]
     },
     {
       "id": "sym2-08",
       "stage": "catechumenate",
       "title": "A love that lasts: God's plan for sexuality",
       "summary": "Sexuality is a gift from God, meant to express the total, faithful and fruitful love of husband and wife.",
-      "prayers": [],
+      "prayers": [
+        "memorare",
+        "jesus-prayer",
+        "act-of-contrition-short"
+      ],
       "sources": [
         {
           "title": "Genesis 1:26-31 and 2:18-25, male and female he created them",
@@ -1796,33 +2260,80 @@
         {
           "title": "Catechism 2331-2400: the sixth commandment",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "John 4:1-26 and 8:1-11, Jesus meets sinners with mercy",
+          "url": "https://www.biblegateway.com/passage/?search=John+8&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 2360-2391: the love of husband and wife, and offences against it",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 8",
       "lesson": [
         "The Church's teaching on sexuality is often heard only as a list of rules. It is really a big yes: a yes to the dignity of the body, to faithful love, and to the gift of children.",
+        "There is a question behind every lesson on this subject: what is the human body for? The world gives many answers. The Church's answer begins in Genesis: \"God created man to his own image: to the image of God he created him: male and female he created them\" (Genesis 1:27, Douay-Rheims), and God looked at all he had made, \"and they were very good\" (Genesis 1:31).",
         "## The body speaks",
         "We do not just have bodies; we are bodies and souls together. The body is good, created by God and redeemed by Christ, and it is a temple of the Holy Spirit (1 Corinthians 6:19-20; Catechism 364).",
         "Pope St. John Paul II taught that the body has a language. Sexual union says, with the body, \"I give myself to you completely, for always.\" It speaks the truth only within marriage, where that promise has actually been made (Catechism 2360-2363).",
+        "A simple way to see it: if I say \"I give myself to you completely\" with my words but hold back in my life, I have lied. The same is true with the body. Sex, in the Church's view, is a kind of promise made without words. It is meant to say, with the whole person, what a couple says at the altar: \"I take you, for better or worse, until death.\" If the promise is not there, the body says more than the person means. That is why the Church says sexual union belongs in marriage (Catechism 2360-2365).",
         "## God's plan for married love",
         "In marriage, sexual love has two inseparable purposes (Catechism 2366-2369):",
         "- Unitive: it unites husband and wife ever more deeply in love.",
         "- Procreative: it is open to new life, so that husband and wife share in God's work of creation.",
+        "The Church calls these two purposes \"inseparable\" because a life-giving love is part of what makes the love total. We do not give everything if we hold back a part of ourselves, including our fertility (Catechism 2366). Children are not a by-product. They are, in the Catechism's words, \"the supreme gift of marriage\" (Catechism 2378).",
         "Married couples may use natural methods to space births for serious reasons, respecting both purposes; the Church teaches that contraception separates them (Catechism 2370). Parishes offer courses in natural family planning.",
+        "Natural family planning (NFP) is a way for a couple to learn their own fertility and to plan or delay a pregnancy for serious reasons, without contraception. It asks both spouses to be communicative and to practice self-control in some cycles. Many couples report it deepened their marriage. The Church also has concerns about some fertility treatments, because a child is a gift and never a product (Catechism 2373-2379). If a couple is infertile, they are not less blessed, and are called to other forms of fruitfulness, like adoption or service.",
+        "## Chastity at every stage",
+        "Chastity does not mean the absence of desire. It means desire put in order. For the married it is fidelity. For those not married it means the gift of sexual love is kept for marriage. For those consecrated to God it means living celibately for the sake of the Kingdom. The Church asks all of us to \"integrate\" our sexuality into the person (Catechism 2337, 2348-2349). Other sins against chastity include lust, masturbation, fornication, pornography and prostitution (Catechism 2351-2356). Pornography in particular turns a person into an object, and it is very easy to find. If it is a struggle for you, bring it to Confession and ask the priest for help. There is no shame in that, and many Catholics do.",
+        "## Marriage and what surrounds it",
+        "- Living together before marriage is not the Church's way, because a couple who live as husband and wife without a marriage are putting a promise into practice before it is made (Catechism 2390-2391). If you are in this situation, speak with the priest. He will help you plan and will not turn you away.",
+        "- Adultery and divorce wound the family and the children (Catechism 2380-2386). The Church teaches that a valid marriage cannot be dissolved, though spouses can sometimes separate for a serious reason. Those who are divorced are not excluded from the Church, and those who are divorced and not remarried can receive the sacraments (Catechism 1649, 2383).",
+        "- Same-sex attraction: the Catechism says people with homosexual tendencies \"must be accepted with respect, compassion, and sensitivity\" and any unjust discrimination should be avoided. The Church teaches that sexual acts belong within marriage between a man and a woman, and calls everyone, whatever their attractions, to chastity and friendship with God (Catechism 2357-2359). Every person is loved by God and welcome in the Church.",
         "## Mercy for everyone",
         "Many people have experiences or choices in their past that do not match this vision. The Church does not reject anyone. Christ's mercy in the sacrament of Penance is a new beginning, and every person is called to chastity with the help of grace (Catechism 2348-2350). Every person, whatever their situation, is to be treated with respect and love (Catechism 2358).",
+        "Jesus met a woman who had been with five husbands, and neither condemned nor approved her way of life (John 4:7-26). He met a woman caught in adultery, and said \"Neither will I condemn thee: go, and now sin no more\" (John 8:11, Douay-Rheims). Both parts matter: mercy and the invitation to change. If something in your past comes to mind as you read this, you do not have to carry it alone. Confession is the place where it is forgiven, and the priest has heard it before.",
         "## A vision worth living",
-        "This teaching protects love from being used and cheapened. It points to the greatest love of all: Christ's love for his Church, total, faithful and life-giving (Ephesians 5:25)."
+        "This teaching protects love from being used and cheapened. It points to the greatest love of all: Christ's love for his Church, total, faithful and life-giving (Ephesians 5:25).",
+        "> Husbands, love your wives, as Christ also loved the church, and delivered himself up for it. — Ephesians 5:25, Douay-Rheims",
+        "No one lives this teaching perfectly, and the Church knows it. She holds it out because she believes we are made for great love, and because most people, deep down, want it. Ask questions, read, talk to people who live it, and test it in your own experience.",
+        "## Where to go with your questions",
+        "- Your RCIA leader and sponsor, or a priest, in private.",
+        "- The Catechism, paragraphs 2331-2400, and the short summary in the Youcat.",
+        "- St. John Paul II's own writing, Love and Responsibility and the talks on the Theology of the Body."
       ],
-      "reflection": "What part of this teaching do you find beautiful? What part do you have questions about? Bring your questions to your RCIA leader."
+      "reflection": "What part of this teaching do you find beautiful? What part do you have questions about? Bring your questions to your RCIA leader.",
+      "deeper": [
+        {
+          "title": "Why does the Church teach against contraception?",
+          "text": "The Church holds that each act of marital union should stay open to life and to love, and that deliberately separating the two goes against the total gift of self (Catechism 2370). The teaching was restated in 1968 in Humanae Vitae by Pope Paul VI. Many Catholics find it hard and some do not follow it. If it troubles you, say so. The Church asks that you listen to the teaching and weigh it honestly, and a priest will help you in conscience."
+        },
+        {
+          "title": "The body is a temple",
+          "text": "\"Or know you not that your members are the temple of the Holy Ghost, who is in you, whom you have from God; and you are not your own? For you are bought with a great price. Glorify and bear God in your body\" (1 Corinthians 6:19-20, Douay-Rheims). The Christian sees the body as holy, not shameful."
+        },
+        {
+          "title": "The Church and the culture",
+          "text": "The Church's vision of sexuality often looks countercultural, and many are hurt by how it has been spoken of. Catholics are called to speak of it with clarity and love, and never with contempt (Catechism 2358). It is fine to ask why, and to find some parts hard."
+        },
+        {
+          "title": "Chastity in practice",
+          "text": "Three habits help: guard your eyes and your screens, keep good friendships, and pray a short prayer when temptation comes, such as the Jesus Prayer (Lord Jesus Christ, Son of God, have mercy on me, a sinner). Frequent Confession and the Eucharist are the main helps (Catechism 2340)."
+        }
+      ]
     },
     {
       "id": "sym2-09",
       "stage": "catechumenate",
       "title": "Catholic social teaching: a civilization of love",
       "summary": "Catholic social teaching shows how to build a society of justice and love, with special care for the poor.",
-      "prayers": [],
+      "prayers": [
+        "peace-prayer",
+        "act-of-charity",
+        "sacrifice-prayer"
+      ],
       "sources": [
         {
           "title": "Matthew 25:31-46, I was hungry and you gave me food",
@@ -1835,12 +2346,25 @@
         {
           "title": "Catechism 1877-1948 and 2401-2463",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Pope Francis, Laudato Si' (2015)",
+          "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+        },
+        {
+          "title": "Catechism 1877-1948: the human community and social justice",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 9",
       "lesson": [
         "Faith is never only between me and God. Jesus identified himself with the hungry, the stranger, the sick and the prisoner (Matthew 25:35-40). The Church's social teaching applies the Gospel to life in society.",
+        "> As long as you did it to one of these my least brethren, you did it to me. — Matthew 25:40, Douay-Rheims",
+        "Think of the scene Jesus paints: the king on his throne separating the sheep from the goats. The test is not what they believed about him but how they treated the hungry, the thirsty, the stranger, the naked, the sick and the prisoner. Those who did are surprised: \"Lord, when did we see thee hungry?\" (Matthew 25:37). The Church has taken this as an instruction for the whole of life.",
+        "## Where it comes from",
+        "The Catholic Church has always cared for the poor, from the first deacons in Acts 6 to the hospitals and schools of the Middle Ages. But the modern body of teaching began in 1891 with Pope Leo XIII's letter Rerum Novarum (\"Of New Things\"), written when factories were crowding cities and workers had no protection. Since then popes and councils have kept adding to it: Quadragesimo Anno (1931), Pacem in Terris (1963), the Second Vatican Council's Gaudium et Spes (1965), Laborem Exercens (1981), Centesimus Annus (1991), Laudato Si' (2015) and Fratelli Tutti (2020). In 2004 the Church gathered it into one book, the Compendium of the Social Doctrine of the Church.",
+        "[[figure:social]]",
         "## Key principles",
         "- The common good: the conditions that let every person and group flourish. Everyone shares responsibility for it (Catechism 1905-1912).",
         "- Solidarity: we are one human family. We are responsible for each other, especially across borders and between rich and poor (Catechism 1939-1942).",
@@ -1848,21 +2372,59 @@
         "- The preferential option for the poor: in every decision, ask how it affects the poorest and most vulnerable (Catechism 2443-2449).",
         "- The dignity of work: work is a way to share in God's creation. Workers have a right to fair wages and safe conditions (Catechism 2427-2436).",
         "- Care for creation: the earth is a gift entrusted to us for all generations (Catechism 2415-2418).",
+        "Each of these begins with the dignity of the person and with the fact that we are social by nature: \"God did not create man as a solitary being\" (Catechism 1878-1880). No one becomes who they are alone. The Church does not give a political programme or choose a party. It gives principles for Christians to bring into their own choices, in conscience, with charity and prudence.",
+        "### The common good, in a sentence",
+        "\"The sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily\" (Catechism 1906). The common good is not the greatest good for the greatest number. It asks that every person has what is needed to flourish: safe streets, education, health care, work and a voice.",
+        "### The universal destination of goods",
+        "God gave the earth to all people. Private property is good and a right, but it has a social purpose: what we own is meant to serve others as well (Catechism 2402-2406). St. John Chrysostom said, \"Not to enable the poor to share in our goods is to steal from them. The goods we possess are not ours, but theirs\" (quoted in Catechism 2446). Giving to the poor is not only generosity. It is a kind of justice.",
+        "### Subsidiarity and solidarity together",
+        "They look like opposites. Subsidiarity says, \"Don't take over what smaller groups can do.\" Solidarity says, \"Don't leave anyone behind.\" A healthy society needs both: families, neighbourhoods and local charities doing what they can, with government and larger institutions helping when they cannot. The Church asks for both freedom and help.",
         "## Works of mercy",
         "The Church lists concrete ways to love (Catechism 2447):",
         "- Corporal: feed the hungry, give drink to the thirsty, clothe the naked, shelter the homeless, visit the sick, visit the imprisoned, bury the dead.",
         "- Spiritual: instruct the ignorant, counsel the doubtful, admonish sinners, bear wrongs patiently, forgive offences willingly, comfort the afflicted, pray for the living and the dead.",
+        "The works of mercy come from Jesus' own words in Matthew 25. The Church has counted seven of each kind since the Middle Ages. The corporal works meet the needs of the body. The spiritual works meet the needs of the heart and mind, and they are sometimes harder: to counsel a doubtful friend, to forgive, to bear wrongs patiently. Mercy starts where you are. The hungry may be a neighbour, a student or a colleague.",
+        "## Charity and justice",
+        "Charity (a handout, a visit, a meal) and justice (changing the conditions that keep people poor) belong together. The Brazilian archbishop Dom Hélder Câmara put it this way: \"When I give food to the poor, they call me a saint. When I ask why they are poor, they call me a communist.\" The poor are not a problem to solve but persons to walk with. A Christian is called to do both: to feed the hungry today and to ask why there is hunger.",
+        "## Saints of social teaching",
+        "- St. Vincent de Paul: the seventeenth-century French priest who organized care for the poor, and for whom the St. Vincent de Paul Society, found in many parishes, is named.",
+        "- Bl. Frédéric Ozanam: a student in Paris who founded that society in 1833 with friends, to visit the poor in their homes.",
+        "- St. Teresa of Calcutta (Mother Teresa): founder of the Missionaries of Charity, who saw Christ in \"the distressing disguise of the poor\".",
+        "- Dorothy Day: co-founder of the Catholic Worker movement, who lived among the poor and fed them (her cause for sainthood is open).",
         "## A civilization of love",
-        "Popes have called Christians to build \"a civilization of love.\" It starts small: in families, in the parish, at work. Many parishes in Canada have a St. Vincent de Paul Society or a food bank where new Catholics can serve."
+        "Popes have called Christians to build \"a civilization of love.\" It starts small: in families, in the parish, at work. Many parishes in Canada have a St. Vincent de Paul Society or a food bank where new Catholics can serve.",
+        "In Canada you may be near a food bank, a St. Vincent de Paul conference, a Knights of Columbus council, or the Catholic organization Development and Peace (Caritas Canada), which works for justice overseas. During Lent many Canadian Catholics give to Share Lent. Many parishes have a social justice committee, and you can join it as a new Catholic."
       ],
-      "reflection": "Choose one work of mercy to do this week, and do it quietly, for Jesus."
+      "reflection": "Choose one work of mercy to do this week, and do it quietly, for Jesus.",
+      "deeper": [
+        {
+          "title": "Is Catholic social teaching left or right?",
+          "text": "Neither. It is often said to be too left for the right and too right for the left. It defends life from conception and also defends the worker and the migrant. It values private property and the family, and also says the market has limits and that the poor have a claim on us. Read each principle on its own terms and avoid attaching it to a party."
+        },
+        {
+          "title": "Care for creation",
+          "text": "In Laudato Si' (2015) Pope Francis calls the earth \"our common home\" and asks for an \"integral ecology\" where care for people and care for the earth go together. The Catechism already taught that we are stewards, not owners, of creation (Catechism 2415-2418). The climate, in his words, is a common good."
+        },
+        {
+          "title": "What does the Bible say about the poor?",
+          "text": "\"He that hath mercy on the poor, lendeth to the Lord\" (Proverbs 19:17, Douay-Rheims). The prophets warn that worship without justice is empty (Amos 5:21-24), and James says that faith without works is dead (James 2:14-17). The Church has always read the Bible this way."
+        },
+        {
+          "title": "A simple examination on social teaching",
+          "text": "Ask yourself: Do I know the name of someone who is poor? Do I waste what I have? Do I treat workers, such as cleaners, servers and drivers, with respect? Do I give regularly to the poor, beyond what is easy? Do I vote and speak with the poor in mind? It is not about guilt but about seeing."
+        }
+      ]
     },
     {
       "id": "sym2-10",
       "stage": "catechumenate",
       "title": "Catholic social teaching: the dignity of every person",
       "summary": "Every human life is sacred, from conception to natural death, because each person is made in the image of God.",
-      "prayers": [],
+      "prayers": [
+        "eternal-rest",
+        "peace-prayer",
+        "memorare"
+      ],
       "sources": [
         {
           "title": "Genesis 1:26-31, in the image of God",
@@ -1875,26 +2437,71 @@
         {
           "title": "Catechism 1700-1715 and 2258-2330",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Luke 10:25-37, the Good Samaritan",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+10&version=NRSVCE"
+        },
+        {
+          "title": "Dicastery for the Doctrine of the Faith, Dignitas Infinita (2024)",
+          "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html"
         }
       ],
       "status": "draft",
       "ref": "Symbolon Part 2: Living the Faith · Session 10",
       "lesson": [
         "The foundation of all Catholic social teaching is the dignity of the human person. Every human being is made in the image and likeness of God (Genesis 1:27) and is loved by him for their own sake (Catechism 356-357, 1700).",
+        "> Thou hast possessed my reins: thou hast protected me from my mother's womb. I will praise thee, for thou art fearfully magnified: wonderful are thy works, and my soul knoweth right well. — Psalm 138:13-14, Douay-Rheims",
+        "The Bible says it in many ways. Every human being is made \"to the image of God\" (Genesis 1:27), known before birth (Jeremiah 1:5), and worth the price of the Cross. Dignity is not earned by being useful, healthy, wealthy or clever. It is given by God, and nothing can take it away. The Catechism puts it this way: a human being is \"not just something, but someone\" (Catechism 357), from the first moment and whatever their condition. In 2024 the Church restated it in a document called Dignitas Infinita (\"infinite dignity\").",
         "## Life is sacred",
         "Human life is sacred from the moment of conception until natural death, because God alone is its Lord (Catechism 2258). That is why the Church defends life at every stage:",
         "- The unborn: the Church teaches that direct abortion is gravely wrong, and she surrounds women in difficult pregnancies with practical help and mercy (Catechism 2270-2275).",
         "- The sick, disabled and elderly: their lives have the same worth. Euthanasia and assisted suicide are contrary to the dignity of the person; good palliative care is a work of love (Catechism 2276-2283).",
         "- Every person: the Church also works against violence, poverty, racism, human trafficking and the abuse of migrants and refugees, all of which wound human dignity (Catechism 2284-2317).",
+        "## The Church's teaching, one by one",
+        "- Abortion: human life must be respected from conception. Direct abortion is gravely wrong, and the Church asks us to support mothers, families and children with real help. Many parishes provide pregnancy support, baby supplies, counselling and adoption services (Catechism 2270-2275).",
+        "- Euthanasia and assisted suicide: to end a life on purpose is wrong, even in pain. Palliative care, which eases pain, is good. So is refusing treatment that is burdensome or futile. The Church asks us to accompany the dying and not abandon them (Catechism 2276-2279).",
+        "- The death penalty: in 2018 the Catechism was updated to say that it is \"inadmissible\", because it attacks the inviolability and dignity of the person, and the Church works for its abolition (Catechism 2267).",
+        "- War and peace: war is always a failure of humanity. The Church has a just-war tradition that sets strict conditions for defending against an aggressor, and calls for peace-making and disarmament (Catechism 2307-2317).",
+        "- Migrants and refugees: the Church asks wealthier nations to welcome those fleeing danger as far as they can, and asks those who arrive to respect the laws and culture of the country that receives them (Catechism 2241). \"I was a stranger, and you took me in\" (Matthew 25:35).",
+        "- Racism and human trafficking: all are violations of dignity, and slavery, forced labour and trafficking are strictly condemned (Catechism 1935, 2414).",
+        "- Care for the disabled, the unborn and the elderly: they show us that we are not valued for our strength but because we are loved (Catechism 2276).",
+        "A phrase often used for all of this is a \"consistent ethic of life\": life is sacred at every stage, so we cannot pick some issues and ignore others. Pope Francis has warned against a \"throwaway culture\" that discards those who are not useful.",
         "## Rights and duties",
         "Because every person has dignity, every person has rights: to life, to food and shelter, to religious freedom, to work, to education. With rights come duties to respect the rights of others (Catechism 1929-1933).",
+        "Every right comes with a duty. My right to live means you must not kill me, and my duty not to kill you. The right to work means I should work well. The Church teaches that rights are not given by governments but recognized by them, because they come from the dignity God gave (Catechism 1930, Gaudium et Spes 26). When the state fails to protect the weak, the Church speaks for them.",
         "## Healing and hope",
         "Many people carry wounds connected to these questions, such as a past abortion. God's mercy is greater than any sin. In Canada, Rachel's Vineyard and parish priests offer confidential help and healing.",
+        "It would be untrue to say these questions are only ideas. Many people have had an abortion, or have walked with someone who did. Others have watched a parent die, or faced an unplanned pregnancy alone. The Church teaches firmly and also cares tenderly. In the Confession, forgiveness for any sin, including this one, is complete, and a person is given a fresh start. Rachel's Vineyard offers retreats for healing after abortion, and there is no judgment. In Canada, pregnancy care centres also help women who are pregnant and afraid.",
         "## Seeing as God sees",
         "> As long as you did it to one of these my least brethren, you did it to me. — Matthew 25:40, Douay-Rheims",
-        "Mother Teresa saw Jesus in the poorest of the poor. The challenge for each of us is to see every person, especially the one who is easy to overlook, as someone God has willed and loves."
+        "Mother Teresa saw Jesus in the poorest of the poor. The challenge for each of us is to see every person, especially the one who is easy to overlook, as someone God has willed and loves.",
+        "The Gospel is clear that we will be judged by how we saw the small and overlooked. It might be an elderly neighbour, a coworker who eats alone, a person begging at the corner, a child in a difficult family. It does not ask us to solve everything. It asks us to see one person, to say their name and to offer something real. The Good Samaritan did not fix the road to Jericho. He stopped (Luke 10:25-37). \"Go, and do thou in like manner\" (Luke 10:37, Douay-Rheims).",
+        "## Your part",
+        "- Pray for one person in a hard situation each day.",
+        "- Learn the needs in your parish: pregnancy help, a food bank, a refugee sponsorship or a visit to the elderly.",
+        "- Speak about the dignity of every person in your family, at work and online, with charity.",
+        "- Remember that the Catholic Church sees the whole person, from conception to natural death, and calls each of us to be part of that care."
       ],
-      "reflection": "Who is someone easy to overlook in your daily life? How could you show them their dignity this week?"
+      "reflection": "Who is someone easy to overlook in your daily life? How could you show them their dignity this week?",
+      "deeper": [
+        {
+          "title": "Evangelium Vitae",
+          "text": "In 1995 Pope John Paul II wrote a letter called The Gospel of Life. He describes a \"culture of death\" that measures a person by usefulness, and calls for a \"culture of life\" that welcomes every person as a gift. It is well worth reading in part, especially the first chapters."
+        },
+        {
+          "title": "\"What if a pregnancy endangers the mother?\"",
+          "text": "The Church teaches that we may never directly choose to kill an innocent person, including an unborn child. But a treatment that is needed to save a mother's life, such as removing a cancerous womb, and that has the death of the child as an unintended side effect, is not the same as a direct abortion. It is called the principle of double effect (Catechism 2270-2271, 2263). In difficult cases a doctor who shares the Church's ethics, and a priest, will help you."
+        },
+        {
+          "title": "Disability and dignity",
+          "text": "People with disabilities are not less. Many Catholic communities, such as L'Arche, live alongside people with intellectual disabilities, and say that their friends are their teachers. The Church says they have a special place in the Kingdom (Catechism 2276)."
+        },
+        {
+          "title": "\"Whatever you do to the least of these\"",
+          "text": "Mother Teresa would say it is not enough to talk about the poor. She asked her sisters to touch them. Try doing a single act in person before Easter, such as a visit, a meal or a letter. It is the quickest way to learn what this lesson means."
+        }
+      ]
     },
     {
       "id": "s26",

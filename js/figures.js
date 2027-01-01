@@ -12,6 +12,21 @@ const lines = (x, y, s, cls, lh = 17, anchor = 'start') => { const full = s.spli
 const wrap = s => { const m = s.length / 2; let i = s.lastIndexOf(' ', m + 4); if (i < 4) i = s.indexOf(' ', m); return i > 0 ? s.slice(0, i) + '|' + s.slice(i + 1) : s; };
 const ARROW = '<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="tip"/></marker></defs>';
 
+
+// A numbered column of steps joined by arrows. Each step is [name, "line one|line two"]; the step at "core" is drawn as the summit.
+const stepsFigure = (steps, label, core = -1) => {
+  const rtl = document.documentElement.dir === 'rtl', H = 66;
+  let out = ARROW;
+  steps.forEach(([name, body], i) => {
+    const y = 8 + i * H;
+    out += '<rect x="24" y="' + y + '" width="312" height="50" rx="14" class="' + (i === core ? 'core' : 'box') + '"/>' +
+      '<circle cx="' + (rtl ? 312 : 48) + '" cy="' + (y + 25) + '" r="13" class="node"/>' + txt(rtl ? 312 : 48, y + 30, String(i + 1), { cls: 'num' }) +
+      txt(190, y + 22, t(name), { cls: 'nm' }) + lines(190, y + 40, body, 'sm', 0, 'middle');
+    if (i < steps.length - 1) out += '<line x1="190" y1="' + (y + 52) + '" x2="190" y2="' + (y + H - 3) + '" class="spoke" marker-end="url(#arr)"/>';
+  });
+  return '<svg viewBox="0 0 360 ' + (steps.length * H + 2) + '" role="img" aria-label="' + esc(t(label)) + '">' + out + '</svg>';
+};
+
 const FIG = {
   // Shield of the Trinity: each Person "is" God; no Person "is not" another.
   trinity: () => {
@@ -267,6 +282,39 @@ const FIG = {
     out += rtl ? '<g style="direction:rtl">' + key + '</g>' : key;
     return '<svg viewBox="0 0 360 380" role="img" aria-label="' + esc(t('How to pray the Rosary: on the crucifix the Sign of the Cross and the Creed; an Our Father, three Hail Marys and a Glory Be; then five decades, each an Our Father, ten Hail Marys, a Glory Be and the Fatima Prayer; then the Hail, Holy Queen and the Sign of the Cross.')) + '">' + out + '</svg>';
   },
+  // Lesson 17: the order of the Mass, from the Catechism's outline (1346-1355).
+  mass: () => stepsFigure([
+    ['Introductory Rites', 'we gather, ask mercy, pray'], ['Liturgy of the Word', 'God speaks to us'],
+    ['Liturgy of the Eucharist', 'Jesus gives himself'], ['Concluding Rites', 'blessed and sent out']
+  ], 'The Mass has four parts: the Introductory Rites, the Liturgy of the Word, the Liturgy of the Eucharist and the Concluding Rites.', 2),
+  // Lesson 18: the five movements of Confession.
+  reconcile: () => stepsFigure([
+    ['Examine', 'look at my life in God\'s light'], ['Contrition', 'be sorry, and resolve to change'],
+    ['Confession', 'tell my sins to the priest'], ['Penance', 'a prayer or act to repair and heal'],
+    ['Absolution', 'Christ forgives through the priest']
+  ], 'Confession in five steps: examine, be sorry, confess, receive a penance, and receive absolution.', 4),
+  // Lesson 20: what makes an act good (Catechism 1750-1756).
+  moral: () => stepsFigure([
+    ['The act itself', 'what I choose to do'], ['My intention', 'why I do it'], ['The circumstances', 'who, when, how, what follows']
+  ], 'Three things decide whether an act is good: the act itself, the intention and the circumstances. All three must be good.', -1),
+  // Session 3: a simple pattern for prayer.
+  acts: () => stepsFigure([
+    ['Adoration', 'praise God for who he is'], ['Contrition', 'say sorry for what I have done'],
+    ['Thanksgiving', 'thank him for his gifts'], ['Supplication', 'ask for what I and others need']
+  ], 'A simple pattern for prayer: adoration, contrition, thanksgiving and supplication.', -1),
+  // Lessons 22 and 23: the principles of Catholic social teaching, all resting on the dignity of each person.
+  social: () => {
+    const rtl = document.documentElement.dir === 'rtl';
+    const cells = [['Common good', 'everyone can flourish'], ['Solidarity', 'one human family'], ['Subsidiarity', 'decide close to home'], ['The poor first', 'care for the weakest']];
+    let out = '<rect x="60" y="8" width="240" height="56" rx="28" class="core"/>' + txt(180, 32, t('Dignity of every person'), { cls: 'nm' }) + txt(180, 51, t('made in the image of God'), { cls: 'sm' });
+    cells.forEach(([name, body], i) => {
+      const col = rtl ? 1 - (i % 2) : i % 2, x = 12 + col * 172, y = 92 + Math.floor(i / 2) * 84;
+      out += '<rect x="' + x + '" y="' + y + '" width="164" height="62" rx="14" class="box"/>' +
+        txt(x + 82, y + 26, t(name), { cls: 'nm' }) + txt(x + 82, y + 46, t(body), { cls: 'sm' });
+    });
+    out += '<line x1="180" y1="64" x2="180" y2="92" class="spoke"/>';
+    return '<svg viewBox="0 0 360 260" role="img" aria-label="' + esc(t('Catholic social teaching rests on the dignity of every person. Four principles follow: the common good, solidarity, subsidiarity and care for the poor first.')) + '">' + out + '</svg>';
+  },
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -277,6 +325,11 @@ const FIG = {
 };
 
 const CAPTION = {
+  mass: 'The Mass in four movements. The word and the bread: the same pattern as the road to Emmaus (Catechism 1346-1355).',
+  reconcile: 'Five movements of the sacrament. The priest speaks the words of absolution, but it is Christ who forgives (Catechism 1449, 1451-1460).',
+  moral: 'An act is good only when the act, the intention and the circumstances are all good (Catechism 1750-1756).',
+  acts: 'You do not need all four every day. Begin with whichever is on your heart.',
+  social: 'Every principle of Catholic social teaching grows from one root: each person is made in God\'s image (Catechism 1700, 1905-1948).',
   trinity: 'Read each line out loud: "The Father is God. The Father is not the Son." Three Persons, one God.',
   faith: 'Faith uses the whole person: the mind believes, and the will trusts.',
   stool: 'Take away any one leg and the stool falls. We need all three.',
