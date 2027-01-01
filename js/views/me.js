@@ -203,7 +203,7 @@ export function settings() {
       root.querySelector('#rs').onclick = () => rf.click();
       rf.onchange = () => {
         const f = rf.files && rf.files[0]; if (!f) return;
-        f.text().then(txt => { const o = JSON.parse(txt); if (!o || o.app !== 'heartward' || !o.state) throw 0; replaceState(o.state); applySettings(); toast(t('Backup restored')); rerender(); })
+        f.text().then(txt => { const o = JSON.parse(txt); if (!o || o.app !== 'heartward' || !o.state) throw 0; const lang = state.settings.lang; replaceState(o.state); if (state.settings.lang !== lang) { location.reload(); return; } applySettings(); toast(t('Backup restored')); rerender(); })
           .catch(() => toast(t('That file is not an RCIA Companion backup')));
       };
     }
@@ -266,7 +266,9 @@ export async function offerIncoming() {
   const incoming = await readMove(location.hash);
   history.replaceState(null, '', location.pathname + location.search);
   if (!incoming) return;
-  const done = msg => { applySettings(); toast(msg); rerender(); };
+  const langBefore = state.settings.lang;
+  // Another language loads its own content, so start again on this page, as Settings does.
+  const done = msg => { if (state.settings.lang !== langBefore) { location.reload(); return; } applySettings(); toast(msg); rerender(); };
   if (!hasSavedData()) { replaceState(incoming); return done(t('Your progress has moved here')); }
   const wrap = document.createElement('div');
   wrap.className = 'sheet-wrap';

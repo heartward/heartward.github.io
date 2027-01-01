@@ -69,11 +69,12 @@ export const HOME = 'https://rcia.app';
 export const OLD_HOST = 'heartward.github.io';
 const unb64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
 const pipe = (bytes, stream) => new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer().then(b => new Uint8Array(b));
+// 'deflate' rather than 'deflate-raw': Chromium 80 to 102 has CompressionStream without the raw format.
 // String.fromCharCode takes its arguments on the stack, so long payloads are turned into text in slices.
 const b64 = bytes => { let s = ''; for (let i = 0; i < bytes.length; i += 8192) s += String.fromCharCode(...bytes.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
 export async function moveLink() {
   const raw = new TextEncoder().encode(JSON.stringify({ app: 'heartward', state }));
-  const packed = typeof CompressionStream === 'function' ? await pipe(raw, new CompressionStream('deflate-raw')) : null;
+  const packed = typeof CompressionStream === 'function' ? await pipe(raw, new CompressionStream('deflate')) : null;
   return HOME + '/#move=' + (packed ? 'z.' + b64(packed) : 'p.' + b64(raw));
 }
 // The saved data in a #move= fragment, or null when the fragment is not one.
@@ -82,7 +83,7 @@ export async function readMove(hash) {
   if (!m) return null;
   try {
     let bytes = unb64(m[2]);
-    if (m[1] === 'z') bytes = await pipe(bytes, new DecompressionStream('deflate-raw'));
+    if (m[1] === 'z') bytes = await pipe(bytes, new DecompressionStream('deflate'));
     const o = JSON.parse(new TextDecoder().decode(bytes));
     return o && o.app === 'heartward' && o.state && typeof o.state === 'object' ? merge(defaults(), o.state) : null;
   } catch (e) { return null; }
@@ -92,21 +93,25 @@ export function hasSavedData(s = state) {
   const blank = defaults();
   return Object.keys(blank).some(k => !['settings', 'updated', 'introDone'].includes(k) && JSON.stringify(s[k]) !== JSON.stringify(blank[k]));
 }
-// Keep everything from both sides. Where both hold the same entry, the entry already here stays, except journal
-// text, which is joined so neither side's words are lost.
+// Keep everything from both sides. Where both hold the same entry, the entry already here stays, except the text a
+// person wrote (TEXT_KEYS, and Lectio notes, which are stored by step), which is joined so neither side's words are
+// lost, and a quiz score, where the better one is kept.
+const TEXT_KEYS = ['notes', 'questions', 'note', 'asks'];
 export function mergeStates(mine, incoming) {
   const join = (a, b) => (a && b && a !== b ? a + '\n\n' + b : a || b || '');
-  const walk = (a, b, path) => {
+  const walk = (a, b, path, key) => {
+    if (path.startsWith('.lectio.') && Array.isArray(a) && Array.isArray(b)) return Array.from({ length: Math.max(a.length, b.length) }, (_, i) => join(a[i], b[i]));
     if (Array.isArray(a) && Array.isArray(b)) { const seen = new Set(a.map(x => JSON.stringify(x))); return a.concat(b.filter(x => !seen.has(JSON.stringify(x)))); }
     if (a && b && typeof a === 'object' && typeof b === 'object' && !Array.isArray(a)) {
       const out = Object.assign({}, a);
-      for (const k of Object.keys(b)) out[k] = k in a ? walk(a[k], b[k], path + '.' + k) : b[k];
+      for (const k of Object.keys(b)) out[k] = k in a ? walk(a[k], b[k], path + '.' + k, k) : b[k];
       return out;
     }
-    if (path.startsWith('.journal.') && typeof a === 'string') return join(a, b);
+    if (typeof a === 'string' && typeof b === 'string' && TEXT_KEYS.includes(key)) return join(a, b);
+    if (path.startsWith('.quiz.') && typeof a === 'number' && typeof b === 'number') return Math.max(a, b);
     return a === '' || a === null || a === undefined || a === false ? b : a;
   };
-  const out = walk(mine, incoming, '');
+  const out = walk(mine, incoming, '', '');
   out.settings = mine.settings;
   out.updated = mine.updated || incoming.updated;
   return out;

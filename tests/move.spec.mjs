@@ -1,4 +1,4 @@
-// The move of saved data from heartward.github.io to rcia.app (RCIA-7): a browser keeps data per address, so the old
+// The move of saved data from heartward.github.io to rcia.app: a browser keeps data per address, so the old
 // address hands its data to the new one in the link's fragment and rcia.app asks before replacing or merging.
 // Both real hostnames are served from this folder, so each is its own browser origin with its own localStorage.
 import { test, expect } from '@playwright/test';
@@ -11,10 +11,11 @@ const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const sessions = JSON.parse(readFileSync(join(root, 'content/en/sessions.json'), 'utf8')).sessions;
 const prayers = JSON.parse(readFileSync(join(root, 'content/en/prayers.json'), 'utf8'));
 const [s1, s2] = sessions, [p1, p2] = prayers;
+test.skip(!!process.env.BASE_URL, 'serves both addresses from this checkout, so it does not run against a deployed copy');
 const OLD = 'https://heartward.github.io', NEW = 'https://rcia.app', KEY = 'heartward:v1';
 
-const oldData = { done: { [s1.id]: '2026-10-04' }, learned: { [p1.id]: true }, journal: { [s1.id]: { notes: 'The Lord meets me in the ordinary.', questions: '', updated: '2026-10-04' } } };
-const phoneData = { done: { [s2.id]: '2026-10-11' }, learned: { [p2.id]: true }, journal: { [s1.id]: { notes: 'Phone note for the same session.', questions: '', updated: '2026-10-11' } } };
+const oldData = { done: { [s1.id]: '2026-10-04' }, learned: { [p1.id]: true }, sponsor: { asks: 'Moved question', notes: '' }, lectio: { '2026-10-04': ['moved step one', 'moved step two'] }, quiz: { [s1.id]: 9 }, journal: { [s1.id]: { notes: 'The Lord meets me in the ordinary.', questions: '', updated: '2026-10-04' } } };
+const phoneData = { done: { [s2.id]: '2026-10-11' }, learned: { [p2.id]: true }, sponsor: { asks: 'Phone question', notes: 'Phone note' }, lectio: { '2026-10-04': ['phone step one'] }, quiz: { [s1.id]: 6 }, journal: { [s1.id]: { notes: 'Phone note for the same session.', questions: '', updated: '2026-10-11' } } };
 
 async function browserFor(browser) {
   const context = await browser.newContext({ serviceWorkers: 'block' });
@@ -88,6 +89,10 @@ test('rcia.app with data asks once; Merge keeps both, Replace keeps the moved da
   const merged = await read(page);
   expect(Object.keys(merged.learned).sort()).toEqual([p1.id, p2.id].sort());
   expect(merged.journal[s1.id].notes).toBe(phoneData.journal[s1.id].notes + '\n\n' + oldData.journal[s1.id].notes);
+  expect(merged.journal[s1.id].updated).toBe(phoneData.journal[s1.id].updated);
+  expect(merged.sponsor).toEqual({ asks: 'Phone question\n\nMoved question', notes: 'Phone note' });
+  expect(merged.lectio['2026-10-04']).toEqual(['phone step one\n\nmoved step one', 'moved step two']);
+  expect(merged.quiz[s1.id]).toBe(9);
   await page.close();
 
   page = await open();
@@ -125,5 +130,30 @@ test('the share page points at rcia.app, and only the old address offers the mov
   await expect(page.locator('#move')).toHaveCount(1);
   await page.goto(OLD + '/#/share');
   await expect(page.locator('#qr')).toHaveAttribute('aria-label', /https:\/\/rcia\.app\/#\/welcome$/);
+  await context.close();
+});
+
+test('a moved Persian setting starts the app over so the content is Persian too', async ({ browser }) => {
+  const persian = { ...oldData, settings: { lang: 'fa' } };
+  const source = await browserFor(browser);
+  const old = await source.newPage();
+  await old.goto(OLD + '/');
+  await seed(old, persian);
+  await old.goto(OLD + '/#/me');
+  await old.reload();
+  const urls = [];
+  old.on('framenavigated', f => { if (f === old.mainFrame()) urls.push(f.url()); });
+  await old.locator('#move').click();
+  await old.waitForURL(u => u.origin === NEW);
+  const link = urls.find(u => u.startsWith(NEW));
+  await source.close();
+
+  const context = await browserFor(browser);
+  const page = await context.newPage();
+  const fetched = [];
+  page.on('request', r => fetched.push(r.url()));
+  await page.goto(link);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'fa');
+  await expect.poll(() => fetched.some(u => u.includes('/content/fa/sessions.json'))).toBe(true);
   await context.close();
 });

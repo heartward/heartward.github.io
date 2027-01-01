@@ -94,7 +94,7 @@ GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and on `m
 - `npm run check`: every JSON file parses, the ids content files point at exist (session stages and prayers, the prayer of each Bible study and plan day), `sw.js` lists every file the app runs on and each listed file exists, `deploy/site-files` ships all of them, and every script parses.
 - `npm run lint`: ShellCheck on the shell scripts, and actionlint on the workflow.
 - `npm run test:deploy`: the server's deploy receiver (needs Linux, as on the server).
-- `npm run smoke`: Playwright opens the app on a phone-sized Chromium, draws each main tab and a lesson, and fails on any error. `BASE_URL=https://rcia.app npm run smoke` runs it against the live site.
+- `npm run smoke`: Playwright opens the app on a phone-sized Chromium, draws each main tab and a lesson, and fails on any error. `BASE_URL=https://rcia.app npm run smoke` runs it against the live site, except `tests/move.spec.mjs`, which serves both addresses from this checkout and is skipped there.
 
 To run them locally: `npm ci`, `npx playwright install chromium`, then the commands above.
 
