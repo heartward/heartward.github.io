@@ -17,6 +17,9 @@ site_tar() { # the real site, as scripts/deploy.sh sends it
   # shellcheck disable=SC2046 # one path per word
   tar -c -f - -C "$repo" $(grep -v -e '^#' -e '^$' "$repo/deploy/site-files")
 }
+send_folder() { tar -c -f - -C "$1" . | "$receive" 2>/dev/null; }
+send_text() { printf 'not a tar' | "$receive" 2>/dev/null; }
+refused() { ! "$@"; }
 served() { readlink "$RCIA_ROOT/current"; }
 releases() { find "$RCIA_ROOT/releases" -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' '; }
 
@@ -27,13 +30,13 @@ check 'the published copy is the site byte for byte' cmp -s "$repo/sw.js" "$RCIA
 check 'the published copy has the content files' test -f "$RCIA_ROOT/current/content/en/sessions.json"
 
 mkdir -p "$work/no-sw" && cp "$repo/index.html" "$work/no-sw/"
-check 'refuses an upload without sw.js' bash -c '! tar -c -f - -C "$1" . | "$2" 2>/dev/null' _ "$work/no-sw" "$receive"
+check 'refuses an upload without sw.js' refused send_folder "$work/no-sw"
 check 'keeps serving the last good copy after a refusal' test "$(served)" = "$first"
 check 'leaves no folder behind for a refused upload' test "$(releases)" = 1
 
 mkdir -p "$work/link" && cp "$repo/index.html" "$repo/sw.js" "$work/link/" && ln -s /etc/passwd "$work/link/passwd"
-check 'refuses an upload holding a symbolic link' bash -c '! tar -c -f - -C "$1" . | "$2" 2>/dev/null' _ "$work/link" "$receive"
-check 'refuses what is not a tar' bash -c '! printf "not a tar" | "$1" 2>/dev/null' _ "$receive"
+check 'refuses an upload holding a symbolic link' refused send_folder "$work/link"
+check 'refuses what is not a tar' refused send_text
 check 'still serves the first copy' test "$(served)" = "$first"
 
 for _ in 1 2 3 4; do last=$(site_tar | "$receive"); done
