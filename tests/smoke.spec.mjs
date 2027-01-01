@@ -21,7 +21,7 @@ test('the app opens without a sign-in and draws its main tabs and a lesson', asy
 
   for (const [tab, title] of [['journey', 'Journey'], ['pray', 'Pray'], ['learn', 'Learn'], ['me', 'Me']]) {
     await page.locator(`#tabbar a[data-tab="${tab}"]`).click();
-    await expect(page).toHaveTitle(`${title} · Heartward`);
+    await expect(page).toHaveTitle(`${title} · RCIA Companion`);
     await expect(page.locator('#tabbar a[aria-current="page"]')).toHaveAttribute('data-tab', tab);
     await expect(page.locator('#view h1, #view h2').first()).toBeVisible();
   }
