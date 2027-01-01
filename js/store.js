@@ -94,7 +94,7 @@ export function hasSavedData(s = state) {
   return Object.keys(blank).some(k => !['settings', 'updated', 'introDone'].includes(k) && JSON.stringify(s[k]) !== JSON.stringify(blank[k]));
 }
 // Keep everything from both sides. Where both hold the same entry, the entry already here stays, except the text a
-// person wrote (TEXT_KEYS, and Lectio notes, which are stored by step), which is joined so neither side's words are
+// person wrote (TEXT_KEYS, Lectio notes, which are stored by step, and the Lenten promises), which is joined so neither side's words are
 // lost, and a quiz score, where the better one is kept.
 const TEXT_KEYS = ['notes', 'questions', 'note', 'asks'];
 export function mergeStates(mine, incoming) {
@@ -107,13 +107,12 @@ export function mergeStates(mine, incoming) {
       for (const k of Object.keys(b)) out[k] = k in a ? walk(a[k], b[k], path + '.' + k, k) : b[k];
       return out;
     }
-    if (typeof a === 'string' && typeof b === 'string' && TEXT_KEYS.includes(key)) return join(a, b);
+    if (typeof a === 'string' && typeof b === 'string' && (TEXT_KEYS.includes(key) || path.includes('._promises.'))) return join(a, b);
     if (path.startsWith('.quiz.') && typeof a === 'number' && typeof b === 'number') return Math.max(a, b);
     return a === '' || a === null || a === undefined || a === false ? b : a;
   };
   const out = walk(mine, incoming, '', '');
   out.settings = mine.settings;
-  out.updated = mine.updated || incoming.updated;
   return out;
 }
 

@@ -14,8 +14,8 @@ const [s1, s2] = sessions, [p1, p2] = prayers;
 test.skip(!!process.env.BASE_URL, 'serves both addresses from this checkout, so it does not run against a deployed copy');
 const OLD = 'https://heartward.github.io', NEW = 'https://rcia.app', KEY = 'heartward:v1';
 
-const oldData = { done: { [s1.id]: '2026-10-04' }, learned: { [p1.id]: true }, sponsor: { asks: 'Moved question', notes: '' }, lectio: { '2026-10-04': ['moved step one', 'moved step two'] }, quiz: { [s1.id]: 9 }, journal: { [s1.id]: { notes: 'The Lord meets me in the ordinary.', questions: '', updated: '2026-10-04' } } };
-const phoneData = { done: { [s2.id]: '2026-10-11' }, learned: { [p2.id]: true }, sponsor: { asks: 'Phone question', notes: 'Phone note' }, lectio: { '2026-10-04': ['phone step one'] }, quiz: { [s1.id]: 6 }, journal: { [s1.id]: { notes: 'Phone note for the same session.', questions: '', updated: '2026-10-11' } } };
+const oldData = { done: { [s1.id]: '2026-10-04' }, learned: { [p1.id]: true }, sponsor: { asks: 'Moved question', notes: '' }, seasons: { 'lent-2027': { _promises: { p: 'moved prayer promise', f: '', g: 'moved giving promise' } } }, lectio: { '2026-10-04': ['moved step one', 'moved step two'] }, quiz: { [s1.id]: 9 }, journal: { [s1.id]: { notes: 'The Lord meets me in the ordinary.', questions: '', updated: '2026-10-04' } } };
+const phoneData = { done: { [s2.id]: '2026-10-11' }, learned: { [p2.id]: true }, sponsor: { asks: 'Phone question', notes: 'Phone note' }, seasons: { 'lent-2027': { _promises: { p: 'phone prayer promise', f: 'phone fasting promise', g: '' } } }, lectio: { '2026-10-04': ['phone step one'] }, quiz: { [s1.id]: 6 }, journal: { [s1.id]: { notes: 'Phone note for the same session.', questions: '', updated: '2026-10-11' } } };
 
 async function browserFor(browser) {
   const context = await browser.newContext({ serviceWorkers: 'block' });
@@ -93,6 +93,7 @@ test('rcia.app with data asks once; Merge keeps both, Replace keeps the moved da
   expect(merged.sponsor).toEqual({ asks: 'Phone question\n\nMoved question', notes: 'Phone note' });
   expect(merged.lectio['2026-10-04']).toEqual(['phone step one\n\nmoved step one', 'moved step two']);
   expect(merged.quiz[s1.id]).toBe(9);
+  expect(merged.seasons['lent-2027']._promises).toEqual({ p: 'phone prayer promise\n\nmoved prayer promise', f: 'phone fasting promise', g: 'moved giving promise' });
   await page.close();
 
   page = await open();
