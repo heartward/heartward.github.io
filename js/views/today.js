@@ -4,7 +4,7 @@ import { icon } from '../icons.js';
 import { esc, t, fmtDate, parseISO, tile } from '../ui.js';
 import { season, seasonColor, upcoming, rosaryForDay } from '../liturgy.js';
 import { progress, nextSession, sessionNo } from './journey.js';
-import { daysToVigil } from './extras.js';
+import { daysToVigil, readyLeft } from './extras.js';
 import { todayCard } from './daily.js';
 import { todayCard as seasonCard, lentCard, adventMass, christmasMass } from './season.js';
 
@@ -37,6 +37,9 @@ export function view() {
 
   const nv = daysToVigil();
   if (nv >= 0) html += '<a class="countdown-strip" href="#/rites">' + icon('candle') + '<span><strong>' + (nv > 1 ? nv + ' ' + esc(t('days')) : nv === 1 ? esc(t('Tomorrow')) : esc(t('Tonight'))) + '</strong> ' + esc(t('to the Easter Vigil')) + '</span><span class="chev">' + icon('chevron') + '</span></a>';
+
+  const rl = readyLeft(now);
+  if (rl && rl.left > 0) html += '<a class="countdown-strip" href="#/rites">' + icon('check') + '<span><strong>' + rl.left + ' ' + esc(rl.left === 1 ? t('item left') : t('items left')) + '</strong> ' + esc(t('before')) + ' ' + esc(rl.next.name) + '</span><span class="chev">' + icon('chevron') + '</span></a>';
 
   // Anniversary or feast-day banner
   const md = localISO(now).slice(5);
