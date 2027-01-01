@@ -603,6 +603,23 @@
         "prayer": "nicene-creed"
       },
       {
+        "id": "faithful",
+        "name": "Prayer of the Faithful",
+        "group": "Liturgy of the Word",
+        "posture": "stand",
+        "lines": [
+          {
+            "who": "Reader",
+            "text": "Let us pray to the Lord."
+          },
+          {
+            "who": "People",
+            "text": "Lord, hear our prayer."
+          }
+        ],
+        "note": "The people answer after each intention. The wording of the answer can differ from parish to parish."
+      },
+      {
         "id": "gifts",
         "name": "Preparation of the gifts",
         "group": "Liturgy of the Eucharist",
