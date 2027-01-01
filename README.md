@@ -2,7 +2,7 @@
 
 A free, offline companion for people walking the journey into the Catholic faith (RCIA), and for those who come back to it.
 
-Live at **https://heartward.github.io** (GitHub Pages, deployed from `main`) and on the staging server at **https://rcia.app** (deployed from `main` after the checks pass; public, no sign-in).
+Live at **https://rcia.app** (deployed from `main` after the checks pass; public, no sign-in). **https://heartward.github.io** (GitHub Pages, deployed from `main`) keeps serving the same code. A browser keeps saved data per address, so on heartward.github.io the Me tab has a Move to rcia.app button that opens rcia.app with the saved data in the link fragment, which no server receives. rcia.app takes it straight away when nothing is saved there, and otherwise asks whether to merge or replace.
 
 ## What is inside
 

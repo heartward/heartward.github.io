@@ -257,7 +257,7 @@ export function reminder() {
       const now = new Date();
       root.querySelector('#daily').onclick = () => {
         state.settings.reminder = root.querySelector('#rtime').value || '08:00'; save();
-        download('rcia-companion-daily-prayer.ics', ics([{ date: now, time: state.settings.reminder, rrule: 'FREQ=DAILY', title: t('Time to pray'), desc: t('A few minutes with God. Open RCIA Companion: https://heartward.github.io'), alarm: true }]), 'text/calendar');
+        download('rcia-companion-daily-prayer.ics', ics([{ date: now, time: state.settings.reminder, rrule: 'FREQ=DAILY', title: t('Time to pray'), desc: t('A few minutes with God. Open RCIA Companion: https://rcia.app'), alarm: true }]), 'text/calendar');
         toast(t('Open the downloaded file to add it'));
       };
       root.querySelector('#sunday').onclick = () => {

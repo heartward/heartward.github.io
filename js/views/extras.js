@@ -103,7 +103,7 @@ export function rites() {
       const a = root.querySelector('#acc-date');
       if (a) a.onchange = () => { state.rites.acceptance = a.value; save(); toast(t('Saved')); rerender(); };
       root.querySelector('#rics').onclick = () => {
-        const desc = 'https://heartward.github.io/#/rites';
+        const desc = 'https://rcia.app/#/rites';
         const ev = [{ date: R.lent1, title: 'Rite of Election (first Sunday of Lent)', desc }]
           .concat(R.scrutinies.map((d, i) => ({ date: d, title: ['First', 'Second', 'Third'][i] + ' Scrutiny', desc })))
           .concat([{ date: R.vigil, title: 'Easter Vigil', desc }]);
