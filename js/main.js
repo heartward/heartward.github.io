@@ -1,5 +1,5 @@
 import { loadData, data } from './data.js';
-import { state } from './store.js';
+import { state, save } from './store.js';
 import { icon } from './icons.js';
 import { t, isRTL, localizeDigits } from './ui.js';
 import { stop as stopSpeech } from './speech.js';
@@ -45,10 +45,38 @@ export function applySettings() {
   const r = document.documentElement, s = state.settings;
   if (s.theme === 'system') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', s.theme);
   if (s.size === 'normal') r.removeAttribute('data-size'); else r.setAttribute('data-size', s.size);
+  syncThemeColor(s.theme);
   r.lang = s.lang || 'en';
   r.dir = isRTL() ? 'rtl' : 'ltr';
   renderChrome();
 }
+
+const THEME_COLOR = { light: '#f2f0e9', dark: '#0c1310' };
+const systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+const effectiveMode = () => state.settings.theme === 'system' ? (systemDark && systemDark.matches ? 'dark' : 'light') : state.settings.theme;
+
+// The two theme-color metas follow the system; an explicit choice must win over them, so both carry the chosen color.
+function syncThemeColor(theme) {
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
+    const own = /dark/.test(m.media) ? 'dark' : 'light';
+    m.content = THEME_COLOR[theme === 'system' ? own : theme];
+  });
+}
+
+function renderThemeButton() {
+  const b = document.getElementById('theme-btn');
+  const dark = effectiveMode() === 'dark';
+  b.innerHTML = icon(dark ? 'sun' : 'moon');
+  b.setAttribute('aria-label', t(dark ? 'Switch to light theme' : 'Switch to dark theme'));
+}
+
+document.getElementById('theme-btn').addEventListener('click', () => {
+  state.settings.theme = effectiveMode() === 'dark' ? 'light' : 'dark';
+  save(); applySettings();
+  // The open Settings page keeps its own Appearance control; a full render would drop typing on other pages.
+  document.querySelectorAll('[data-k="theme"]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.settings.theme)));
+});
+if (systemDark) systemDark.addEventListener('change', () => { if (state.settings.theme === 'system') applySettings(); });
 
 function renderChrome() {
   const tabs = [['#/', 'home', 'Today', 'today'], ['#/journey', 'road', 'Journey', 'journey'], ['#/pray', 'candle', 'Pray', 'pray'], ['#/learn', 'book', 'Learn', 'learn'], ['#/me', 'user', 'Me', 'me']];
@@ -59,6 +87,7 @@ function renderChrome() {
   document.querySelector('.skip').textContent = t('Skip to content');
   const s = document.getElementById('search-btn');
   s.innerHTML = icon('search'); s.setAttribute('aria-label', t('Search'));
+  renderThemeButton();
 }
 
 // The church name comes from the parish setting, never the code, so a parish can change it; the person's own entry wins.

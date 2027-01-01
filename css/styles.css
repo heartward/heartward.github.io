@@ -1,24 +1,26 @@
-/* RCIA Companion — warm candlelight palette, light and dark */
+/* RCIA Companion — Basilica palette, light and dark. Emerald and brass. Dark values live once in the block below and again in the Auto media query. */
 :root {
-  --bg: #f6f0e5;
-  --bg-2: #efe5d3;
-  --surface: #fffbf4;
-  --surface-2: #f3eadb;
-  --text: #22263a;
-  --muted: #61667a;
-  --faint: #616471;
-  --line: #e6dac5;
-  --accent: #9e5f12;
-  --accent-ink: #8a520c;
-  --accent-soft: #f7e3c2;
-  --glow: #f2b544;
-  --glow-soft: rgba(242, 181, 68, .35);
-  --unlit: #d9cdb8;
+  --bg: #f2f0e9;
+  --bg-2: #e9e6db;
+  --surface: #fffdf8;
+  --surface-2: #e9e6db;
+  --text: #1b2620;
+  --muted: #58655d;
+  --faint: #5e6a63;
+  --line: #dfdbcd;
+  --accent: #1e5a45;
+  --accent-ink: #194c3a;
+  --accent-soft: #dbeae2;
+  --glow: #c79d4c;
+  --glow-soft: rgba(199, 157, 76, .35);
+  --hero-a: #1f4034;
+  --hero-b: #10241c;
+  --unlit: #d3cfbf;
   --ok: #2f6a4a;
   --ok-soft: #dcefe3;
-  --night: #1f2338;
-  --shadow-sm: 0 1px 2px rgba(70, 45, 10, .06);
-  --shadow: 0 1px 2px rgba(70, 45, 10, .05), 0 6px 20px rgba(70, 45, 10, .07);
+  --night: #10241c;
+  --shadow-sm: 0 1px 2px rgba(20, 40, 30, .06);
+  --shadow: 0 1px 2px rgba(20, 40, 30, .05), 0 6px 20px rgba(20, 40, 30, .07);
   --r: 18px;
   --r-sm: 12px;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -28,32 +30,36 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #13151d;
-  --bg-2: #181b25;
-  --surface: #1d2029;
-  --surface-2: #262a35;
-  --text: #ede8de;
-  --muted: #a9aab3;
-  --faint: #9a9ca6;
-  --line: #2f3340;
-  --accent: #e7a84a;
-  --accent-ink: #f3c27a;
-  --accent-soft: #3a2f1d;
-  --glow: #f2b544;
-  --glow-soft: rgba(242, 181, 68, .28);
-  --unlit: #3a3f4d;
+  --bg: #0c1310;
+  --bg-2: #1c2922;
+  --surface: #141e19;
+  --surface-2: #1c2922;
+  --text: #e7efe9;
+  --muted: #a4b2aa;
+  --faint: #95a39b;
+  --line: #26352d;
+  --accent: #d0ab5f;
+  --accent-ink: #e4c383;
+  --accent-soft: #2c2a1b;
+  --glow: #d0ab5f;
+  --glow-soft: rgba(208, 171, 95, .3);
+  --hero-a: #183429;
+  --hero-b: #0a1812;
+  --unlit: #2f4036;
   --ok: #7cc49a;
   --ok-soft: #1f3529;
+  --night: #0a1812;
   --shadow-sm: none;
   --shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #13151d; --bg-2: #181b25; --surface: #1d2029; --surface-2: #262a35;
-    --text: #ede8de; --muted: #a9aab3; --faint: #9a9ca6; --line: #2f3340;
-    --accent: #e7a84a; --accent-ink: #f3c27a; --accent-soft: #3a2f1d;
-    --glow-soft: rgba(242, 181, 68, .28); --unlit: #3a3f4d; --ok: #7cc49a; --ok-soft: #1f3529;
+    --bg: #0c1310; --bg-2: #1c2922; --surface: #141e19; --surface-2: #1c2922;
+    --text: #e7efe9; --muted: #a4b2aa; --faint: #95a39b; --line: #26352d;
+    --accent: #d0ab5f; --accent-ink: #e4c383; --accent-soft: #2c2a1b;
+    --glow: #d0ab5f; --glow-soft: rgba(208, 171, 95, .3); --hero-a: #183429; --hero-b: #0a1812;
+    --unlit: #2f4036; --ok: #7cc49a; --ok-soft: #1f3529; --night: #0a1812;
     --shadow-sm: none; --shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 8px 24px rgba(0, 0, 0, .35);
     color-scheme: dark;
   }
@@ -100,6 +106,7 @@ svg.i { width: 1.25em; height: 1.25em; flex: none; stroke: currentColor; fill: n
 }
 .icon-btn:hover { background: var(--surface-2); }
 .topbar .icon-btn { flex: none; } /* a long parish name wraps instead of shrinking the search button's tap area */
+.topbar #theme-btn { margin-inline-end: -4px; }
 
 main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; }
 .loading { color: var(--muted); text-align: center; margin-top: 30vh; }
@@ -166,9 +173,9 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
 /* Hero (Today) */
 .hero {
   position: relative; overflow: hidden;
-  background: radial-gradient(120% 90% at 85% 0%, rgba(242, 181, 68, .28), transparent 60%), linear-gradient(160deg, #262b45, #1a1d2f);
+  background: radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--glow) 28%, transparent), transparent 60%), linear-gradient(160deg, var(--hero-a), var(--hero-b));
   color: #f6efe2; border-radius: 24px; padding: 22px 20px 20px; margin: 6px 0 14px;
-  box-shadow: 0 10px 30px rgba(20, 20, 40, .25);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--hero-b) 40%, transparent);
 }
 .hero .date { font-size: .85rem; opacity: .8; }
 .hero h1 { color: #fff; font-size: 1.7rem; margin: 4px 0 14px; }
@@ -178,7 +185,7 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
 .ring { position: relative; width: 92px; height: 92px; flex: none; }
 .ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
 .ring .track { stroke: rgba(255, 255, 255, .14); }
-.ring .bar { stroke: var(--glow); filter: drop-shadow(0 0 6px rgba(242, 181, 68, .7)); transition: stroke-dashoffset .8s ease; }
+.ring .bar { stroke: var(--glow); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--glow) 70%, transparent)); transition: stroke-dashoffset .8s ease; }
 .ring .flame { position: absolute; inset: 0; display: grid; place-items: center; }
 .ring .flame svg { width: 30px; height: 30px; transform: none; }
 .hero-progress .big { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: #fff; }
@@ -202,9 +209,9 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
 .tile .tt { font-weight: 600; line-height: 1.25; }
 .tile .ts { font-size: .82rem; color: var(--muted); line-height: 1.35; }
 .tile.wide { grid-column: span 2; flex-direction: row; align-items: center; min-height: 0; }
-.tile.dark { background: linear-gradient(150deg, #262b45, #1b1e30); color: #f4ecdf; border-color: transparent; }
+.tile.dark { background: linear-gradient(150deg, var(--hero-a), var(--hero-b)); color: #f4ecdf; border-color: transparent; }
 .tile.dark .ts { color: rgba(244, 236, 223, .75); }
-.tile.dark .ti { background: rgba(242, 181, 68, .18); color: var(--glow); }
+.tile.dark .ti { background: color-mix(in srgb, var(--glow) 20%, transparent); color: var(--glow); }
 
 /* Lists */
 .list { list-style: none; margin: 0; padding: 0; }
@@ -429,7 +436,7 @@ ol.steps li { margin: 4px 0; }
 
 /* First-visit intro on Today */
 .hero.intro { padding: 24px 20px 20px; }
-.hero.intro .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--glow); }
+.hero.intro .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--glow) 65%, #fff); }
 .hero.intro h1 { font-size: 1.75rem; line-height: 1.15; margin: 8px 0 10px; }
 .hero.intro p { margin: 0; opacity: .88; font-size: 1rem; line-height: 1.5; }
 .hero .road { display: block; width: 100%; height: auto; margin: 16px 0 2px; overflow: visible; }
@@ -441,8 +448,8 @@ ol.steps li { margin: 4px 0; }
 .hero-progress + .road { margin-top: 10px; }
 /* The road runs from the reading start, so it is mirrored in Persian to match the labels. */
 [dir="rtl"] .hero .road { transform: scaleX(-1); }
-.road-stops { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0; margin: 0; font-size: .7rem; line-height: 1.25; opacity: .8; }
-.road-stops li { overflow-wrap: break-word; text-wrap: balance; }
+.road-stops { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0; margin: 0; font-size: .7rem; line-height: 1.25; }
+.road-stops li { opacity: .8; overflow-wrap: break-word; text-wrap: balance; }
 .road-stops li:nth-child(2), .road-stops li:nth-child(3) { text-align: center; }
 .road-stops li:last-child { text-align: end; }
 .road-stops .reached { opacity: 1; color: #fff; }

@@ -8,6 +8,8 @@ export const ES = {
   'Learn': 'Aprender',
   'Me': 'Yo',
   'Search': 'Buscar',
+  'Switch to dark theme': 'Cambiar al tema oscuro',
+  'Switch to light theme': 'Cambiar al tema claro',
   'Back': 'Volver',
   'Next': 'Siguiente',
   'Not found': 'No encontrado',

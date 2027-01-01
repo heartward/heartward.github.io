@@ -476,6 +476,8 @@ export const FA = {
   "Say the prayer from memory. Tap a blank to peek.": "دعا را از حفظ بگویید. برای دیدن هر جای خالی، روی آن بزنید.",
   "Scripture": "کتاب مقدس",
   "Search": "جست‌وجو",
+  "Switch to dark theme": "تغییر به زمینه تیره",
+  "Switch to light theme": "تغییر به زمینه روشن",
   "Search RCIA Companion": "جست‌وجو در RCIA Companion",
   "Search questions": "جست‌وجو در پرسش‌ها",
   "Search sessions, prayers, questions, words and saints": "جست‌وجو در جلسه‌ها، دعاها، پرسش‌ها، واژه‌ها و قدیسان",
