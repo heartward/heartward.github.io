@@ -328,7 +328,6 @@ const CAPTION = {
   mass: 'The four parts of the Mass (Catechism 1346-1355).',
   reconcile: 'Five movements of the sacrament. The priest speaks the words of absolution, but it is Christ who forgives (Catechism 1449, 1451-1460).',
   moral: 'All three are judged together (Catechism 1750-1756).',
-  acts: 'The order of a conversation with someone greater than ourselves: who you are, I am sorry, thank you, please.',
   social: 'Every principle of Catholic social teaching grows from one root: each person is made in God\'s image (Catechism 1700, 1905-1948).',
   trinity: 'Read each line out loud: "The Father is God. The Father is not the Son." Three Persons, one God.',
   faith: 'Faith uses the whole person: the mind believes, and the will trusts.',
