@@ -1,5 +1,5 @@
 import { data, byId, mySaint } from '../data.js';
-import { state, save, weekKey, replaceState, localISO, LANGS } from '../store.js';
+import { state, save, weekKey, replaceState, localISO, LANGS, HOME, OLD_HOST, moveLink, readMove, hasSavedData, mergeStates } from '../store.js';
 import { icon } from '../icons.js';
 import { esc, t, toast, back, head, row, download, ics, parseISO, fmtDate, safeUrl } from '../ui.js';
 import { progress } from './journey.js';
@@ -7,7 +7,7 @@ import { applySettings } from '../main.js';
 import { canSpeak, speak } from '../speech.js';
 
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
-const APP_URL = 'https://heartward.github.io/';
+const APP_URL = HOME + '/';
 const WELCOME_URL = APP_URL + '#/welcome';
 
 export function view() {
@@ -17,6 +17,7 @@ export function view() {
   const w = state.habits[weekKey()] || {};
   const hDone = data.paths.habits.filter(h => w[h.id]).length;
   let html = head(t('Me'), t('My journey'), '') +
+    (location.hostname === OLD_HOST ? '<button class="btn block" id="move" style="margin-bottom:14px">' + icon('share') + esc(t('Move to rcia.app')) + '</button>' : '') +
     '<div class="tiles stats" style="margin-bottom:6px">' +
     stat(p.done + '/' + p.total, t('sessions lit')) + stat(Object.keys(state.learned).length + '/' + data.prayers.length, t('prayers learned')) + stat(hDone + '/' + data.paths.habits.length, t('habits this week')) +
     '</div>';
@@ -35,7 +36,10 @@ export function view() {
     row('#/settings', 'gear', t('Settings and backup'), t('Text size, theme, voice speed')) +
     row('#/share', 'share', t('Share with your class'), t('A welcome page, link and QR code')) +
     '</ul><p class="notice">' + esc(t('RCIA Companion is free and does not replace your parish program. Lessons are drafts meant to be reviewed by a catechist or priest. Your data stays only on this device.')) + '</p>';
-  return { html, title: t('Me') };
+  return { html, title: t('Me'), bind(root) {
+    const mv = root.querySelector('#move');
+    if (mv) mv.onclick = () => { mv.disabled = true; moveLink().then(url => location.assign(url)).catch(() => { mv.disabled = false; toast(t('Could not prepare the move')); }); };
+  } };
 }
 function stat(n, label) { return '<div class="tile" style="min-height:0;gap:2px"><span style="font-family:var(--serif);font-size:1.5rem;font-weight:600">' + esc(n) + '</span><span class="ts">' + esc(label) + '</span></div>'; }
 
@@ -88,7 +92,7 @@ export function dates() {
     bind(root) {
       root.querySelectorAll('[data-d]').forEach(i => i.onchange = () => { if (i.value) state.dates[i.dataset.d] = i.value; else delete state.dates[i.dataset.d]; save(); toast(t('Saved')); });
       root.querySelector('#ics').onclick = () => {
-        const ev = DATE_FIELDS.filter(([k]) => state.dates[k]).map(([k, label]) => ({ date: parseISO(state.dates[k]), rrule: 'FREQ=YEARLY', title: t(label) + ' ' + t('anniversary'), desc: t('Give thanks for this day. https://heartward.github.io') }));
+        const ev = DATE_FIELDS.filter(([k]) => state.dates[k]).map(([k, label]) => ({ date: parseISO(state.dates[k]), rrule: 'FREQ=YEARLY', title: t(label) + ' ' + t('anniversary'), desc: t('Give thanks for this day. https://rcia.app') }));
         const s = mySaint();
         if (s) { const [m, d] = s.feast.split('-').map(Number); ev.push({ date: new Date(new Date().getFullYear(), m - 1, d), rrule: 'FREQ=YEARLY', title: t('Feast of') + ' ' + s.name }); }
         if (!ev.length) { toast(t('Add a date first')); return; }
@@ -199,7 +203,7 @@ export function settings() {
       root.querySelector('#rs').onclick = () => rf.click();
       rf.onchange = () => {
         const f = rf.files && rf.files[0]; if (!f) return;
-        f.text().then(txt => { const o = JSON.parse(txt); if (!o || o.app !== 'heartward' || !o.state) throw 0; replaceState(o.state); applySettings(); toast(t('Backup restored')); rerender(); })
+        f.text().then(txt => { const o = JSON.parse(txt); if (!o || o.app !== 'heartward' || !o.state) throw 0; const lang = state.settings.lang; replaceState(o.state); if (state.settings.lang !== lang) { location.reload(); return; } applySettings(); toast(t('Backup restored')); rerender(); })
           .catch(() => toast(t('That file is not an RCIA Companion backup')));
       };
     }
@@ -253,4 +257,32 @@ export function welcome() {
     '<div class="btn-row" style="margin-top:20px"><a class="btn block" href="#/journey">' + icon('road') + esc(t('Start the journey')) + '</a><a class="btn ghost block" href="#/pray">' + icon('candle') + esc(t('Explore prayers')) + '</a></div>' +
     '<p class="small muted center" style="margin-top:18px">' + esc(t('RCIA Companion does not replace your parish program. Always follow what your catechist and priest teach.')) + '</p>';
   return { html, title: t('Welcome') };
+}
+
+// A move link opens the app with #move=<saved data>. The fragment is cleared at once so the data does not stay in the
+// address bar or history. With nothing saved here the data is taken straight away; otherwise the person chooses.
+export async function offerIncoming() {
+  if (!location.hash.startsWith('#move=')) return;
+  const incoming = await readMove(location.hash);
+  history.replaceState(null, '', location.pathname + location.search);
+  if (!incoming) return;
+  const langBefore = state.settings.lang;
+  // Another language loads its own content, so start again on this page, as Settings does.
+  const done = msg => { if (state.settings.lang !== langBefore) { location.reload(); return; } applySettings(); toast(msg); rerender(); };
+  if (!hasSavedData()) { replaceState(incoming); return done(t('Your progress has moved here')); }
+  const wrap = document.createElement('div');
+  wrap.className = 'sheet-wrap';
+  wrap.innerHTML = '<div class="sheet-back"></div><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="move-h" tabindex="-1">' +
+    '<h2 id="move-h">' + esc(t('Merge or replace your saved data?')) + '</h2>' +
+    '<div class="btn-row" style="flex-direction:column"><button class="btn block" data-a="merge">' + esc(t('Merge')) + '</button><button class="btn soft block" data-a="replace">' + esc(t('Replace')) + '</button><button class="btn ghost block" data-a="cancel">' + esc(t('Cancel')) + '</button></div></div>';
+  document.body.appendChild(wrap); document.body.classList.add('sheet-open');
+  wrap.querySelector('.sheet').focus();
+  wrap.onclick = e => {
+    const a = e.target.closest('[data-a]');
+    if (!a && !e.target.classList.contains('sheet-back')) return;
+    wrap.remove(); document.body.classList.remove('sheet-open');
+    if (!a || a.dataset.a === 'cancel') return;
+    replaceState(a.dataset.a === 'merge' ? mergeStates(state, incoming) : incoming);
+    done(t(a.dataset.a === 'merge' ? 'Merged' : 'Replaced'));
+  };
 }

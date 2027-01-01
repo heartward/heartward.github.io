@@ -104,12 +104,12 @@ if (window.MutationObserver) {
 
 // Render only after the content has loaded; a hash change before that would find no data.
 let ready = false;
-window.addEventListener('hashchange', () => { if (ready) render(); });
+window.addEventListener('hashchange', () => { if (ready) { render(); me.offerIncoming(); } });
 window.addEventListener('scroll', () => document.querySelector('.topbar').classList.toggle('scrolled', window.scrollY > 4), { passive: true });
 document.addEventListener('heartward:render', () => { if (ready) render(); });
 
 applySettings();
-loadData().then(() => { ready = true; render(); }).catch(err => {
+loadData().then(() => { ready = true; render(); me.offerIncoming(); }).catch(err => {
   console.error(err);
   document.getElementById('view').innerHTML = '<div class="empty"><h2>' + t('Could not load') + '</h2><p>' + t('Please check your connection and reload. After the first visit, RCIA Companion works offline.') + '</p></div>';
 });
