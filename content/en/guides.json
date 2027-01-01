@@ -457,20 +457,20 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "In the name of the Father, and of the Son, and of the Holy Spirit."
+            "text": "In the name of the Father, and of the Son, and of the Holy Spirit.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Amen."
+            "text": "Amen.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "The Lord be with you."
+            "text": "The Lord be with you.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "And with your spirit."
+            "text": "And with your spirit.",
+            "role": "People"
           }
         ]
       },
@@ -481,44 +481,44 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "Brothers and sisters, let us acknowledge our sins, and so prepare ourselves to celebrate the sacred mysteries."
+            "text": "Brothers and sisters, let us acknowledge our sins, and so prepare ourselves to celebrate the sacred mysteries.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "I confess to almighty God and to you, my brothers and sisters, that I have greatly sinned, in my thoughts and in my words, in what I have done and in what I have failed to do, through my fault, through my fault, through my most grievous fault; therefore I ask blessed Mary ever-Virgin, all the Angels and Saints, and you, my brothers and sisters, to pray for me to the Lord our God."
+            "text": "I confess to almighty God and to you, my brothers and sisters, that I have greatly sinned, in my thoughts and in my words, in what I have done and in what I have failed to do, through my fault, through my fault, through my most grievous fault; therefore I ask blessed Mary ever-Virgin, all the Angels and Saints, and you, my brothers and sisters, to pray for me to the Lord our God.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life."
+            "text": "May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Amen."
+            "text": "Amen.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Lord, have mercy."
+            "text": "Lord, have mercy.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Lord, have mercy."
+            "text": "Lord, have mercy.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Christ, have mercy."
+            "text": "Christ, have mercy.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Christ, have mercy."
+            "text": "Christ, have mercy.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Lord, have mercy."
+            "text": "Lord, have mercy.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Lord, have mercy."
+            "text": "Lord, have mercy.",
+            "role": "People"
           }
         ],
         "prayer": "confiteor"
@@ -530,8 +530,8 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "People",
-            "text": "Glory to God in the highest, and on earth peace to people of good will. We praise you, we bless you, we adore you, we glorify you, we give you thanks for your great glory, Lord God, heavenly King, O God, almighty Father. Lord Jesus Christ, Only Begotten Son, Lord God, Lamb of God, Son of the Father, you take away the sins of the world, have mercy on us; you take away the sins of the world, receive our prayer; you are seated at the right hand of the Father, have mercy on us. For you alone are the Holy One, you alone are the Lord, you alone are the Most High, Jesus Christ, with the Holy Spirit, in the glory of God the Father. Amen."
+            "text": "Glory to God in the highest, and on earth peace to people of good will. We praise you, we bless you, we adore you, we glorify you, we give you thanks for your great glory, Lord God, heavenly King, O God, almighty Father. Lord Jesus Christ, Only Begotten Son, Lord God, Lamb of God, Son of the Father, you take away the sins of the world, have mercy on us; you take away the sins of the world, receive our prayer; you are seated at the right hand of the Father, have mercy on us. For you alone are the Holy One, you alone are the Lord, you alone are the Most High, Jesus Christ, with the Holy Spirit, in the glory of God the Father. Amen.",
+            "role": "People"
           }
         ],
         "note": "Not said in Advent or Lent. It returns at Christmas and on Easter Sunday, and on feasts and solemnities that fall in these seasons.",
@@ -547,12 +547,12 @@
         "posture": "sit",
         "lines": [
           {
-            "who": "Reader",
-            "text": "The word of the Lord."
+            "text": "The word of the Lord.",
+            "role": "Reader"
           },
           {
-            "who": "People",
-            "text": "Thanks be to God."
+            "text": "Thanks be to God.",
+            "role": "People"
           }
         ],
         "note": "After each verse of the psalm, the people repeat the short refrain the cantor sings or the reader says."
@@ -564,28 +564,28 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "The Lord be with you."
+            "text": "The Lord be with you.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "And with your spirit."
+            "text": "And with your spirit.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "A reading from the holy Gospel according to N."
+            "text": "A reading from the holy Gospel according to N.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Glory to you, O Lord."
+            "text": "Glory to you, O Lord.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "The Gospel of the Lord."
+            "text": "The Gospel of the Lord.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Praise to you, Lord Jesus Christ."
+            "text": "Praise to you, Lord Jesus Christ.",
+            "role": "People"
           }
         ],
         "note": "In Lent, the Alleluia before the Gospel is replaced by another acclamation, such as \"Praise to you, Lord Jesus Christ, King of endless glory.\"",
@@ -609,12 +609,12 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Reader",
-            "text": "Let us pray to the Lord."
+            "text": "Let us pray to the Lord.",
+            "role": "Reader"
           },
           {
-            "who": "People",
-            "text": "Lord, hear our prayer."
+            "text": "Lord, hear our prayer.",
+            "role": "People"
           }
         ]
       },
@@ -625,28 +625,28 @@
         "posture": "sit",
         "lines": [
           {
-            "who": "Priest",
-            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the bread we offer you: fruit of the earth and work of human hands, it will become for us the bread of life."
+            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the bread we offer you: fruit of the earth and work of human hands, it will become for us the bread of life.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Blessed be God for ever."
+            "text": "Blessed be God for ever.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the wine we offer you: fruit of the vine and work of human hands, it will become our spiritual drink."
+            "text": "Blessed are you, Lord God of all creation, for through your goodness we have received the wine we offer you: fruit of the vine and work of human hands, it will become our spiritual drink.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Blessed be God for ever."
+            "text": "Blessed be God for ever.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Pray, brothers and sisters, that my sacrifice and yours may be acceptable to God, the almighty Father."
+            "text": "Pray, brothers and sisters, that my sacrifice and yours may be acceptable to God, the almighty Father.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church."
+            "text": "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church.",
+            "role": "People"
           }
         ],
         "note": "The priest often says the first two blessings quietly, and then the people do not answer. Everyone stands for \"Pray, brothers and sisters.\""
@@ -658,28 +658,28 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "The Lord be with you."
+            "text": "The Lord be with you.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "And with your spirit."
+            "text": "And with your spirit.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Lift up your hearts."
+            "text": "Lift up your hearts.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "We lift them up to the Lord."
+            "text": "We lift them up to the Lord.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Let us give thanks to the Lord our God."
+            "text": "Let us give thanks to the Lord our God.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "It is right and just."
+            "text": "It is right and just.",
+            "role": "People"
           }
         ]
       },
@@ -690,8 +690,8 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "People",
-            "text": "Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest. Blessed is he who comes in the name of the Lord. Hosanna in the highest."
+            "text": "Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest. Blessed is he who comes in the name of the Lord. Hosanna in the highest.",
+            "role": "People"
           }
         ]
       },
@@ -702,20 +702,20 @@
         "posture": "kneel",
         "lines": [
           {
-            "who": "Priest",
-            "text": "The mystery of faith."
+            "text": "The mystery of faith.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "We proclaim your Death, O Lord, and profess your Resurrection until you come again."
+            "text": "We proclaim your Death, O Lord, and profess your Resurrection until you come again.",
+            "role": "People"
           },
           {
-            "who": "People",
-            "text": "When we eat this Bread and drink this Cup, we proclaim your Death, O Lord, until you come again."
+            "text": "When we eat this Bread and drink this Cup, we proclaim your Death, O Lord, until you come again.",
+            "role": "People"
           },
           {
-            "who": "People",
-            "text": "Save us, Savior of the world, for by your Cross and Resurrection you have set us free."
+            "text": "Save us, Savior of the world, for by your Cross and Resurrection you have set us free.",
+            "role": "People"
           }
         ],
         "note": "The parish uses one of the three acclamations."
@@ -727,12 +727,12 @@
         "posture": "kneel",
         "lines": [
           {
-            "who": "Priest",
-            "text": "Through him, and with him, and in him, O God, almighty Father, in the unity of the Holy Spirit, all glory and honour is yours, for ever and ever."
+            "text": "Through him, and with him, and in him, O God, almighty Father, in the unity of the Holy Spirit, all glory and honour is yours, for ever and ever.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Amen."
+            "text": "Amen.",
+            "role": "People"
           }
         ]
       },
@@ -743,20 +743,20 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "At the Savior's command and formed by divine teaching, we dare to say:"
+            "text": "At the Savior's command and formed by divine teaching, we dare to say:",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+            "text": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Deliver us, Lord, we pray, from every evil, graciously grant peace in our days, that, by the help of your mercy, we may be always free from sin and safe from all distress, as we await the blessed hope and the coming of our Savior, Jesus Christ."
+            "text": "Deliver us, Lord, we pray, from every evil, graciously grant peace in our days, that, by the help of your mercy, we may be always free from sin and safe from all distress, as we await the blessed hope and the coming of our Savior, Jesus Christ.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "For the kingdom, the power and the glory are yours now and for ever."
+            "text": "For the kingdom, the power and the glory are yours now and for ever.",
+            "role": "People"
           }
         ],
         "prayer": "our-father"
@@ -768,20 +768,20 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "The peace of the Lord be with you always."
+            "text": "The peace of the Lord be with you always.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "And with your spirit."
+            "text": "And with your spirit.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Let us offer each other the sign of peace."
+            "text": "Let us offer each other the sign of peace.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Peace be with you."
+            "text": "Peace be with you.",
+            "role": "People"
           }
         ]
       },
@@ -792,16 +792,16 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "People",
-            "text": "Lamb of God, you take away the sins of the world, have mercy on us."
+            "text": "Lamb of God, you take away the sins of the world, have mercy on us.",
+            "role": "People"
           },
           {
-            "who": "People",
-            "text": "Lamb of God, you take away the sins of the world, have mercy on us."
+            "text": "Lamb of God, you take away the sins of the world, have mercy on us.",
+            "role": "People"
           },
           {
-            "who": "People",
-            "text": "Lamb of God, you take away the sins of the world, grant us peace."
+            "text": "Lamb of God, you take away the sins of the world, grant us peace.",
+            "role": "People"
           }
         ]
       },
@@ -812,20 +812,20 @@
         "posture": "kneel",
         "lines": [
           {
-            "who": "Priest",
-            "text": "Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb."
+            "text": "Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed."
+            "text": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "The Body of Christ."
+            "text": "The Body of Christ.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Amen."
+            "text": "Amen.",
+            "role": "People"
           }
         ],
         "note": "In many Canadian parishes everyone kneels after the Lamb of God; in some, everyone stays standing until all have received. The last two lines are for those who receive Communion."
@@ -837,28 +837,28 @@
         "posture": "stand",
         "lines": [
           {
-            "who": "Priest",
-            "text": "The Lord be with you."
+            "text": "The Lord be with you.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "And with your spirit."
+            "text": "And with your spirit.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "May almighty God bless you, the Father, and the Son, and the Holy Spirit."
+            "text": "May almighty God bless you, the Father, and the Son, and the Holy Spirit.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Amen."
+            "text": "Amen.",
+            "role": "People"
           },
           {
-            "who": "Priest",
-            "text": "Go forth, the Mass is ended."
+            "text": "Go forth, the Mass is ended.",
+            "role": "Priest"
           },
           {
-            "who": "People",
-            "text": "Thanks be to God."
+            "text": "Thanks be to God.",
+            "role": "People"
           }
         ],
         "note": "The priest may instead say \"Go in peace.\" On Easter Sunday, through its Octave and on Pentecost, \"alleluia, alleluia\" is added, and the people add it too."

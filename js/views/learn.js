@@ -62,7 +62,7 @@ function massParts() {
   return data.guides.massPeople.parts.map(p => {
     if (p.prayer !== 'nicene-creed') return p;
     const pr = byId(data.prayers, p.prayer);
-    return Object.assign({}, p, { lines: pr.text.split(/\n\n+/).map(x => ({ who: 'People', text: x.replace(/\n/g, ' ') })) });
+    return Object.assign({}, p, { lines: pr.text.split(/\n\n+/).map(x => ({ role: 'People', text: x.replace(/\n/g, ' ') })) });
   });
 }
 const thisSeason = () => season(new Date());
@@ -80,7 +80,7 @@ export function massPeople() {
   parts.forEach((p, i) => {
     if (p.group !== group) { if (group) html += '</div>'; group = p.group; html += '<div class="mass-group">' + esc(t(group)) + '</div><div class="card tight">'; }
     html += '<div class="mass-part"><div class="mass-part-head"><a href="#/mass-at/' + (i + 1) + '"><strong>' + esc(p.name) + '</strong></a>' + postureTag(p) + '</div>' +
-      p.lines.map((l, j) => '<p class="mass-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + '<span class="say" data-text="' + esc(l.text) + '">' + esc(l.text) + '</span></p>').join('') +
+      p.lines.map((l, j) => '<p class="mass-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + '<span class="say" data-text="' + esc(l.text) + '">' + esc(l.text) + '</span></p>').join('') +
       note(p) + (p.prayer ? '<a class="small" href="#/prayer/' + p.prayer + '">' + esc(byId(data.prayers, p.prayer).title) + '</a>' : '') + '</div>';
   });
   html += '</div>';
@@ -104,7 +104,7 @@ export function massPeople() {
       bindListen(root, 'rep', () => {
         // A part that opens with the people's words is cued by its name and paused for all of its people's lines.
         const words = ls => ls.reduce((n, l) => n + l.text.split(/\s+/).length, 0);
-        cues = parts.flatMap(p => p.lines.map((l, j) => l.who === 'People' ? (j ? null : { text: p.name, n: words(p.lines.filter(x => x.who === 'People')) }) : { text: l.text, n: p.lines[j + 1] && p.lines[j + 1].who === 'People' ? words([p.lines[j + 1]]) : 1 }).filter(Boolean));
+        cues = parts.flatMap(p => p.lines.map((l, j) => l.role === 'People' ? (j ? null : { text: p.name, n: words(p.lines.filter(x => x.role === 'People')) }) : { text: l.text, n: p.lines[j + 1] && p.lines[j + 1].role === 'People' ? words([p.lines[j + 1]]) : 1 }).filter(Boolean));
         k = 0; return cues.map(c => c.text);
       }, { gap: () => 900 + cues[k++].n * 480 * rate });
     }
@@ -125,7 +125,7 @@ export function massAt(n) {
   const now = (p.seasons || []).includes(thisSeason());
   const html = '<div class="at-mass"><div class="at-top"><a class="back" href="#/mass">' + icon('back') + esc(t('Mass guide')) + '</a><span class="at-count">' + i + ' / ' + total + '</span></div>' +
     '<div class="at-title"><h1>' + esc(p.name) + '</h1>' + postureTag(p) + '</div>' +
-    (now ? note(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
+    (now ? note(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.role === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].role === l.role ? '' : '<span class="who">' + esc(t(l.role)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
     (now ? '' : note(p)) + '</div>' +
     '<div class="rosary-nav"><div class="in">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span class="btn ghost" aria-hidden="true" style="visibility:hidden"></span>') +
     (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div><div class="rosary-pad"></div>';
