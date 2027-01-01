@@ -1,0 +1,14 @@
+{
+  "name": "rcia-companion",
+  "private": true,
+  "description": "Checks for Heartward. The app itself has no build step: these only test it.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "lint": "shellcheck deploy/rcia-receive deploy/*.sh scripts/*.sh tests/*.sh",
+    "test:deploy": "bash tests/receive.test.sh",
+    "smoke": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

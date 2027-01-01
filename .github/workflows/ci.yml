@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Content checks
+        run: npm run check
+      - name: Lint the scripts and this workflow
+        run: |
+          npm run lint
+          docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.12 -color
+      - name: Deploy receiver test
+        run: npm run test:deploy
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Smoke test
+        run: npm run smoke
+
+  # Every merge to main goes to the staging server at rcia.app once the checks pass. The staging environment
+  # gives its key and host only to main, so a branch's workflow cannot read them.
+  deploy:
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: staging
+      url: https://rcia.app
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish to the staging server
+        env:
+          DEPLOY_KEY: ${{ secrets.STAGING_SSH_KEY }}
+          DEPLOY_HOST: ${{ vars.STAGING_HOST }}
+          KNOWN_HOSTS: ${{ vars.STAGING_KNOWN_HOSTS }}
+        run: |
+          export DEPLOY_KEY_FILE="$RUNNER_TEMP/deploy_key" DEPLOY_KNOWN_HOSTS_FILE="$RUNNER_TEMP/known_hosts"
+          install -m 600 /dev/null "$DEPLOY_KEY_FILE"
+          printf '%s\n' "$DEPLOY_KEY" > "$DEPLOY_KEY_FILE"
+          printf '%s\n' "$KNOWN_HOSTS" > "$DEPLOY_KNOWN_HOSTS_FILE"
+          scripts/deploy.sh "$GITHUB_SHA"
+      - name: Check the live site serves this commit
+        run: scripts/check-live.sh https://rcia.app "$GITHUB_SHA"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Smoke test on rcia.app
+        env:
+          BASE_URL: https://rcia.app
+        run: npm run smoke
+
+  # Keeps the private copy on git.boredgoose.ca equal to main. It never forces: main there only moves forward.
+  mirror:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: gitlab-mirror
+    concurrency:
+      group: gitlab-mirror
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Push main to git.boredgoose.ca
+        env:
+          MIRROR_KEY: ${{ secrets.GITLAB_MIRROR_KEY }}
+          KNOWN_HOSTS: ${{ vars.GITLAB_KNOWN_HOSTS }}
+        run: |
+          install -m 600 /dev/null "$RUNNER_TEMP/mirror_key"
+          printf '%s\n' "$MIRROR_KEY" > "$RUNNER_TEMP/mirror_key"
+          printf '%s\n' "$KNOWN_HOSTS" > "$RUNNER_TEMP/known_hosts"
+          export GIT_SSH_COMMAND="ssh -F none -i $RUNNER_TEMP/mirror_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
+          git push git@git.boredgoose.ca:farhad/rcia-companion.git "$GITHUB_SHA:refs/heads/main"
