@@ -1,0 +1,36 @@
+#!/bin/sh
+# Forced command of the rcia deploy key (deploy/setup-server.sh installs it as /usr/local/bin/rcia-receive).
+# It reads a tar of the site on stdin into a new release folder and then moves the current link to it, so the
+# key writes only under /srv/rcia and runs nothing else.
+set -eu
+umask 022
+ROOT="${RCIA_ROOT:-/srv/rcia}"
+# Nanoseconds give names that sort in publishing order, which the clean-up below relies on.
+REL="$ROOT/releases/$(date -u +%Y%m%d%H%M%S%N)-$$"
+
+mkdir -p "$ROOT/releases"
+mkdir "$REL"
+if ! tar -x -f - -C "$REL"; then
+  rm -rf "$REL"
+  echo 'The upload did not unpack' >&2
+  exit 1
+fi
+if [ ! -f "$REL/index.html" ] || [ ! -f "$REL/sw.js" ]; then
+  rm -rf "$REL"
+  echo 'The upload has no index.html or sw.js' >&2
+  exit 1
+fi
+# Caddy follows symbolic links, so a link in the upload could expose any file the caddy user reads.
+if find "$REL" ! -type f ! -type d | grep -q .; then
+  rm -rf "$REL"
+  echo 'The upload holds something other than files and folders' >&2
+  exit 1
+fi
+# rename(2) swaps the link in one step, so a visitor never finds current missing. mv -T is GNU's way to ask for it.
+ln -sfn "$REL" "$ROOT/current.new"
+mv -T "$ROOT/current.new" "$ROOT/current"
+# Keep the newest three by name, whatever dates the archive's files carry, and never the one being served.
+find "$ROOT/releases" -mindepth 1 -maxdepth 1 -type d | sort -r | tail -n +4 | while IFS= read -r old; do
+  [ "$old" = "$REL" ] || rm -rf "$old"
+done
+echo "Published $(basename "$REL")"

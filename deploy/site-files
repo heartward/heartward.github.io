@@ -1,0 +1,13 @@
+# What scripts/deploy.sh publishes to rcia.app, one path per line (a folder ships with everything in it).
+# scripts/check.mjs fails when a file sw.js caches for offline use is not covered here.
+index.html
+sw.js
+manifest.webmanifest
+icon.svg
+icon-192.png
+icon-512.png
+css
+fonts
+js
+lib
+content

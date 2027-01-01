@@ -2,7 +2,7 @@
 
 A free, offline companion for people walking the journey into the Catholic faith (RCIA), and for those who come back to it. Named for the disciples on the road to Emmaus (Luke 24:32).
 
-Live at **https://heartward.github.io** (GitHub Pages, deployed from `main`).
+Live at **https://heartward.github.io** (GitHub Pages, deployed from `main`) and on the staging server at **https://rcia.app** (deployed from `main` after the checks pass; public, no sign-in).
 
 ## What is inside
 
@@ -50,6 +50,8 @@ Live at **https://heartward.github.io** (GitHub Pages, deployed from `main`).
 | `content/fa/passages.json` | Bible study passages in the Old Persian Version, generated from `content/bible-fa` |
 | `fonts/` | Vazirmatn, the Persian font, bundled so it works offline (SIL Open Font License) |
 | `content/parish.json` | Settings for one parish (see below) |
+| `scripts/check.mjs`, `tests/` | Content checks, the smoke test and the deploy receiver's test (see Checks and deploy) |
+| `deploy/`, `scripts/deploy.sh`, `scripts/check-live.sh` | Publishing to rcia.app and checking the live site |
 
 ## Persian
 
@@ -84,5 +86,23 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## Checks and deploy
+
+GitHub Actions (`.github/workflows/ci.yml`) runs on every pull request and on `main`:
+
+- `npm run check`: every JSON file parses, the ids content files point at exist (session stages and prayers, the prayer of each Bible study and plan day), `sw.js` lists every file the app runs on and each listed file exists, `deploy/site-files` ships all of them, and every script parses.
+- `npm run lint`: ShellCheck on the shell scripts, and actionlint on the workflow.
+- `npm run test:deploy`: the server's deploy receiver (needs Linux, as on the server).
+- `npm run smoke`: Playwright opens the app on a phone-sized Chromium, draws each main tab and a lesson, and fails on any error. `BASE_URL=https://rcia.app npm run smoke` runs it against the live site.
+
+To run them locally: `npm ci`, `npx playwright install chromium`, then the commands above.
+
+After every merge to `main`:
+
+- **deploy**, once the checks pass, sends the site's files (`deploy/site-files`) as a tar over SSH to the staging server. The deploy key there may run only `deploy/rcia-receive`, which unpacks the upload into a new release folder and switches `current` to it, keeping the last three. Caddy serves `current` at rcia.app with its own certificates, and www.rcia.app redirects there. The job then checks that rcia.app answers without a redirect and serves this commit's files (`scripts/check-live.sh`), and runs the smoke test against it. The key and server address live in the `staging` environment, which only `main` can use.
+- **mirror** pushes `main` to a private copy on git.boredgoose.ca (fast-forward only). Its key lives in the `gitlab-mirror` environment.
+
+Setting up a server once, as root: copy `deploy/setup-server.sh`, `deploy/rcia-receive` and `deploy/rcia.app.caddy` to one folder and run `./setup-server.sh '<deploy public key>'`. It creates the deploy user, the site's folder and the Caddy site, and reloads Caddy only if the whole configuration validates. `deploy/cloudflare-dns.sh` points the domain's A, AAAA and www records at the server in Cloudflare (DNS only).
 
 Content is a draft and should be reviewed by a catechist or priest before sharing widely.

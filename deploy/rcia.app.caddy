@@ -1,0 +1,25 @@
+# Copied to /etc/caddy/sites/rcia.app.caddy by deploy/setup-server.sh; Caddy gets the certificates itself
+# (Let's Encrypt, ZeroSSL when that fails: the global options of /etc/caddy/Caddyfile).
+#
+# No passkey guard: the app is public for now. It has no accounts, and what a person writes stays in their browser.
+rcia.app {
+	encode zstd gzip
+	root * /srv/rcia/current
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		# Files keep their names from version to version, so the browser asks each time whether one changed;
+		# sw.js then shows a new version on the next visit, as its update check expects.
+		Cache-Control "no-cache"
+		-Server
+	}
+	# The server's MIME table has no .webmanifest, so Caddy would send the manifest with no type at all.
+	@manifest path *.webmanifest
+	header @manifest Content-Type "application/manifest+json"
+	file_server
+}
+
+www.rcia.app {
+	redir https://rcia.app{uri} permanent
+}
