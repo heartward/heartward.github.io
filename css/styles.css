@@ -292,8 +292,8 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--glow); outl
 
 /* Prayer */
 .prayer-text { white-space: pre-line; font-family: var(--serif); font-size: 1.2rem; line-height: 1.8; }
-.prayer-text .hid { color: transparent; background: var(--surface-2); border-radius: 4px; cursor: pointer; user-select: none; }
-.prayer-text .hid.peek { color: var(--accent-ink); background: transparent; }
+.prayer-text .hid, .mass-line .hid { color: transparent; background: var(--surface-2); border-radius: 4px; cursor: pointer; user-select: none; }
+.prayer-text .hid.peek, .mass-line .hid.peek { color: var(--accent-ink); background: transparent; }
 .lang-toggle { margin-bottom: 12px; }
 
 /* Rosary */
@@ -826,8 +826,6 @@ details.ex-more[open] > summary svg.i { transform: rotate(90deg); }
 .mass-line .who, .at-line .who { display: block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .mass-line.priest { color: var(--muted); }
 .mass-line.people { font-weight: 600; }
-.mass-line .hid { color: transparent; background: var(--surface-2); border-radius: 4px; cursor: pointer; user-select: none; }
-.mass-line .hid.peek { color: var(--accent-ink); background: transparent; }
 .mass-season { margin: 8px 0 0; font-size: .88rem; color: var(--muted); }
 .mass-season.now { color: var(--accent-ink); font-weight: 600; }
 .at-top { display: flex; justify-content: space-between; align-items: center; }

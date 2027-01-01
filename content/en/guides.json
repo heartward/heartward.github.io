@@ -534,7 +534,7 @@
             "text": "Glory to God in the highest, and on earth peace to people of good will. We praise you, we bless you, we adore you, we glorify you, we give you thanks for your great glory, Lord God, heavenly King, O God, almighty Father. Lord Jesus Christ, Only Begotten Son, Lord God, Lamb of God, Son of the Father, you take away the sins of the world, have mercy on us; you take away the sins of the world, receive our prayer; you are seated at the right hand of the Father, have mercy on us. For you alone are the Holy One, you alone are the Lord, you alone are the Most High, Jesus Christ, with the Holy Spirit, in the glory of God the Father. Amen."
           }
         ],
-        "seasonNote": "Not said in Advent or Lent. It returns at Christmas and on Easter Sunday, and on feasts and solemnities that fall in these seasons.",
+        "note": "Not said in Advent or Lent. It returns at Christmas and on Easter Sunday, and on feasts and solemnities that fall in these seasons.",
         "seasons": [
           "advent",
           "lent"
@@ -555,7 +555,7 @@
             "text": "Thanks be to God."
           }
         ],
-        "seasonNote": "After each verse of the psalm, the people repeat the short refrain the cantor sings or the reader says."
+        "note": "After each verse of the psalm, the people repeat the short refrain the cantor sings or the reader says."
       },
       {
         "id": "gospel",
@@ -588,7 +588,7 @@
             "text": "Praise to you, Lord Jesus Christ."
           }
         ],
-        "seasonNote": "In Lent, the Alleluia before the Gospel is replaced by another acclamation, such as \"Praise to you, Lord Jesus Christ, King of endless glory.\"",
+        "note": "In Lent, the Alleluia before the Gospel is replaced by another acclamation, such as \"Praise to you, Lord Jesus Christ, King of endless glory.\"",
         "seasons": [
           "lent"
         ]
@@ -599,7 +599,7 @@
         "group": "Liturgy of the Word",
         "posture": "stand",
         "lines": [],
-        "seasonNote": "Most Sundays the Nicene Creed is said; the Apostles' Creed may be used instead, especially in Lent and the Easter season.",
+        "note": "Most Sundays the Nicene Creed is said; the Apostles' Creed may be used instead, especially in Lent and the Easter season.",
         "prayer": "nicene-creed"
       },
       {
@@ -633,7 +633,7 @@
             "text": "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church."
           }
         ],
-        "seasonNote": "The priest often says the first two blessings quietly, and then the people do not answer. Everyone stands for \"Pray, brothers and sisters.\""
+        "note": "The priest often says the first two blessings quietly, and then the people do not answer. Everyone stands for \"Pray, brothers and sisters.\""
       },
       {
         "id": "preface",
@@ -702,7 +702,7 @@
             "text": "Save us, Savior of the world, for by your Cross and Resurrection you have set us free."
           }
         ],
-        "seasonNote": "The parish uses one of the three acclamations."
+        "note": "The parish uses one of the three acclamations."
       },
       {
         "id": "great-amen",
@@ -812,7 +812,7 @@
             "text": "Amen."
           }
         ],
-        "seasonNote": "In many Canadian parishes everyone kneels after the Lamb of God; in some, everyone stays standing until all have received. The last two lines are for those who receive Communion."
+        "note": "In many Canadian parishes everyone kneels after the Lamb of God; in some, everyone stays standing until all have received. The last two lines are for those who receive Communion."
       },
       {
         "id": "dismissal",
@@ -845,7 +845,7 @@
             "text": "Thanks be to God."
           }
         ],
-        "seasonNote": "The priest may instead say \"Go in peace.\" On Easter Sunday, through its Octave and on Pentecost, \"alleluia, alleluia\" is added, and the people add it too."
+        "note": "The priest may instead say \"Go in peace.\" On Easter Sunday, through its Octave and on Pentecost, \"alleluia, alleluia\" is added, and the people add it too."
       }
     ]
   }

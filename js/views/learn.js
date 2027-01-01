@@ -66,7 +66,7 @@ function massParts() {
   });
 }
 const thisSeason = () => season(new Date());
-const seasonNote = p => p.seasonNote ? '<p class="mass-season' + ((p.seasons || []).includes(thisSeason()) ? ' now' : '') + '">' + esc(p.seasonNote) + '</p>' : '';
+const note = p => p.note ? '<p class="mass-season' + ((p.seasons || []).includes(thisSeason()) ? ' now' : '') + '">' + esc(p.note) + '</p>' : '';
 const postureTag = p => '<span class="posture ' + p.posture + '">' + esc(t(postureLabel[p.posture])) + '</span>';
 
 export function massPeople() {
@@ -79,9 +79,9 @@ export function massPeople() {
   let group = '';
   parts.forEach((p, i) => {
     if (p.group !== group) { if (group) html += '</div>'; group = p.group; html += '<div class="mass-group">' + esc(t(group)) + '</div><div class="card tight">'; }
-    html += '<div class="mass-part" id="mp-' + p.id + '"><div class="mass-part-head"><a href="#/mass-at/' + (i + 1) + '"><strong>' + esc(p.name) + '</strong></a>' + postureTag(p) + '</div>' +
+    html += '<div class="mass-part"><div class="mass-part-head"><a href="#/mass-at/' + (i + 1) + '"><strong>' + esc(p.name) + '</strong></a>' + postureTag(p) + '</div>' +
       p.lines.map((l, j) => '<p class="mass-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + '<span class="say" data-text="' + esc(l.text) + '">' + esc(l.text) + '</span></p>').join('') +
-      seasonNote(p) + (p.prayer ? '<a class="small" href="#/prayer/' + p.prayer + '">' + esc(byId(data.prayers, p.prayer).title) + '</a>' : '') + '</div>';
+      note(p) + (p.prayer ? '<a class="small" href="#/prayer/' + p.prayer + '">' + esc(byId(data.prayers, p.prayer).title) + '</a>' : '') + '</div>';
   });
   html += '</div>';
   return {
@@ -102,18 +102,18 @@ export function massPeople() {
       const rate = { slow: 1.3, fast: .85 }[state.settings.rate] || 1;
       let cues = [], k = 0;
       bindListen(root, 'rep', () => {
-        // A part that opens with the people's words is cued by its name, so it is practiced too.
-        cues = parts.flatMap(p => p.lines.map((l, j) => l.who === 'People' ? (j ? null : { text: p.name, reply: l }) : { text: l.text, reply: p.lines[j + 1] }).filter(Boolean))
-          .map(c => ({ text: c.text, words: c.reply && c.reply.who === 'People' ? c.reply.text.split(/\s+/).length : 1 }));
+        // A part that opens with the people's words is cued by its name and paused for all of its people's lines.
+        const words = ls => ls.reduce((n, l) => n + l.text.split(/\s+/).length, 0);
+        cues = parts.flatMap(p => p.lines.map((l, j) => l.who === 'People' ? (j ? null : { text: p.name, n: words(p.lines.filter(x => x.who === 'People')) }) : { text: l.text, n: p.lines[j + 1] && p.lines[j + 1].who === 'People' ? words([p.lines[j + 1]]) : 1 }).filter(Boolean));
         k = 0; return cues.map(c => c.text);
-      }, { gap: () => 900 + cues[k++].words * 480 * rate });
+      }, { gap: () => 900 + cues[k++].n * 480 * rate });
     }
   };
 }
 
 let wake = null;
 async function keepAwake() {
-  try { if (navigator.wakeLock && !wake && document.visibilityState === 'visible') { wake = await navigator.wakeLock.request('screen'); wake.addEventListener('release', () => { wake = null; }); } } catch (e) { wake = null; }
+  try { if (navigator.wakeLock && !wake && document.visibilityState === 'visible') { const lock = await navigator.wakeLock.request('screen'); wake = lock; lock.addEventListener('release', () => { if (wake === lock) wake = null; }); if (!/^#\/mass-at\//.test(location.hash)) letSleep(); } } catch (e) { wake = null; }
 }
 function letSleep() { if (wake) { wake.release().catch(() => {}); wake = null; } }
 window.addEventListener('hashchange', () => { if (!/^#\/mass-at\//.test(location.hash)) letSleep(); });
@@ -125,8 +125,8 @@ export function massAt(n) {
   const now = (p.seasons || []).includes(thisSeason());
   const html = '<div class="at-mass"><div class="at-top"><a class="back" href="#/mass">' + icon('back') + esc(t('Mass guide')) + '</a><span class="at-count">' + i + ' / ' + total + '</span></div>' +
     '<div class="at-title"><h1>' + esc(p.name) + '</h1>' + postureTag(p) + '</div>' +
-    (now ? seasonNote(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
-    (now ? '' : seasonNote(p)) + '</div>' +
+    (now ? note(p) : '') + '<div class="at-lines">' + p.lines.map((l, j) => '<p class="at-line ' + (l.who === 'People' ? 'people' : 'priest') + '">' + (j && p.lines[j - 1].who === l.who ? '' : '<span class="who">' + esc(t(l.who)) + '</span>') + esc(l.text) + '</p>').join('') + '</div>' +
+    (now ? '' : note(p)) + '</div>' +
     '<div class="rosary-nav"><div class="in">' + (i > 1 ? '<a class="btn ghost" href="#/mass-at/' + (i - 1) + '">' + icon('back') + esc(t('Back')) + '</a>' : '<span class="btn ghost" aria-hidden="true" style="visibility:hidden"></span>') +
     (i < total ? '<a class="btn" href="#/mass-at/' + (i + 1) + '">' + esc(t('Next')) + icon('chevron') + '</a>' : '<a class="btn" href="#/mass">' + esc(t('Done')) + '</a>') + '</div></div><div class="rosary-pad"></div>';
   return {

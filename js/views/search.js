@@ -25,7 +25,7 @@ function index() {
   data.saints.saints.forEach(s => add('Saints', 'star', '#/saint/' + s.id, s.name, t('Patron of') + ' ' + s.patron, s.story + ' ' + s.tags.join(' ')));
   const g = data.guides;
   g.mass.parts.forEach(p => add('Guides', 'church', '#/mass', p.name, g.mass.title, p.about));
-  g.massPeople.parts.forEach((p, i) => add('Guides', 'church', '#/mass-at/' + (i + 1), p.name, g.massPeople.title, p.lines.map(l => l.text).join(' ') + ' ' + (p.seasonNote || '')));
+  g.massPeople.parts.forEach((p, i) => add('Guides', 'church', '#/mass-at/' + (i + 1), p.name, g.massPeople.title, p.lines.map(l => l.text).join(' ') + ' ' + (p.note || '')));
   g.basics.items.forEach(x => add('Guides', 'sparkle', '#/basics', x.name, g.basics.title, x.about));
   add('Guides', 'heart', '#/confession', t('Confession guide'), t('Steps and examination of conscience'), g.confession.intro + ' ' + g.confession.steps.map(s => s.name + ' ' + s.about).join(' '));
   add('Guides', 'rosary', '#/rosary', t('Pray the Rosary'), t('Step by step'), Object.values(g.rosary.mysteries).map(m => m.name + ' ' + m.items.join(' ') + ' ' + (m.details || []).map(x => x.fruit + ' ' + x.ref).join(' ')).join(' '));
