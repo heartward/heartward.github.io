@@ -27,6 +27,24 @@ const stepsFigure = (steps, label, { core = -1, plain = false } = {}) => {
   return '<svg viewBox="0 0 360 ' + (steps.length * H + 2) + '" role="img" aria-label="' + esc(t(label)) + '">' + out + '</svg>';
 };
 
+// Boxes side by side under a heading pill: colFig({ head, sub, cols: [[name, [items], foot]], aria }). Item text breaks at "|".
+const colFig = ({ head, sub, cols, aria }) => {
+  const rtl = document.documentElement.dir === 'rtl', n = cols.length, gap = 10, w = (344 - gap * (n - 1)) / n;
+  const rows = Math.max(...cols.map(c => c[1].reduce((k, it) => k + it.split('|').length, 0)));
+  const h = 66 + rows * 20 + cols[0][1].length * 12 + 34;
+  let out = '<rect x="60" y="8" width="240" height="48" rx="24" class="core"/>' + txt(180, 30, t(head), { cls: 'nm' }) + txt(180, 48, t(sub), { cls: 'sm' });
+  cols.forEach(([name, items, foot], i) => {
+    const x = 8 + (rtl ? n - 1 - i : i) * (w + gap), cx = x + w / 2;
+    out += '<line x1="180" y1="58" x2="' + cx + '" y2="76" class="spoke"/>' +
+      '<rect x="' + x + '" y="78" width="' + w + '" height="' + h + '" rx="14" class="box"/>' + txt(cx, 102, t(name), { cls: 'nm' }) +
+      '<line x1="' + (x + 16) + '" y1="112" x2="' + (x + w - 16) + '" y2="112" class="spoke" style="opacity:.5"/>';
+    let y = 136;
+    items.forEach(it => { out += '<circle cx="' + cx + '" cy="' + (y - 14) + '" r="3" class="node"/>' + lines(cx, y + 2, it, 'lbl', 16, 'middle'); y += 16 * it.split('|').length + 18; });
+    out += txt(cx, 78 + h - 12, t(foot), { cls: 'sm' });
+  });
+  return '<svg viewBox="0 0 360 ' + (h + 90) + '" role="img" aria-label="' + esc(t(aria)) + '">' + (rtl ? '<g style="direction:rtl">' + out + '</g>' : out) + '</svg>';
+};
+
 const FIG = {
   // Shield of the Trinity: each Person "is" God; no Person "is not" another.
   trinity: () => {
@@ -315,6 +333,30 @@ const FIG = {
     out += '<line x1="180" y1="64" x2="180" y2="92" class="spoke"/>';
     return '<svg viewBox="0 0 360 260" role="img" aria-label="' + esc(t('Catholic social teaching rests on the dignity of every person. Four principles follow: the common good, solidarity, subsidiarity and care for the poor first.')) + '">' + out + '</svg>';
   },
+  // Lessons 26 to 32 follow the rites of Lent and Easter, not a handout.
+  lent: () => colFig({ head: 'Lent', sub: 'forty days to Easter', aria: 'Three Lenten practices: prayer turns us to God, fasting turns us to ourselves, and almsgiving turns us to our neighbour.', cols: [
+    ['Prayer', ['Gospel|reading', 'Quiet time', 'Stations|on Fridays'], 'with God'],
+    ['Fasting', ['One meal|less', 'No meat|on Fridays', 'A comfort|given up'], 'with myself'],
+    ['Almsgiving', ['Money', 'Time', 'Attention'], 'with my neighbour']] }),
+  scrutinies: () => colFig({ head: 'The scrutinies', sub: 'Sundays 3, 4 and 5 of Lent', aria: 'The three scrutinies: the woman at the well and living water, the man born blind and the light of the world, Lazarus and the resurrection and the life.', cols: [
+    ['Sunday 3', ['The woman|at the well', 'John 4', 'Living water'], 'I am thirsty'],
+    ['Sunday 4', ['The man|born blind', 'John 9', 'The light|of the world'], 'I cannot see'],
+    ['Sunday 5', ['Lazarus', 'John 11', 'The resurrection|and the life'], 'I am bound']] }),
+  creed: () => colFig({ head: 'I believe', sub: 'the Creed in three parts', aria: 'The Creed has three parts: God the Father and creation, God the Son and our redemption, God the Holy Spirit and our sanctification.', cols: [
+    ['Father', ['Almighty', 'Creator of|heaven and|earth'], 'creation'],
+    ['Son', ['Born of Mary', 'Crucified,|died, rose', 'Will come|again'], 'redemption'],
+    ['Holy Spirit', ['The Church', 'Forgiveness|of sins', 'Life|everlasting'], 'sanctification']] }),
+  ourfather: () => colFig({ head: 'Our Father', sub: 'seven petitions', aria: 'The Our Father has seven petitions. The first three are about God: his name, his kingdom, his will. The last four are about us: bread, forgiveness, temptation, evil.', cols: [
+    ['About God', ['Hallowed be|thy name', 'Thy kingdom|come', 'Thy will|be done'], 'three petitions'],
+    ['About us', ['Daily bread', 'Forgive us,|as we forgive', 'Lead us not|into temptation', 'Deliver us|from evil'], 'four petitions']] }),
+  triduum: () => stepsFigure([
+    ['Holy Thursday', 'the Lord\'s Supper and the washing of feet'], ['Good Friday', 'the Passion, and the Cross venerated'],
+    ['Holy Saturday', 'silence at the tomb'], ['The Easter Vigil', 'light, Word, Baptism, Eucharist']
+  ], 'The Easter Triduum: Holy Thursday, the Lord\'s Supper; Good Friday, the Lord\'s Passion; Holy Saturday, waiting at the tomb; the Easter Vigil, the Resurrection and the new sacraments.', { core: 3 }),
+  newlife: () => stepsFigure([
+    ['Baptism', 'a new creation, a child of God'], ['Confirmation', 'sealed with the Holy Spirit'],
+    ['Eucharist', 'united to Jesus, fed for the road'], ['Sent', 'to live it out at home, work and parish']
+  ], 'What the Easter sacraments did: Baptism made you a new creation, Confirmation sealed you with the Spirit, the Eucharist united you to Christ, and you are sent into daily life.', { core: 3 }),
   // The gap of sin, and the Cross that bridges it.
   bridge: () => '<svg viewBox="0 0 360 226" role="img" aria-label="' + esc(t('Sin opened a gap between God and humanity. The Cross of Jesus, true God and true man, bridges it.')) + '">' +
     '<path d="M8 74 H122 V218 H8 Z" class="core"/><path d="M238 74 H352 V218 H238 Z" class="box"/>' +
@@ -329,6 +371,12 @@ const CAPTION = {
   reconcile: 'Five movements of the sacrament. The priest speaks the words of absolution, but it is Christ who forgives (Catechism 1449, 1451-1460).',
   moral: 'All three are judged together (Catechism 1750-1756).',
   social: 'Every principle of Catholic social teaching grows from one root: each person is made in God\'s image (Catechism 1700, 1905-1948).',
+  lent: 'Three practices, three relationships: each one turns us back toward someone (Catechism 1434).',
+  scrutinies: 'Each Gospel meets one need: thirst, darkness, death. Jesus answers each with himself.',
+  creed: 'One Creed, three Persons. Each part tells what one Person of the Trinity does for us (Catechism 190).',
+  ourfather: 'First God, then us: the Lord\'s Prayer puts things in that order (Catechism 2803-2806).',
+  triduum: 'The Triduum is one celebration over three days, and it opens into Easter (Catechism 1168).',
+  newlife: 'What Easter gave you, in the order you received it (Catechism 1212).',
   trinity: 'Read each line out loud: "The Father is God. The Father is not the Son." Three Persons, one God.',
   faith: 'Faith uses the whole person: the mind believes, and the will trusts.',
   stool: 'Take away any one leg and the stool falls. We need all three.',

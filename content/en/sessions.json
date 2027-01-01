@@ -2493,7 +2493,8 @@
       "title": "Lent: prayer, fasting, almsgiving",
       "summary": "Lent is forty days of preparing for Easter through prayer, fasting and almsgiving. For you it is the final retreat before the sacraments.",
       "prayers": [
-        "act-of-contrition"
+        "act-of-contrition",
+        "sacrifice-prayer"
       ],
       "sources": [
         {
@@ -2505,33 +2506,99 @@
           "url": "https://www.biblegateway.com/passage/?search=Matthew+4&version=NRSVCE"
         },
         {
+          "title": "Joel 2:12-19, return to me with all your heart",
+          "url": "https://www.biblegateway.com/passage/?search=Joel+2&version=NRSVCE"
+        },
+        {
           "title": "Catechism 538-540 and 1434-1439",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1427-1433: the call to conversion",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 2447: the works of mercy",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "Lent begins on Ash Wednesday and lasts forty days, recalling Jesus' forty days of fasting in the desert (Matthew 4:1-11). For the whole Church it is a time of conversion; for the elect, those preparing for Baptism, it is the final and most intense stage of preparation (Catechism 540, 1438).",
+        "[[art:Ivan Kramskoy - Христос в пустыне - Google Art Project.jpg|Ivan Kramskoy, Christ in the Wilderness (1872), Tretyakov Gallery, Moscow. Jesus sits alone on the stones at dawn, hands clasped, deciding.]]",
+        "This lesson follows the Church's rites of Lent, not a Symbolon session. The day-by-day steps are in the Lent companion, and the dates of your rites are in Steps along the way.",
+        "[[link:#/lent|Open the Lent companion]]",
+        "[[link:#/rites|Open Steps along the way]]",
+        "## Why forty days?",
+        "Forty is a number the Bible uses for a time of testing that ends in new life. Noah's rain fell forty days. Israel wandered forty years before the Promised Land. Moses fasted forty days on Sinai, and Elijah walked forty days to the mountain of God. Jesus went into the desert for forty days before he began to preach (Catechism 540).",
+        "> Then Jesus was led by the spirit into the desert, to be tempted by the devil. And when he had fasted forty days and forty nights, afterwards he was hungry. — Matthew 4:1-2, Douay-Rheims",
+        "Jesus was tempted in the three ways we are tempted: to put comfort first, to put himself first, and to put power first. Each time he answered from Scripture and trusted his Father. He won the fight we lose, and he did it for us (Catechism 538-540).",
         "## Ash Wednesday",
         "Ashes are placed on our foreheads with the words \"Repent, and believe in the Gospel\" or \"Remember that you are dust, and to dust you shall return.\" Anyone may receive ashes, including those not yet baptized.",
+        "> The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel. — Mark 1:15, Douay-Rheims",
+        "The ashes are made from last year's palms, burned. They are a sign of sorrow for sin and of how short life is. They are not a sign that we are better than anyone else, which is why Jesus warns us not to make a show of our fasting (Matthew 6:16-18).",
+        "Ash Wednesday is not a holy day of obligation, yet churches are full. It is a day of fasting and abstinence. In 2027 it is February 10.",
         "## Three practices",
-        "Jesus speaks of all three in the Sermon on the Mount (Matthew 6:1-18):",
+        "[[figure:lent]]",
+        "Jesus speaks of all three in the Sermon on the Mount (Matthew 6:1-18). Notice that he says \"when you pray, fast, give alms,\" not \"if.\" These are simply what the friends of God do.",
         "- Prayer: turning back to God. Add something: a daily Gospel reading, the Stations of the Cross on Fridays, or a few quiet minutes in church.",
         "- Fasting: letting go of food or comforts so that we hunger for God. Catholics aged 18 to 59 fast on Ash Wednesday and Good Friday (one full meal and two small ones), and those 14 and older abstain from meat on those days and on Fridays of Lent.",
         "- Almsgiving: giving to those in need, with money, time or attention. What we save by fasting can go to the poor; in Canada many parishes support Development and Peace's Share Lent.",
+        "### Prayer",
+        "> But thou, when thou shalt pray, enter into thy chamber, and having shut the door, pray to thy Father in secret: and thy Father who seeth in secret, will repay thee. — Matthew 6:6, Douay-Rheims",
+        "Prayer in Lent is not longer prayer for its own sake. It is prayer that goes deeper. Choose a fixed time and place, and keep it even on the days when it feels dry. Ten faithful minutes are worth more than an hour once.",
+        "### Fasting",
+        "> But thou, when thou fastest, anoint thy head, and wash thy face; That thou appear not to men to fast, but to thy Father, who is in secret: and thy Father who seeth in secret, will repay thee. — Matthew 6:17-18, Douay-Rheims",
+        "Fasting teaches the body to obey the soul. It also makes us feel a little of the hunger of the poor. If you are not able to fast from food (illness, pregnancy, a medical reason), fast from something else: a screen, a complaint, a second coffee, a habit of gossip. The Church's rules are a minimum, and a priest or your sponsor can guide you.",
+        "### Almsgiving",
+        "> But when thou dost alms, let not thy left hand know what thy right hand doth. — Matthew 6:3, Douay-Rheims",
+        "Giving to the poor is not an extra. Sacred Scripture and the Church count it among the works that repair sin (Catechism 1434, 2447). The corporal works of mercy feed the hungry, give drink to the thirsty, clothe the naked, shelter the stranger, visit the sick and prisoners, and bury the dead. The spiritual works include teaching the ignorant, advising the doubtful, comforting the sorrowful, forgiving injuries and praying for the living and the dead.",
         "## Why give things up?",
         "Lent is not about proving how strong we are. Small sacrifices make room in our hearts, help us notice our attachments, and unite us with Jesus who gave everything for us.",
+        "> Now therefore saith the Lord: Be converted to me with all your heart, in fasting, and in weeping, and in mourning. And rend your hearts, and not your garments, and turn to the Lord your God: for he is gracious and merciful, patient and rich in mercy. — Joel 2:12-13, Douay-Rheims",
+        "The Church reads this on Ash Wednesday. The call is to the heart. A fast that leaves us proud or bitter has missed its point, and a small fast that leaves us humble and kind has found it.",
+        "## The liturgy changes too",
+        "The colour is purple, the Gloria is not sung, and the Alleluia is put away until Easter. The flowers are sparse and the organ is quiet. Everything is plainer, so that Easter can sound louder. The fourth Sunday, called Laetare (\"Rejoice!\"), allows rose vestments, a small sign that Easter is near.",
         "## For the elect",
-        "On the first Sunday of Lent the elect usually celebrate the Rite of Election with the bishop. Then come the scrutinies and the presentations of the Creed and the Lord's Prayer. Let your whole parish pray for you, and pray for each other."
+        "On the first Sunday of Lent the elect usually celebrate the Rite of Election with the bishop. Then come the scrutinies and the presentations of the Creed and the Lord's Prayer. Let your whole parish pray for you, and pray for each other.",
+        "Baptized candidates do not have the scrutinies, because they are already baptized, but they are not left out. Lent is also for them a time of conversion, often with a penitential service and their first Confession before Easter.",
+        "## A plan for this Lent",
+        "- Choose one practice of prayer, one of fasting and one of almsgiving. Keep them small enough to keep.",
+        "- Write them in the Lent companion as your Lenten promises, so you can look back at Easter.",
+        "- Go to Mass on Sundays, and the Stations of the Cross on a Friday if your parish keeps them.",
+        "- If you fail, start again the next day. Lent is about returning, not about being perfect.",
+        "[[link:#/prayer/act-of-contrition|Pray the Act of Contrition]]",
+        "## Questions to reflect on",
+        "- 1. Where does your heart go when nobody is looking? What would you like to turn away from this Lent?",
+        "- 2. Which of the three practices is hardest for you, and which comes most easily? What does that tell you?",
+        "- 3. Who is near you who needs something you could give: money, time, a phone call?"
       ],
-      "reflection": "Choose one practice of prayer, one of fasting and one of almsgiving for this Lent. Write them in your journal so you can look back at Easter."
+      "reflection": "Choose one practice of prayer, one of fasting and one of almsgiving for this Lent. Write them in your journal so you can look back at Easter. Then write one sentence: what do you hope Lent will change in you by Easter?",
+      "deeper": [
+        {
+          "title": "What is the difference between fasting and abstinence?",
+          "text": "Fasting is eating less: one full meal and two small ones that do not add up to a full meal, with nothing between meals. Abstinence is not eating meat. In Canada, Catholics aged 14 and older abstain from meat on Ash Wednesday, Good Friday and the Fridays of Lent, and those from 18 to 59 also fast on Ash Wednesday and Good Friday. Those who cannot keep them, for health or age, are not bound (Catechism 1438, 2043). For the other Fridays of the year Canadian bishops allow another penance in place of meat."
+        },
+        {
+          "title": "Why are Sundays in Lent not counted?",
+          "text": "From Ash Wednesday to Holy Saturday is 46 days. Leave out the six Sundays and forty days of fasting remain. Every Sunday is a small Easter, a day of the Lord's resurrection, so the strict fast is relaxed. Many people who give up something for Lent still keep the promise on Sundays, and others keep it straight through. Either is fine, as long as the promise serves prayer and not pride (Catechism 1166, 1438)."
+        },
+        {
+          "title": "Why do Catholics say that fasting is prayer with the body?",
+          "text": "We are body and soul together. When the body is hungry, the soul notices what it really depends on. Fasting without prayer is a diet, and prayer without any fasting can stay in the head. The two together teach us to wait on God. The Church has always joined them, and Jesus assumes it: \"This kind can go out by nothing, but by prayer and fasting\" (Mark 9:28, Douay-Rheims)."
+        }
+      ]
     },
     {
       "id": "s27",
       "stage": "enlightenment",
       "title": "The scrutinies: turning toward Christ",
       "summary": "On the third, fourth and fifth Sundays of Lent the parish prays over the elect, asking God to heal what is weak and strengthen what is good.",
-      "prayers": [],
+      "prayers": [
+        "jesus-prayer",
+        "come-holy-spirit",
+        "act-of-contrition-short"
+      ],
       "sources": [
         {
           "title": "John 4:5-42, the woman at the well",
@@ -2544,23 +2611,83 @@
         {
           "title": "John 11:1-45, the raising of Lazarus",
           "url": "https://www.biblegateway.com/passage/?search=John+11&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1237-1238: exorcisms and the anointing before Baptism",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1427-1433: conversion of heart",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 994, 1216 and 694: the resurrection, enlightenment and living water",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "The scrutinies are prayers of healing and strength for the elect, celebrated at Mass on the third, fourth and fifth Sundays of Lent. \"Scrutiny\" sounds like an exam, but it is not a test of you. It is God looking into the heart with love, to uncover and heal whatever is weak or sinful, and to strengthen all that is good.",
+        "[[art:Duccio di Buoninsegna - Christ and the Samaritan Woman - Google Art Project.jpg|Duccio di Buoninsegna, Christ and the Samaritan Woman (1310-11), from the Maesta, Thyssen-Bornemisza Museum, Madrid. Jesus sits at Jacob's well and asks her for water.]]",
+        "Your parish celebrates the scrutinies only for the elect, those preparing for Baptism. Baptized candidates have a different and lighter path to Easter, often with a penitential service and Confession. The rites and their dates are in Steps along the way. This lesson follows them, not a Symbolon session.",
+        "[[link:#/rites|Open Steps along the way]]",
+        "[[link:#/lent|Open the Lent companion]]",
         "## Three Gospels, three encounters",
-        "The readings come from Year A, the oldest Gospels the Church has used with those preparing for Baptism:",
+        "[[figure:scrutinies]]",
+        "The readings come from Year A, the oldest Gospels the Church has used with those preparing for Baptism. When elect are preparing for Baptism, the parish uses them even in Years B and C. This year, 2027, is Year A, so everyone at Mass hears them with you.",
         "- First scrutiny, the woman at the well (John 4:5-42): Jesus offers living water to someone thirsty for more. He knows everything about her and still offers her life.",
         "- Second scrutiny, the man born blind (John 9:1-41): Jesus is the light of the world. He opens eyes, and the man comes to faith step by step.",
         "- Third scrutiny, the raising of Lazarus (John 11:1-45): Jesus is the resurrection and the life. He calls us out of every tomb.",
+        "In 2027 the three Sundays are February 28, March 7 and March 14. Your parish may celebrate them at a different Mass, so ask your coordinator.",
+        "## The first scrutiny: thirst",
+        "A woman comes to a well at noon, alone, at the hour nobody else comes. Jesus asks her for a drink and turns the request into a gift.",
+        "> Whosoever drinketh of this water, shall thirst again; but he that shall drink of the water that I will give him, shall not thirst for ever: But the water that I will give him, shall become in him a fountain of water, springing up into life everlasting. — John 4:13-14, Douay-Rheims",
+        "He tells her the truth about her life without shaming her, and she runs to tell her town: \"Come, and see a man who hath told me all things whatsoever I have done. Is not he the Christ?\" (John 4:29, Douay-Rheims). Being known and loved at once is what the first scrutiny prays for. The living water is the Holy Spirit, given in Baptism (Catechism 694).",
+        "What does this scrutiny ask of you? To name your thirst: for belonging, for approval, for success, for peace. Only Jesus can fill it.",
+        "## The second scrutiny: light",
+        "A man who has never seen is given sight by Jesus, who makes mud, puts it on his eyes and sends him to wash. The man's sight grows in steps: \"the man that is called Jesus,\" then \"a prophet,\" then \"Lord.\"",
+        "> I am the light of the world. — John 9:5, Douay-Rheims",
+        "> One thing I know, that whereas I was blind, now I see. — John 9:25, Douay-Rheims",
+        "The man is thrown out by those who claim to see, and Jesus finds him again. \"I believe, Lord. And falling down, he adored him\" (John 9:38, Douay-Rheims). The early Church called Baptism enlightenment for this reason, and you will be given a lit candle at the Vigil (Catechism 1216, 1243).",
+        "What does this scrutiny ask of you? To admit where you still cannot see: a hurt you hold, a habit you defend, a prejudice you have not looked at.",
+        "## The third scrutiny: life",
+        "Lazarus has been in the tomb four days. Jesus weeps, a fact the Gospel keeps short: \"And Jesus wept\" (John 11:35, Douay-Rheims). Then he speaks to Martha.",
+        "> I am the resurrection and the life: he that believeth in me, although he be dead, shall live: And every one that liveth, and believeth in me, shall not die for ever. Believest thou this? — John 11:25-26, Douay-Rheims",
+        "Jesus cries out, \"Lazarus, come forth,\" and the man who was dead comes out still wrapped in his grave clothes. Then Jesus says to those around him: \"Loose him, and let him go\" (John 11:43-44, Douay-Rheims). Jesus gives the life, and his people help to unbind it. This is what your sponsor and parish are doing (Catechism 994).",
+        "What does this scrutiny ask of you? To name what is dead in you, or what binds you, and to let Jesus and his Church call you out.",
         "## What happens",
         "After the homily the elect come forward, often with their godparents or sponsors, who place a hand on their shoulder. The parish prays for them. The priest prays a prayer of exorcism, asking God to free them from the power of evil, and lays hands on them in silence.",
         "An exorcism here is not a dramatic movie scene. It is a quiet prayer of the whole Church, asking Christ to set someone free (Catechism 1237).",
+        "The prayers ask for very concrete things: that you have a deep sense of sin, that you know Christ as your Saviour, that you be freed from the power of evil and from false hopes, and that the Holy Spirit strengthen you. Then the elect return to their places and the Mass goes on, and afterwards many parishes have a meal or a blessing.",
+        "## What a scrutiny is not",
+        "- It is not a test that you can pass or fail.",
+        "- It is not a confession of your sins in public. Nothing is said aloud about you.",
+        "- It is not a demand that you already be holy. God heals those who come to him as they are.",
+        "- It is not magic. It asks for the grace already promised, and you answer by turning toward Christ (Catechism 1427-1433).",
         "## Preparing your heart",
-        "Before each scrutiny, read the Gospel and ask: What thirst do I bring to Jesus? Where am I still blind? What tomb do I need him to call me out of?"
+        "Before each scrutiny, read the Gospel and ask: What thirst do I bring to Jesus? Where am I still blind? What tomb do I need him to call me out of?",
+        "Three steps help. First, read the Gospel on Monday and again the evening before. Second, write a few lines about what you notice. Third, talk it over with your sponsor, who will stand behind you.",
+        "[[link:#/prayer/jesus-prayer|Pray the Jesus Prayer]]",
+        "## Questions to reflect on",
+        "- 1. The woman at the well hid, and then ran to tell her town. What do you hide? What would you like to tell?",
+        "- 2. The man born blind grew in faith one step at a time. Where are you on that road?",
+        "- 3. Lazarus needed to be unbound by other people. Who helps you, and whom do you help?"
       ],
-      "reflection": "Which of the three Gospel stories speaks most to where you are now? Write a short prayer to Jesus about it."
+      "reflection": "Which of the three Gospel stories speaks most to where you are now? Write a short prayer to Jesus about it. Then ask your sponsor which of the three is their own story.",
+      "deeper": [
+        {
+          "title": "What about the sponsors and godparents?",
+          "text": "At each scrutiny your sponsor or godparent places a hand on your shoulder. They stand for your parish and for the people who promise to help you. They are asked to support you in prayer and example, and to help you when the road is hard (Catechism 1255). Tell them what you need. Many sponsors say the scrutinies were the moment they felt they were really walking with someone."
+        },
+        {
+          "title": "Why does the Church speak of exorcism at all?",
+          "text": "Baptism frees us from sin and from the power of the evil one, and the Church has always prayed for that freedom in simple prayers before Baptism. These are called minor exorcisms, and they are prayers, not the rare and careful ritual sometimes shown in films. They mean that Christ is stronger than evil, and that we do not fight it alone (Catechism 1237, 1673). The anointing with the oil of catechumens that accompanies them is also a sign of strength (Catechism 1237-1238)."
+        },
+        {
+          "title": "Why are these three Gospels so old?",
+          "text": "The Church has read these three chapters of John with those preparing for Baptism since the early centuries, and the Fathers of the Church, such as Saint Augustine and Saint Ambrose, preached on them. They tell the same story of Baptism in three pictures: water, light, life (Catechism 694, 1216, 994)."
+        }
+      ]
     },
     {
       "id": "s28",
@@ -2569,32 +2696,97 @@
       "summary": "The Church hands on to you her profession of faith, the Creed, so that you can make it your own at Baptism.",
       "prayers": [
         "apostles-creed",
-        "nicene-creed"
+        "nicene-creed",
+        "act-of-faith"
       ],
       "sources": [
         {
           "title": "Catechism 185-197: the creeds",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Romans 10:8-13, believe in the heart and confess with the mouth",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+10&version=NRSVCE"
+        },
+        {
+          "title": "Matthew 16:13-20, Peter's confession",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+16&version=NRSVCE"
+        },
+        {
+          "title": "Matthew 28:16-20, the Trinity and Baptism",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVCE"
+        },
+        {
+          "title": "Catechism 1247-1249: the catechumenate",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "During Lent the Church gives the elect two treasures: the Creed and the Lord's Prayer. These are called the Presentations. In the early Church, the elect learned the Creed by heart and \"gave it back\" by reciting it before their Baptism.",
+        "Your parish will hand you the Creed in a short rite, usually in the week after the first scrutiny, and you will give it back on Holy Saturday morning or at the Vigil. The dates are in Steps along the way, and this lesson follows those rites, not a Symbolon session.",
+        "[[link:#/rites|Open Steps along the way]]",
+        "[[link:#/prayer/apostles-creed|Pray the Apostles' Creed]]",
         "## What a creed is",
         "A creed is a summary of the faith. The word comes from the Latin credo, \"I believe.\" Creeds are also called symbols, from a Greek word for a token that proves you belong. That is where the name Symbolon comes from (Catechism 185-188).",
+        "Think of a broken coin. Two friends each keep half, and when they meet years later the halves fit together and prove who they are. The Creed is the half of the coin every Catholic carries. When you say it, you fit your faith against the faith of the whole Church, in every country and every century.",
+        "## Why we need one",
+        "The Bible is large. The Creed gathers its centre into a few lines so that a person can carry it, pray it and pass it on. Those who first heard the Gospel could not wait until they had read every book. They were given the heart of the faith first, as a sentence they could say (Catechism 186-188).",
+        "> For if thou confess with thy mouth the Lord Jesus, and believe in thy heart that God hath raised him up from the dead, thou shalt be saved. For, with the heart, we believe unto justice; but, with the mouth, confession is made unto salvation. — Romans 10:9-10, Douay-Rheims",
+        "Faith has two parts. It is a gift of God that we trust, and it is also something we say and hold. The Creed is the second part. Each of us says \"I believe,\" yet we never believe alone: the faith we profess is the faith of the whole Church, handed down to each person (Catechism 166-167).",
         "## Two creeds",
         "- The Apostles' Creed: the ancient baptismal creed of the Church in Rome (Catechism 194).",
         "- The Nicene Creed: from the Councils of Nicaea (325) and Constantinople (381), said at Sunday Mass (Catechism 195).",
+        "Both say the same faith. The Apostles' Creed is shorter and was asked of those being baptized. The Nicene Creed is longer because the Church had to say clearly, against mistakes about Jesus and the Holy Spirit, who they are: that the Son is \"consubstantial with the Father,\" truly God, and that the Spirit is \"the Lord, the giver of life.\" You looked at these early mistakes in your lesson on Jesus.",
         "## Its shape",
+        "[[figure:creed]]",
         "The Creed has three parts, one for each Person of the Trinity (Catechism 190):",
         "- God the Father and creation.",
         "- God the Son and our redemption: his birth, death, resurrection and return.",
         "- God the Holy Spirit and our sanctification: the Church, the forgiveness of sins, the resurrection and eternal life.",
         "Look back over your lessons: almost every one has explained a line of the Creed.",
+        "## A walk through the Apostles' Creed",
+        "### I believe in God, the Father almighty, creator of heaven and earth",
+        "God is one, and he is a Father: a God who makes, loves and cares, not a remote force. \"Almighty\" means that nothing is impossible for his love (Catechism 268-274). \"Creator\" means that everything that exists is a gift, including you (Catechism 279-301).",
+        "### And in Jesus Christ, his only Son, our Lord",
+        "Jesus is not one son of God among many. He is the eternal Son, and through him we become children by adoption. \"Lord\" was the name the Jews used for God. To call Jesus Lord is to say he is God (Catechism 441-455).",
+        "### Who was conceived by the Holy Spirit, born of the Virgin Mary",
+        "God became a real human being, with a mother, a body and a life. This is the Incarnation (Catechism 456-483, 484-511). It is why Mary is honoured in the Creed.",
+        "### Suffered under Pontius Pilate, was crucified, died and was buried",
+        "The Creed names a Roman governor, to say that this happened in history. Jesus really died, and he died for our sins (Catechism 571-630).",
+        "### He descended into hell. On the third day he rose again from the dead",
+        "\"Hell\" here means the place of the dead, where Jesus went to free the just who had died before him (Catechism 632-637). Then he rose, with his body, and the tomb was empty. This is the centre of the faith (Catechism 638-658).",
+        "### He ascended into heaven, and is seated at the right hand of God the Father almighty. From there he will come to judge the living and the dead",
+        "Jesus is now with the Father, and he is also with us. He will come again, and we will be judged by love (Catechism 659-682).",
+        "### I believe in the Holy Spirit, the holy catholic Church, the communion of saints",
+        "The Spirit is the third Person of the Trinity, and the Church is his work. \"Catholic\" means universal, for all people and all time. The communion of saints is the family of God in heaven, in purgatory and on earth (Catechism 683-747, 748-975).",
+        "### The forgiveness of sins, the resurrection of the body, and life everlasting. Amen",
+        "We believe that sin can be forgiven, that our bodies will rise, and that life with God does not end. \"Amen\" means \"so it is, and I stake my life on it\" (Catechism 976-1065).",
         "## Making it your own",
-        "At the Easter Vigil, before you are baptized, you will be asked: \"Do you believe in God, the Father almighty…?\" and you will answer, \"I do.\" Learn the Apostles' Creed by heart this week. The app's Pray tab can read it aloud with you."
+        "At the Easter Vigil, before you are baptized, you will be asked: \"Do you believe in God, the Father almighty…?\" and you will answer, \"I do.\" Learn the Apostles' Creed by heart this week. The app's Pray tab can read it aloud with you.",
+        "Here is one way to learn it. Say one line on each day and add the next, so that by the end of the week you know it all. Say it when you wake up, on the way to work, and at night. Slowly, so that you mean each word.",
+        "> Thou art Christ, the Son of the living God. — Matthew 16:16, Douay-Rheims",
+        "Peter gave the first confession of faith when Jesus asked, \"But whom do you say that I am?\" Every line of the Creed is an answer to that question.",
+        "## Questions to reflect on",
+        "- 1. Which lines of the Creed would you have said easily a year ago, and which ones are new?",
+        "- 2. Is there a line that you cannot say yet with your whole heart? What would help?",
+        "- 3. Who passed the faith on to you, and to whom might you pass it on?"
       ],
-      "reflection": "Which line of the Creed means the most to you right now? Which one do you still have questions about?"
+      "reflection": "Which line of the Creed means the most to you right now? Which one do you still have questions about? Bring both to your sponsor or your class.",
+      "deeper": [
+        {
+          "title": "Why \"I believe\" and not \"I know\"?",
+          "text": "Faith is certain, yet it is a different certainty from a proof. We believe because God has spoken and we trust him, as we trust a friend. The Church teaches that faith is reasonable, and that it is also a free gift and a personal answer (Catechism 153-159). You will keep asking questions all your life, and that is not a sign of weak faith. It is how faith grows."
+        },
+        {
+          "title": "Why do we say \"the holy catholic Church\" if we are not all Catholic?",
+          "text": "Here \"catholic\" is a small letter and a Greek word: kath' holon, \"according to the whole.\" The Church is catholic because Christ is in her fully and because she is sent to all people (Catechism 830-831). It is also the name of the Roman Catholic Church, which is in communion with the Pope. Most Christians say the same Creed and mean the same word."
+        },
+        {
+          "title": "What is the difference between the two creeds at Mass?",
+          "text": "At Sunday Mass we usually say the Nicene Creed, but in Lent and Easter the Church permits the Apostles' Creed, because it is the baptismal creed. The Nicene Creed adds, among other lines, \"God from God, Light from Light\" and \"who proceeds from the Father and the Son.\" The phrase \"and the Son\" is one of the points on which the Orthodox and the Catholic Churches still differ, and it has been part of the separation between East and West (Catechism 245-248)."
+        }
+      ]
     },
     {
       "id": "s29",
@@ -2602,24 +2794,50 @@
       "title": "The Lord's Prayer is handed on to you",
       "summary": "The Church hands on to you the prayer Jesus himself taught, the Our Father, the summary of the whole Gospel.",
       "prayers": [
-        "our-father"
+        "our-father",
+        "jesus-prayer",
+        "night-prayer"
       ],
       "sources": [
         {
-          "title": "Matthew 6:9-13, the Lord's Prayer",
+          "title": "Matthew 6:5-15, the Lord's Prayer",
           "url": "https://www.biblegateway.com/passage/?search=Matthew+6&version=NRSVCE"
         },
         {
+          "title": "Luke 11:1-13, teach us to pray",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+11&version=NRSVCE"
+        },
+        {
+          "title": "Romans 8:14-17, the Spirit of adoption",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+8&version=NRSVCE"
+        },
+        {
           "title": "Catechism 2759-2865: the Lord's Prayer",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 2607-2615: Jesus teaches us to pray",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "When the disciples asked Jesus, \"Lord, teach us to pray,\" he gave them the Our Father (Luke 11:1-4). The Church presents this prayer to the elect during Lent. After Baptism you will pray it as a child of God, calling him Father in a new way. Tertullian called it \"the summary of the whole Gospel\" (Catechism 2761).",
+        "Your parish will hand you the prayer in a short rite in the fifth week of Lent, and you will pray it with the faithful for the first time at the Easter Vigil. The dates are in Steps along the way, and this lesson follows those rites, not a Symbolon session.",
+        "[[link:#/rites|Open Steps along the way]]",
+        "[[link:#/prayer/our-father|Pray the Our Father]]",
+        "[[art:Brooklyn Museum - The Lord's Prayer (Le Pater Noster) - James Tissot.jpg|James Tissot, The Lord's Prayer (Le Pater Noster), Brooklyn Museum. Jesus teaches the disciples the words.]]",
+        "## Why a given prayer?",
+        "Jesus warned against prayer that is all words: \"speak not much, as the heathens\" (Matthew 6:7, Douay-Rheims). But he did not leave us to invent our own. He gave us a few words that hold all the others. We can pray in our own words, and we can pray these.",
+        "> And when you are praying, speak not much, as the heathens. For they think that in their much speaking they may be heard. Be not you therefore like to them. For your Father knoweth what is needful for you, before you ask him. — Matthew 6:7-8, Douay-Rheims",
+        "> Thus therefore shall you pray: Our Father who art in heaven, hallowed be thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our supersubstantial bread. And forgive us our debts, as we also forgive our debtors. And lead us not into temptation. But deliver us from evil. Amen. — Matthew 6:9-13, Douay-Rheims",
+        "The Douay-Rheims says \"supersubstantial bread\" where many translations say \"daily bread\" and \"debts\" where we say \"trespasses.\" Both are from the Greek and Latin, and both are heard in the Church's prayer.",
         "## Our Father, who art in heaven",
         "We call God Father because Jesus lets us share his own relationship with the Father. \"Our\" reminds us we never pray alone (Catechism 2779-2796).",
+        "> For you have not received the spirit of bondage again in fear; but you have received the spirit of adoption of sons, whereby we cry: Abba (Father). — Romans 8:15, Douay-Rheims",
+        "\"Abba\" is what a small child says at home. That is the astonishing thing: the almighty Creator asks us to say it. \"In heaven\" does not mean far away. It means that God is holy and that he is not like us, and it also means that he is near, in the heart of the person who prays (Catechism 2794-2796).",
         "## Seven petitions",
+        "[[figure:ourfather]]",
         "The first three are about God, the last four about our needs (Catechism 2803-2806):",
         "- Hallowed be thy name: may God's name be honoured as holy, in us and in the world.",
         "- Thy kingdom come: may God's reign of love grow now and come in fullness when Christ returns.",
@@ -2628,82 +2846,249 @@
         "- Forgive us our trespasses as we forgive those who trespass against us: God's mercy flows into a heart that also forgives.",
         "- Lead us not into temptation: give us strength not to give in when we are tested.",
         "- Deliver us from evil: free us from the evil one and all his works.",
+        "### Hallowed be thy name",
+        "We do not make God's name holy. We ask that it be known as holy, beginning with our own lives: when people see how we live, may they praise the Father (Catechism 2807-2815).",
+        "### Thy kingdom come",
+        "The kingdom is Jesus himself, and his rule of love and justice. We ask that it grow in our hearts, our homes and our country, and come in fullness at the end. The early Christians also ended with \"Come, Lord Jesus\" (Catechism 2816-2821).",
+        "### Thy will be done",
+        "This is the prayer of Jesus in Gethsemane. It is not resignation. It is the trust of a child who knows the Father wants the best for us. It is the hardest petition to pray, and the one that changes a life (Catechism 2822-2827).",
+        "### Give us this day our daily bread",
+        "It covers the food we need and reminds us to share it. It also means the Word of God and the Eucharist. It says \"our\" and \"today,\" teaching us to ask for enough and to trust for tomorrow (Catechism 2828-2837).",
+        "### Forgive us our trespasses",
+        "This is the only petition on which Jesus comments afterwards: if we forgive others, the Father will forgive us, and if we do not, he will not (Matthew 6:14-15). To refuse to forgive is to close the door on the forgiveness we need (Catechism 2838-2845).",
+        "### Lead us not into temptation",
+        "God does not tempt anyone to do evil. We ask him not to let us enter into temptation, to keep us from giving in, and to give us the watchfulness and strength to win (Catechism 2846-2849).",
+        "### Deliver us from evil",
+        "\"Evil\" here means the evil one, the devil, and all that goes with him: sin, fear and death. We ask that Christ, who has already won, deliver us now and at the end (Catechism 2850-2854).",
+        "## The doxology",
+        "At Mass, after the priest's prayer, the people say \"For the kingdom, the power and the glory are yours, now and for ever.\" This short praise is not in the Gospel text. It was added by the early Church, and it turns the end of the prayer back toward God (Catechism 2855-2856).",
         "## Praying it slowly",
-        "Try praying the Our Father very slowly, one phrase per breath, stopping on the line that catches your heart. St. Teresa of Avila said a person could spend a whole hour on it."
+        "Try praying the Our Father very slowly, one phrase per breath, stopping on the line that catches your heart. St. Teresa of Avila said a person could spend a whole hour on it.",
+        "A good way to learn it by heart: say it three times a day this week, at the same times, for example on waking, at lunch and before sleep. On each day, stop on one petition and ask what it means for your day.",
+        "[[link:#/prayer/night-prayer|Open the Night Prayer]]",
+        "## Questions to reflect on",
+        "- 1. What does it mean to you that you may call God \"Father\"? Is it easy or difficult, and why?",
+        "- 2. Which petition do you pray most often, and which one do you avoid?",
+        "- 3. Is there someone you need to forgive before you say \"as we forgive\"?"
       ],
-      "reflection": "Which line of the Our Father is hardest for you to pray honestly? Bring that to God this week."
+      "reflection": "Which line of the Our Father is hardest for you to pray honestly? Bring that to God this week. If it is the line about forgiving, write the name of the person in your journal and ask God for the strength to start.",
+      "deeper": [
+        {
+          "title": "Why \"debts\" or \"trespasses\"?",
+          "text": "The Greek of Matthew says \"debts,\" as in something we owe. Luke says \"sins.\" The English \"trespasses\" comes from an old translation and is used by most Catholics and Anglicans in English-speaking countries, while some Christians say \"debts.\" All three mean the same: we owe God a love we have not paid, and he cancels it (Catechism 2838-2845)."
+        },
+        {
+          "title": "Why do we join hands at the Our Father?",
+          "text": "Holding hands at the Our Father is not part of the Church's liturgy. Some parishes do it as a sign of unity, and the Church does not forbid it, but the priest normally holds his hands out in the old position of prayer, the orans. You need not join hands and nobody will mind. It is a prayer that calls us brothers and sisters, whatever we do with our hands (Catechism 2790-2793)."
+        },
+        {
+          "title": "How is the Lord's Prayer a summary of the Gospel?",
+          "text": "Tertullian and Augustine both saw the whole message of Jesus in these few lines: God is Father, his kingdom is near, his will is good, we need bread, forgiveness and protection. If you read the Gospels after learning the Our Father you will see each petition acted out in the life of Jesus. It is also the prayer that Catholics pray most often, at Mass, in the Rosary and at the bedside (Catechism 2761-2766)."
+        }
+      ]
     },
     {
       "id": "s30",
       "stage": "enlightenment",
       "title": "Holy Week and the Easter Vigil",
       "summary": "Holy Week leads to the Easter Vigil, the night you receive the sacraments. Here is what to expect.",
-      "prayers": [],
+      "prayers": [
+        "christ-crucified",
+        "anima-christi",
+        "o-sacrament"
+      ],
       "sources": [
         {
           "title": "John 13-20, from the Last Supper to the empty tomb",
           "url": "https://www.biblegateway.com/passage/?search=John+13&version=NRSVCE"
         },
         {
+          "title": "Romans 6:3-11, buried and raised with Christ",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+6&version=NRSVCE"
+        },
+        {
+          "title": "Luke 22:14-20, the Last Supper",
+          "url": "https://www.biblegateway.com/passage/?search=Luke+22&version=NRSVCE"
+        },
+        {
           "title": "Catechism 1163-1171 and 1212-1233",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1168-1171: the Easter Triduum",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "Holy Week is the most important week of the Church year. It walks with Jesus through his last days, his death and his resurrection (Catechism 1168-1169).",
+        "[[figure:triduum]]",
+        "This lesson follows the Church's liturgy, not a Symbolon session. The Lent companion has a step for each day of Holy Week and the Triduum, and Steps along the way has your own rites and dates.",
+        "[[link:#/lent|Open the Lent companion]]",
+        "[[link:#/rites|Open Steps along the way]]",
+        "In 2027, Palm Sunday is March 21, Holy Thursday is March 25, Good Friday is March 26 and the Easter Vigil is on Saturday night, March 27. Easter Sunday is March 28.",
         "## Palm Sunday",
         "We carry palms and remember Jesus entering Jerusalem as king, then hear the whole Passion read aloud.",
+        "The crowd that shouts \"Hosanna\" soon shouts \"Crucify him.\" The Passion is read by several voices, and the people take the crowd's part. It is meant to make us hear ourselves in it. Many people keep the palm at home behind a crucifix or picture until next Ash Wednesday, when the parish burns it for ashes.",
+        "## Holy Week before the Triduum",
+        "On Monday to Wednesday the Gospels lead us to the Last Supper, with Judas's betrayal and the anointing at Bethany. In many dioceses on Holy Week morning the bishop blesses the oils at the Chrism Mass: the oil of catechumens, the oil of the sick and the holy chrism. These are the oils used at your Baptism and Confirmation this year (Catechism 1238, 1294-1296).",
         "## The Easter Triduum",
-        "The three days from Holy Thursday evening to Easter Sunday evening are one great celebration.",
+        "The three days from Holy Thursday evening to Easter Sunday evening are one great celebration. Their liturgy is one service spread across three days: it opens on Thursday with the Sign of the Cross, and it does not end until the Vigil's closing blessing.",
         "- Holy Thursday: the Mass of the Lord's Supper. Jesus gives us the Eucharist and the priesthood and washes his disciples' feet. Afterwards the Blessed Sacrament is carried to an altar of repose for quiet prayer.",
         "- Good Friday: no Mass is celebrated. We hear the Passion, pray for the whole world, and come forward to venerate the Cross. It is a day of fasting.",
         "- Holy Saturday: the Church waits in silence at the tomb. In many parishes the elect gather in the morning for prayer and the \"Ephphatha\" rite, opening their ears and mouths to the Gospel.",
+        "### Holy Thursday",
+        "> Before the festival day of the pasch, Jesus knowing that his hour was come, that he should pass out of this world to the Father: having loved his own who were in the world, he loved them unto the end. — John 13:1, Douay-Rheims",
+        "The Gloria is sung one last time, with the bells, and then the bells and the organ fall silent until the Vigil. The priest washes the feet of several people. \"If then I being your Lord and Master, have washed your feet; you also ought to wash one another's feet\" (John 13:14, Douay-Rheims). At the end the Blessed Sacrament is carried in procession to a side altar, and the church is stripped bare. Many parishes stay in prayer there until midnight, keeping watch with Jesus as he asked his friends to do (Catechism 1337-1344).",
+        "### Good Friday",
+        "There is no Mass on this day, and the altar is bare. The priest enters in silence and lies down, or kneels, before it. Then come three parts:",
+        "- The Word: the Passion according to John, and the great prayers for the Church, the Pope, those who do not believe, the suffering and the world.",
+        "- The Cross: a wooden cross is shown and the people come forward to venerate it with a bow, a kiss or a touch. The Church calls this adoration of Christ who died on it.",
+        "- Communion: the Blessed Sacrament kept from Thursday is given to the faithful, and the service ends without a blessing.",
+        "> And Jesus having taken the vinegar, said: It is consummated. And bowing his head, he gave up the ghost. — John 19:30, Douay-Rheims",
+        "Good Friday is a day of fasting and abstinence: Catholics abstain from meat from age 14, and fast from age 18 to 59. It is also the day when the Church asks the elect to keep the paschal fast, a full day of little food that leads into Holy Saturday and the Vigil.",
+        "### Holy Saturday",
+        "No Mass, no sacraments other than penance and the anointing of the sick, and the altar bare. It is a day of quiet. The Church does nothing, because Jesus is in the tomb and she waits.",
+        "If your parish gathers the elect in the morning, the preparation rites usually include the Ephphatha (the priest touches your ears and mouth and says \"Be opened\"), the giving back of the Creed, and the choosing of a baptismal name if you want one. Take a quiet day: rest, pray, eat simply, and stay off the phone.",
         "## The Easter Vigil",
         "After dark, the Church celebrates the greatest night of the year (Catechism 1217):",
         "- The Service of Light: a new fire is blessed and the Easter candle lit. Its light passes from candle to candle, and the Exsultet, the great Easter proclamation, is sung.",
         "- The Liturgy of the Word: several readings tell the whole story of salvation, from creation to the Resurrection. The Gloria and the Alleluia return.",
         "- Baptism and Confirmation: the elect renounce sin, profess faith, and are baptized and confirmed. Candidates already baptized make their profession of faith and are confirmed.",
         "- The Eucharist: you receive Holy Communion for the first time.",
+        "### The Service of Light",
+        "All the lights in the church are out. A fire is lit outside and blessed, and the priest marks the Easter candle with a cross, the year, and the Greek letters Alpha and Omega: \"Christ yesterday and today, the Beginning and the End.\" Then the deacon or priest lifts the candle and sings \"Light of Christ\" three times, and the people answer \"Thanks be to God.\" The flame is passed to everyone's candle until the church is full of light. The Exsultet is then sung. It is the oldest and most beautiful song of the Church's year,.",
+        "### The readings",
+        "Up to seven readings from the Old Testament retell the story of God's love: the creation, Abraham and Isaac, the crossing of the Red Sea, the promises of the prophets. Then the Gloria is sung, the bells ring, and the Epistle and the Gospel of the Resurrection are read. The Alleluia, put away since Ash Wednesday, comes back.",
+        "> And the angel answering, said to the women: Fear not you; for I know that you seek Jesus who was crucified. He is not here, for he is risen, as he said. — Matthew 28:5-6, Douay-Rheims",
+        "### Your Baptism and Confirmation",
+        "After the homily the Litany of the Saints is sung: the whole company of heaven prays for you by name. Then the priest blesses the baptismal water, and the elect renounce sin and profess the faith they have learned in Lent, the Creed. Then you are baptized, with water poured over you or with immersion, and the words \"I baptize you in the name of the Father, and of the Son, and of the Holy Spirit\" (Catechism 1239-1240).",
+        "> Know you not that all we who are baptized in Christ Jesus are baptized in his death? For we are buried together with him by baptism into death: that, as Christ is risen from the dead by the glory of the Father, so we also may walk in newness of life. — Romans 6:3-4, Douay-Rheims",
+        "You are given a white garment and a candle lit from the Easter candle (Catechism 1243). The newly baptized and the candidates received into full communion then make the renewal of baptismal promises with everyone. The priest anoints each of you with chrism, saying \"Be sealed with the Gift of the Holy Spirit\" (Catechism 1300).",
+        "### Your first Communion",
+        "The Mass goes on with the Offertory. You receive the Body and Blood of Christ for the first time, with your parish, as a full member of the Church (Catechism 1244). The whole Vigil is the Church saying: this is the night we were made new, and now you are with us.",
         "## Practical tips",
-        "The Vigil can last two to three hours. Wear clothes that can get a little wet if you are being baptized by immersion, and ask your parish what to bring. Eat lightly before, rest during the day, and invite the people who love you."
+        "The Vigil can last two to three hours. Wear clothes that can get a little wet if you are being baptized by immersion, and ask your parish what to bring. Eat lightly before, rest during the day, and invite the people who love you.",
+        "- Bring a towel, a change of clothes and something simple to drink. Your parish may give you a white garment, or ask you to bring white.",
+        "- Arrive early. The fire is lit outside and the doors close for the Service of Light.",
+        "- Ask your sponsor to sit behind you. They will lay a hand on your shoulder at Baptism and Confirmation.",
+        "- Choose who will be there. A friend or family member is welcome. Ask your coordinator how many seats are reserved.",
+        "- Plan the next morning. After a late night, many parishes celebrate Easter Sunday Mass, and some invite the neophytes to it.",
+        "## Questions to reflect on",
+        "- 1. Which of the three days do you find hardest, and which most moving?",
+        "- 2. What would you like to leave behind as you go into the water?",
+        "- 3. Whom do you want to be with you on that night?"
       ],
-      "reflection": "Write a short letter to yourself to open on the night of the Easter Vigil. What do you hope for?"
+      "reflection": "Write a short letter to yourself to open on the night of the Easter Vigil. What do you hope for? What are you afraid of? Seal it, and give it to your sponsor to keep until that night.",
+      "deeper": [
+        {
+          "title": "Why does Easter change date every year?",
+          "text": "Since the Council of Nicaea in 325 the Church has kept Easter together on the first Sunday after the first full moon on or after the spring equinox, March 21. That ties Easter to the Passover, when Jesus died and rose. So Easter falls between March 22 and April 25. In 2027 the full moon is on March 22, so Easter is Sunday, March 28 (Catechism 1170)."
+        },
+        {
+          "title": "Can a baptized Christian be at the Vigil too?",
+          "text": "Yes. Candidates already baptized in another Christian community do not receive Baptism again. At the Vigil they make their profession of faith, are received into full communion and confirmed, and receive their first Communion as a Catholic. They take part in the renewal of baptismal promises and are sprinkled with the blessed water (Catechism 1256, 1271). Some parishes receive them at a different Mass, which is also fine."
+        },
+        {
+          "title": "Why is the Vigil at night?",
+          "text": "The Church keeps watch as the disciples did, and as Israel did the night God led them out of Egypt. Night is also a sign: into the darkness the light of Christ comes. The Easter Vigil is \"the mother of all holy Vigils\" (Saint Augustine), and the Church has kept it since the earliest centuries. Baptism at the Vigil is the oldest custom we have (Catechism 1168, 1217)."
+        }
+      ]
     },
     {
       "id": "s31",
       "stage": "mystagogy",
       "title": "Living the sacraments",
       "summary": "Easter changed you. Mystagogy is the time to unpack what the sacraments did and to grow in your new life.",
-      "prayers": [],
+      "prayers": [
+        "regina-caeli",
+        "come-holy-spirit",
+        "grace-before-meals"
+      ],
       "sources": [
         {
           "title": "Acts 2:42-47, the life of the first believers",
           "url": "https://www.biblegateway.com/passage/?search=Acts+2&version=NRSVCE"
         },
         {
+          "title": "Romans 6:3-11, new life in Christ",
+          "url": "https://www.biblegateway.com/passage/?search=Romans+6&version=NRSVCE"
+        },
+        {
+          "title": "2 Corinthians 5:17-21, a new creation",
+          "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5&version=NRSVCE"
+        },
+        {
           "title": "Catechism 1229-1233 and 2041-2043",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1247-1249 and 1293-1296: the catechumenate and the chrism",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "The weeks after Easter are called mystagogy, from a Greek word meaning \"being led into the mysteries.\" The early Church saved some explanations until after Baptism, because the sacraments are best understood once you have lived them.",
+        "[[figure:newlife]]",
+        "This lesson follows the Church's rites of Easter, not a Symbolon session. The dates of mystagogy are in Steps along the way, and the Lent companion shows an Easter card through Divine Mercy Sunday.",
+        "[[link:#/rites|Open Steps along the way]]",
+        "[[link:#/lent|Open the Lent companion]]",
+        "## What mystagogy is",
+        "Mystagogy runs from Easter to Pentecost, fifty days. In 2027 that is March 28 to May 16. It is not more classes. It is a time to talk about what you have seen and felt, with the same group and the same sponsor, and to ask what it means for the rest of your life. Saint Ambrose and Saint Cyril of Jerusalem preached to the newly baptized in these very weeks, explaining the water, the oil, the white garment and the bread they had just received (Catechism 1075).",
+        "> And they were persevering in the doctrine of the apostles, and in the communication of the breaking of bread, and in prayers. — Acts 2:42, Douay-Rheims",
+        "The first Christians did exactly this. Their new life had four parts: teaching, fellowship, the Eucharist and prayer. It is also a good outline for your own life.",
         "## What changed",
         "- In Baptism you became a new creation, a child of God, and a member of Christ's Body (2 Corinthians 5:17; Catechism 1265).",
         "- In Confirmation the Holy Spirit sealed you and gave you his gifts for your mission (Catechism 1303).",
         "- In the Eucharist you were united to Jesus, and you can now receive him every Sunday, even every day (Catechism 1391).",
+        "> If then any be in Christ a new creature, the old things are passed away, behold all things are made new. — 2 Corinthians 5:17, Douay-Rheims",
+        "Some people feel nothing very different after the Vigil, and others feel a great joy. Both are normal. The change is real even when you do not feel it, as a seed is planted whether or not you see it grow. Sacraments are acts of God, and they do not depend on how you feel that night (Catechism 1127-1128).",
         "## Keeping the new life strong",
         "- Sunday Mass: the heart of Catholic life, and an obligation every Sunday and holy day (Catechism 2180-2183).",
         "- Confession: go regularly, not only when you have committed a serious sin. Many Catholics go once a month (Catechism 1458).",
         "- Daily prayer: keep the habits you started in RCIA: morning offering, Scripture, evening examen.",
         "- Community: stay connected with your sponsor and your RCIA group.",
+        "### Sunday Mass",
+        "You are now part of the Mass as a full member: you answer, receive Communion, and bring your own gifts to the offering. Try to arrive a few minutes early and to stay a few minutes afterwards. Sit in the same place, and you will begin to know the people around you.",
+        "### Confession",
+        "If you were baptized at the Vigil, all your sins were forgiven and you have no need to confess anything from before. If you were received into full communion, you went to Confession before the Vigil. From now on, Confession is the sacrament that heals you when you fall. The confession guide in the Pray tab takes you through it (Catechism 1422-1498).",
+        "[[link:#/confession|Open the Confession guide]]",
+        "### Daily prayer",
+        "A few minutes a day, at the same time, beats a long hour once in a while. Use a prayer you know: the Our Father, the morning offering, a decade of the Rosary, the night prayer. The Pray tab has all of these.",
+        "### Community",
+        "Your sponsor and your RCIA group walked with you. Keep meeting, even once a month. Introduce yourself to one new person at Mass each week. Faith is not a private project, and the first Christians held things in common (Acts 2:44-47).",
         "## The precepts of the Church",
         "The Church gives five basic duties as a minimum: attend Mass on Sundays and holy days; confess serious sins at least once a year; receive Communion at least during the Easter season; observe the days of fasting and abstinence; and help provide for the needs of the Church (Catechism 2041-2043).",
+        "The last one is about giving, with money, time and skills. Many people start by giving a small, regular amount to the parish. It is a way of saying that this is now your home too.",
         "## Neophytes",
-        "For this first year you are called a neophyte, a \"new plant.\" Expect ups and downs. Feelings fade, but grace remains. Keep showing up."
+        "For this first year you are called a neophyte, a \"new plant.\" Expect ups and downs. Feelings fade, but grace remains. Keep showing up.",
+        "Some neophytes feel a letdown after Easter, when the big night is over and the classes end. Others feel doubts or old temptations return. This is well known and not a sign that anything was wrong with your Baptism. Saint Paul prayed for the Christians at Ephesus that they be \"rooted and founded in charity\" (Ephesians 3:17, Douay-Rheims).",
+        "- Tell your sponsor or the priest if it is hard. They have seen it many times.",
+        "- Hold the practice even when you do not feel it.",
+        "- Remember that the Church's calendar now gives you fifty days of Easter. Each Sunday is an Easter Sunday.",
+        "## Your first year",
+        "Many parishes invite neophytes to a meal, a retreat and an anniversary Mass. Keep the date of your Baptism each year as a second birthday, and look for your patron saint's feast day. The Journey tab has a path for your first year, with one small step each month.",
+        "## Questions to reflect on",
+        "- 1. What surprised you about your first weeks as a Catholic?",
+        "- 2. Which of the four parts, teaching, fellowship, Eucharist and prayer, is strongest for you, and which needs work?",
+        "- 3. Who can you ask for help when it gets dry?"
       ],
-      "reflection": "What surprised you about your first weeks as a Catholic? Which habit do you most want to keep?"
+      "reflection": "What surprised you about your first weeks as a Catholic? Which habit do you most want to keep? Write down one small practice for this month and one for the year.",
+      "deeper": [
+        {
+          "title": "Why did the Church save explanations for after Baptism?",
+          "text": "In the early centuries, the most sacred parts of the liturgy were not explained to people outside the Church. The newly baptized were taken through the meaning of what they had just received in the week after Easter, when the sacraments were fresh. The practice is called the discipline of the secret, and the homilies of Saint Ambrose and Saint Cyril of Jerusalem are its great surviving examples. Today it lives on in the name of the last stage of RCIA (Catechism 1075, 1233)."
+        },
+        {
+          "title": "Can I receive Communion every day?",
+          "text": "Yes. The Church encourages it, and you may receive up to twice a day, each time at a Mass you take part in. You need to be in a state of grace, which means no unconfessed serious sin, and to fast from food and drink for an hour before receiving. Receive with reverence and gratitude (Catechism 1385-1390, 1417)."
+        },
+        {
+          "title": "What if I fall into serious sin again?",
+          "text": "The grace of Baptism is not lost because you sin. A serious sin breaks your friendship with God, but he has given us Confession so that friendship can be mended at once. The Church does not want you to stay away from Mass or stay in the dark out of shame. Go to Confession soon, and come back to the Eucharist (Catechism 1446-1470)."
+        }
+      ]
     },
     {
       "id": "s32",
@@ -2711,7 +3096,10 @@
       "title": "Called and sent",
       "summary": "At Pentecost the Spirit sends the Church out on mission. Every Catholic has a part to play, starting in the parish.",
       "prayers": [
-        "morning-offering"
+        "morning-offering",
+        "come-holy-spirit",
+        "peace-prayer",
+        "magnificat"
       ],
       "sources": [
         {
@@ -2723,28 +3111,84 @@
           "url": "https://www.biblegateway.com/passage/?search=Luke+24&version=NRSVCE"
         },
         {
+          "title": "Matthew 28:16-20, the great commission",
+          "url": "https://www.biblegateway.com/passage/?search=Matthew+28&version=NRSVCE"
+        },
+        {
+          "title": "1 Corinthians 12:4-31, gifts and one body",
+          "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+12&version=NRSVCE"
+        },
+        {
           "title": "Catechism 849-856 and 897-913: mission and the laity",
+          "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        },
+        {
+          "title": "Catechism 1830-1832 and 1303-1305: the gifts of the Holy Spirit and Confirmation",
           "url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
         }
       ],
       "status": "draft",
       "lesson": [
         "Fifty days after Easter, the Church celebrates Pentecost. The Holy Spirit came down on the apostles, and they went out to proclaim Jesus to every nation (Acts 2). Pentecost closes the Easter season and the RCIA journey, but it is really a beginning.",
+        "[[art:Caravaggio - Supper at Emmaus.jpg|Caravaggio, Supper at Emmaus (1601), National Gallery, London. The two disciples recognize Jesus in the breaking of the bread.]]",
+        "This lesson follows the end of the Easter season, not a Symbolon session. In 2027 Pentecost is on May 16. Steps along the way has the rite that closes mystagogy.",
+        "[[link:#/rites|Open Steps along the way]]",
+        "## Pentecost",
+        "> And when the days of the Pentecost were accomplished, they were all together in one place: And suddenly there came a sound from heaven, as of a mighty wind coming: and it filled the whole house where they were sitting. And there appeared to them parted tongues, as it were of fire: and it sat upon every one of them. And they were all filled with the Holy Ghost. — Acts 2:1-4, Douay-Rheims",
+        "The frightened apostles who had been hiding behind locked doors went out into the street and spoke, and everyone heard them in their own language. About three thousand were baptized that day (Acts 2:41). Pentecost is called the birthday of the Church. In the Mass the priest wears red, and the Sequence Veni, Sancte Spiritus is sung.",
+        "You received the same Spirit at Confirmation. That night you were sent out too, as well as sealed (Catechism 1302-1305).",
         "## Sent, not just saved",
         "Jesus' last words to his disciples were a mission: \"Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost\" (Matthew 28:19, Douay-Rheims). Every baptized person shares in that mission (Catechism 849, 900).",
+        "> Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. — Matthew 28:20, Douay-Rheims",
+        "Notice that the command comes with a promise. He does not send you alone. The Church calls this the great commission, and Vatican II's Decree on the Apostolate of the Laity says that the vocation of the Christian is by its very nature a vocation to the apostolate as well (Catechism 863-864, 897-900).",
+        "## Priest, prophet and king",
+        "At Baptism and Confirmation you were anointed to share in the three roles of Christ (Catechism 783-786, 901-913):",
+        "- Priest: you offer your life to God, in prayer, at Mass and in daily work and suffering.",
+        "- Prophet: you speak and live the truth of the Gospel, in words and by example.",
+        "- King: you serve, as Christ did, and you help to order the world, your home and your work toward love and justice.",
         "## Your gifts",
         "The Spirit gives each of us gifts for the good of others (1 Corinthians 12:4-7). Think about what you are good at and what you love: music, hospitality, teaching children, visiting the sick, practical help.",
+        "> Now there are diversities of graces, but the same Spirit; And there are diversities of ministries, but the same Lord: And there are diversities of operations, but the same God, who worketh all in all. And the manifestation of the Spirit is given to every man unto profit. — 1 Corinthians 12:4-7, Douay-Rheims",
+        "Ask three questions. What am I good at? What do I enjoy? What does my parish need? Where the three meet, you have found a place to start (Catechism 799-801, 2003).",
         "## Places to start in your parish",
         "- Liturgy: reader (lector), greeter, choir, server.",
         "- Faith formation: helping with children's catechism or with next year's RCIA group.",
         "- Service: the St. Vincent de Paul Society, food bank, visiting seniors.",
         "- Prayer: Eucharistic adoration, a Bible study, a prayer group.",
+        "Some of these, such as a reader or an extraordinary minister of Communion, need a little formation. Ask your coordinator. Wait until after your first year for those, and start with something simple and close: greeting at the door, joining a work day, or bringing the bread for Mass.",
         "## Witness",
         "Most evangelization is simple: living with joy and telling people, when they ask, why you became Catholic. Your story of the road you walked is one of the most powerful things you can share.",
+        "> But sanctify the Lord Christ in your hearts, being ready always to satisfy every one that asketh you a reason of that hope which is in you. — 1 Peter 3:15, Douay-Rheims",
+        "Some hints for telling your story. Keep it short, about three minutes. Say where you were, what happened and where you are now. Speak of Jesus and not only the Church. Listen more than you talk, and never argue: the aim is to invite, not to win.",
         "## Like the Emmaus disciples",
-        "You began this journey with the two disciples on the road to Emmaus. After they recognized Jesus in the breaking of the bread, they got up that very hour and ran back to share the news (Luke 24:33-35). That is your story now too."
+        "You began this journey with the two disciples on the road to Emmaus. After they recognized Jesus in the breaking of the bread, they got up that very hour and ran back to share the news (Luke 24:33-35). That is your story now too.",
+        "> And they said one to the other: Was not our heart burning within us, whilst he spoke in this way, and opened to us the scriptures? — Luke 24:32, Douay-Rheims",
+        "Their hearts were burning on the road, before they knew who was with them. Jesus was already there, and the Church is the place where we go on meeting him in the Word and the bread. Walk that road with someone else next year.",
+        "## Where to go from here",
+        "- Keep your Sunday Mass, your monthly Confession and your daily prayer.",
+        "- Find one way to serve in your parish, and one person to whom you can tell your story.",
+        "- Come back next year as a sponsor or a helper for the new group. Many of the best sponsors are last year's neophytes.",
+        "- Pray for the people who prayed for you.",
+        "## Questions to reflect on",
+        "- 1. Which gifts did you bring with you, and which has God given since Easter?",
+        "- 2. Where could you begin serving this month?",
+        "- 3. Who is someone who may want to hear your story, and what would you say first?"
       ],
-      "reflection": "Look back at where you were when you started RCIA. How has Jesus walked with you? Who could you tell about it?"
+      "reflection": "Look back at where you were when you started RCIA. How has Jesus walked with you? Who could you tell about it? Write three lines for each, and keep them for next Easter.",
+      "deeper": [
+        {
+          "title": "What are the seven gifts of the Holy Spirit?",
+          "text": "Isaiah names them: wisdom, understanding, counsel, fortitude, knowledge, piety and fear of the Lord (Isaiah 11:2-3). They complete the virtues in those who receive them, and they make us ready to follow the Spirit's lead. They are given at Baptism and deepened in Confirmation (Catechism 1830-1831). The fruits of the Spirit, such as love, joy and peace, are what grows from them (Catechism 1832)."
+        },
+        {
+          "title": "What is a vocation?",
+          "text": "A vocation is a call from God. Every Christian is called to holiness and mission, and then to a particular way of living it: marriage, the priesthood or religious life, or a single life given to God. Your new life in the Church is a good time to pray about it. Ask your sponsor or a priest to help you discern, and do not decide alone (Catechism 825, 897-900)."
+        },
+        {
+          "title": "Can a new Catholic be a sponsor?",
+          "text": "A sponsor must be a confirmed Catholic, at least 16 years old, who has received the Eucharist and lives the faith. A neophyte who has been confirmed can qualify, though your parish may prefer that you wait a while and grow steady in prayer and Mass. Volunteer when the time is right, and ask your coordinator (Catechism 1255, 1311)."
+        }
+      ]
     }
   ]
 }
