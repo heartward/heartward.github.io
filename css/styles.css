@@ -1,4 +1,36 @@
-/* RCIA Companion — Basilica palette, light and dark. Emerald and brass. Dark values live once in the block below and again in the Auto media query. */
+/* RCIA Companion — Basilica palette, light and dark, with a choice of accent color (settings.accent, set on <html> as
+   data-accent). Each accent defines its light values (--l-*) and dark values (--d-*) once, also on its swatch in
+   Settings; the mode blocks below pick one set. Dark picks live once in the dark block and again in the Auto media query. */
+:root, .swatch[data-v="blue"] {
+  --l-accent: #28507f; --l-accent-ink: #22446c; --l-accent-soft: #dde6f2; --l-hero-a: #1f3552; --l-hero-b: #101c2e;
+  --d-accent: #8fb4e6; --d-accent-ink: #b3cdf0; --d-accent-soft: #1c2838; --d-hero-a: #1a2a44; --d-hero-b: #0a1220;
+  --d-bg: #0c1017; --d-bg-2: #1c2431; --d-surface: #141a24; --d-line: #262f3e; --d-unlit: #2f3a4d;
+  --d-text: #e7ebf1; --d-muted: #a4adbb; --d-faint: #959fad;
+}
+:root[data-accent="wine"], .swatch[data-v="wine"] {
+  --l-accent: #7d2638; --l-accent-ink: #6a1f2f; --l-accent-soft: #f2dfe2; --l-hero-a: #4a1f2b; --l-hero-b: #260e15;
+  --d-accent: #e8a0ab; --d-accent-ink: #f2c0c7; --d-accent-soft: #331f25; --d-hero-a: #3a1822; --d-hero-b: #1a0a0f;
+  --d-bg: #130c0e; --d-bg-2: #2a1c20; --d-surface: #1e1417; --d-line: #36262b; --d-unlit: #412f35;
+  --d-text: #f0e7e9; --d-muted: #b3a4a8; --d-faint: #a49599;
+}
+:root[data-accent="violet"], .swatch[data-v="violet"] {
+  --l-accent: #5a3d8a; --l-accent-ink: #4c3375; --l-accent-soft: #e7e0f2; --l-hero-a: #35264f; --l-hero-b: #1a1229;
+  --d-accent: #bca7ea; --d-accent-ink: #d3c5f3; --d-accent-soft: #28223a; --d-hero-a: #2a1c40; --d-hero-b: #120a1e;
+  --d-bg: #0f0c15; --d-bg-2: #231c2e; --d-surface: #191421; --d-line: #2d263a; --d-unlit: #382f47;
+  --d-text: #ebe7f1; --d-muted: #aca4b8; --d-faint: #9d95aa;
+}
+:root[data-accent="gold"], .swatch[data-v="gold"] {
+  --l-accent: #8a6422; --l-accent-ink: #735318; --l-accent-soft: #f1e7d2; --l-hero-a: #4a3a1e; --l-hero-b: #241a0b;
+  --d-accent: #d0ab5f; --d-accent-ink: #e4c383; --d-accent-soft: #2c2a1b; --d-hero-a: #3a2e17; --d-hero-b: #18120a;
+  --d-bg: #13110c; --d-bg-2: #29241b; --d-surface: #1e1b14; --d-line: #363026; --d-unlit: #413a2f;
+  --d-text: #f0ede7; --d-muted: #b2ada3; --d-faint: #a39e95;
+}
+:root[data-accent="green"], .swatch[data-v="green"] {
+  --l-accent: #1e5a45; --l-accent-ink: #194c3a; --l-accent-soft: #dbeae2; --l-hero-a: #1f4034; --l-hero-b: #10241c;
+  --d-accent: #86c7a3; --d-accent-ink: #a9dcbf; --d-accent-soft: #1c3327; --d-hero-a: #183429; --d-hero-b: #0a1812;
+  --d-bg: #0c1310; --d-bg-2: #1c2922; --d-surface: #141e19; --d-line: #26352d; --d-unlit: #2f4036;
+  --d-text: #e7efe9; --d-muted: #a4b2aa; --d-faint: #95a39b;
+}
 :root {
   --bg: #f2f0e9;
   --bg-2: #e9e6db;
@@ -8,17 +40,17 @@
   --muted: #58655d;
   --faint: #5e6a63;
   --line: #dfdbcd;
-  --accent: #1e5a45;
-  --accent-ink: #194c3a;
-  --accent-soft: #dbeae2;
+  --accent: var(--l-accent);
+  --accent-ink: var(--l-accent-ink);
+  --accent-soft: var(--l-accent-soft);
   --glow: #c79d4c;
   --glow-soft: rgba(199, 157, 76, .35);
-  --hero-a: #1f4034;
-  --hero-b: #10241c;
+  --hero-a: var(--l-hero-a);
+  --hero-b: var(--l-hero-b);
   --unlit: #d3cfbf;
   --ok: #2f6a4a;
   --ok-soft: #dcefe3;
-  --night: #10241c;
+  --night: var(--l-hero-b);
   --shadow-sm: 0 1px 2px rgba(20, 40, 30, .06);
   --shadow: 0 1px 2px rgba(20, 40, 30, .05), 0 6px 20px rgba(20, 40, 30, .07);
   --r: 18px;
@@ -30,36 +62,36 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #0c1310;
-  --bg-2: #1c2922;
-  --surface: #141e19;
-  --surface-2: #1c2922;
-  --text: #e7efe9;
-  --muted: #a4b2aa;
-  --faint: #95a39b;
-  --line: #26352d;
-  --accent: #d0ab5f;
-  --accent-ink: #e4c383;
-  --accent-soft: #2c2a1b;
+  --bg: var(--d-bg);
+  --bg-2: var(--d-bg-2);
+  --surface: var(--d-surface);
+  --surface-2: var(--d-bg-2);
+  --text: var(--d-text);
+  --muted: var(--d-muted);
+  --faint: var(--d-faint);
+  --line: var(--d-line);
+  --accent: var(--d-accent);
+  --accent-ink: var(--d-accent-ink);
+  --accent-soft: var(--d-accent-soft);
   --glow: #d0ab5f;
   --glow-soft: rgba(208, 171, 95, .3);
-  --hero-a: #183429;
-  --hero-b: #0a1812;
-  --unlit: #2f4036;
+  --hero-a: var(--d-hero-a);
+  --hero-b: var(--d-hero-b);
+  --unlit: var(--d-unlit);
   --ok: #7cc49a;
   --ok-soft: #1f3529;
-  --night: #0a1812;
+  --night: var(--d-hero-b);
   --shadow-sm: none;
   --shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0c1310; --bg-2: #1c2922; --surface: #141e19; --surface-2: #1c2922;
-    --text: #e7efe9; --muted: #a4b2aa; --faint: #95a39b; --line: #26352d;
-    --accent: #d0ab5f; --accent-ink: #e4c383; --accent-soft: #2c2a1b;
-    --glow: #d0ab5f; --glow-soft: rgba(208, 171, 95, .3); --hero-a: #183429; --hero-b: #0a1812;
-    --unlit: #2f4036; --ok: #7cc49a; --ok-soft: #1f3529; --night: #0a1812;
+    --bg: var(--d-bg); --bg-2: var(--d-bg-2); --surface: var(--d-surface); --surface-2: var(--d-bg-2);
+    --text: var(--d-text); --muted: var(--d-muted); --faint: var(--d-faint); --line: var(--d-line);
+    --accent: var(--d-accent); --accent-ink: var(--d-accent-ink); --accent-soft: var(--d-accent-soft);
+    --glow: #d0ab5f; --glow-soft: rgba(208, 171, 95, .3); --hero-a: var(--d-hero-a); --hero-b: var(--d-hero-b);
+    --unlit: var(--d-unlit); --ok: #7cc49a; --ok-soft: #1f3529; --night: var(--d-hero-b);
     --shadow-sm: none; --shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 8px 24px rgba(0, 0, 0, .35);
     color-scheme: dark;
   }
@@ -302,6 +334,12 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--glow); outl
 .seg-control { display: flex; background: var(--surface-2); border-radius: 999px; padding: 4px; gap: 4px; }
 .seg-control button { flex: 1; min-height: 40px; border: 0; border-radius: 999px; background: transparent; cursor: pointer; font-weight: 500; color: var(--muted); }
 .seg-control button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); font-weight: 600; }
+.swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+.swatch { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; color: #fff; background: var(--l-accent); }
+.swatch[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--text); }
+.swatch svg.i { stroke-width: 2.6; }
+:root[data-theme="dark"] .swatch { background: var(--d-accent); color: #20160a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .swatch { background: var(--d-accent); color: #20160a; } }
 .check { display: flex; align-items: center; gap: 12px; padding: 12px 2px; cursor: pointer; }
 .check input { width: 24px; height: 24px; accent-color: var(--ok); flex: none; }
 
@@ -386,7 +424,7 @@ input[type=file] { display: none; }
 .sub.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .skip { position: absolute; inset-inline-start: -999px; top: 8px; z-index: 100; background: var(--card); color: var(--text); padding: 8px 14px; border-radius: 10px; }
 .skip:focus { inset-inline-start: 8px; }
-.tiles.stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tiles.stats { grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .tiles.stats .tile { padding: 12px; }
 .tiles.stats .ts { font-size: .74rem; line-height: 1.3; }
 

@@ -1,5 +1,5 @@
 import { data, byId, mySaint } from '../data.js';
-import { state, save, weekKey, replaceState, localISO, LANGS, HOME, OLD_HOST, moveLink, readMove, hasSavedData, mergeStates } from '../store.js';
+import { state, save, weekKey, replaceState, localISO, LANGS, ACCENTS, HOME, OLD_HOST, moveLink, readMove, hasSavedData, mergeStates } from '../store.js';
 import { icon } from '../icons.js';
 import { esc, t, toast, back, head, row, download, ics, parseISO, fmtDate, safeUrl } from '../ui.js';
 import { progress } from './journey.js';
@@ -13,26 +13,17 @@ const WELCOME_URL = APP_URL + '#/welcome';
 export function view() {
   const p = progress();
   const mine = mySaint();
-  const jCount = Object.keys(state.journal).length;
-  const w = state.habits[weekKey()] || {};
-  const hDone = data.paths.habits.filter(h => w[h.id]).length;
   let html = head('', t('Me'), '') +
     (location.hostname === OLD_HOST ? '<button class="btn block" id="move" style="margin-bottom:14px">' + icon('share') + esc(t('Move to rcia.app')) + '</button>' : '') +
     '<div class="tiles stats" style="margin-bottom:6px">' +
-    stat(p.done + '/' + p.total, t('sessions lit')) + stat(Object.keys(state.learned).length + '/' + data.prayers.length, t('prayers learned')) + stat(hDone + '/' + data.paths.habits.length, t('habits this week')) +
+    stat(p.done + '/' + p.total, t('sessions lit')) + stat(Object.keys(state.learned).length + '/' + data.prayers.length, t('prayers learned')) +
     '</div>';
-  const open = state.intentions.filter(x => !x.answered).length;
   html += '<div class="section-title"><h2>' + esc(t('Personal')) + '</h2></div><ul class="list card tight">' +
     row('#/profile', 'user', t('Name and email'), state.profile.name) +
-    row('#/journal', 'pen', t('Journal'), jCount ? jCount + ' ' + t('sessions with notes') : t('Notes and questions from each session')) +
-    row('#/habits', 'check', t('Weekly habits'), t('Small practices, no guilt')) +
     row('#/dates', 'calendar', t('My dates'), t('Baptism and other anniversaries')) +
     row(mine && mine.id ? '#/saint/' + mine.id : '#/saint-quiz', 'star', t('My patron saint'), mine ? mine.name : t('Find my saint with a short quiz')) +
     row('#/sponsor', 'hands', t('My sponsor'), t('Questions and notes for your next talk')) +
     row('#/keepsake', 'sparkle', t('My keepsake'), t('A page to remember your journey')) +
-    row('#/friends', 'people', t('Friends on the journey'), state.friends.length ? state.friends.length + ' ' + t('people') : t('Sponsor, catechist and group')) +
-    row('#/intentions', 'heart', t('People I pray for'), open ? open + ' ' + t('intentions') : t('Names and needs to pray for')) +
-    row('#/reminder', 'bell', t('Daily reminder'), t('Add a daily prayer reminder to your calendar')) +
     '</ul><div class="section-title"><h2>' + esc(t('Parish')) + '</h2></div><ul class="list card tight">' +
     row('#/parish', 'church', t('My parish'), state.parish.name || data.parish.name || t('Add your parish')) +
     row('#/involved', 'hands', t('Get involved'), Object.keys(state.involved).length ? Object.keys(state.involved).length + ' ' + t('interests') : t('Ways to serve and belong')) +
@@ -183,6 +174,7 @@ export function profile(first) {
 }
 
 const LANG_NAMES = { en: 'English', fa: 'فارسی', es: 'Español' };
+const ACCENT_NAMES = { blue: 'Blue', wine: 'Wine', violet: 'Violet', gold: 'Gold', green: 'Green' };
 
 export function settings() {
   const s = state.settings;
@@ -190,6 +182,8 @@ export function settings() {
   const html = back('#/me', t('Me')) + head(t('App'), t('Settings'), '') +
     '<div class="card"><div class="eyebrow">' + esc(t('Text size')) + '</div>' + seg('size', [['small', 'A−'], ['normal', 'A'], ['large', 'A+'], ['xlarge', 'A++']].map(([v, l]) => [v, '<span dir="ltr">' + l + '</span>'])) +
     '<div class="eyebrow" style="margin-top:18px">' + esc(t('Appearance')) + '</div>' + seg('theme', [['system', esc(t('Auto'))], ['light', esc(t('Light'))], ['dark', esc(t('Dark'))]]) +
+    '<div class="eyebrow" id="accent-h" style="margin-top:18px">' + esc(t('Accent color')) + '</div><div class="swatches" role="group" aria-labelledby="accent-h">' +
+      ACCENTS.map(a => '<button class="swatch" data-k="accent" data-v="' + a + '" aria-pressed="' + (s.accent === a) + '" aria-label="' + esc(t(ACCENT_NAMES[a])) + '" title="' + esc(t(ACCENT_NAMES[a])) + '">' + (s.accent === a ? icon('check') : '') + '</button>').join('') + '</div>' +
     (canSpeak ? '<div class="eyebrow" style="margin-top:18px">' + esc(t('Voice speed')) + '</div>' + seg('rate', [['slow', esc(t('Slow'))], ['normal', esc(t('Normal'))], ['fast', esc(t('Fast'))]]) +
       '<button class="btn ghost" id="vtest" style="margin-top:10px">' + icon('volume') + esc(t('Test the voice')) + '</button>' +
       '<p class="small muted" style="margin:8px 0 0">' + esc(t('Read-aloud uses your phone\'s own voice. To get a nicer one, look in your phone\'s settings under Accessibility, Spoken Content (iPhone) or Text-to-speech (Android).')) + '</p>' : '') +
