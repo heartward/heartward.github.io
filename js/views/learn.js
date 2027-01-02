@@ -1,7 +1,8 @@
 import { data, byId, mySaint } from '../data.js';
 import { state, save, localISO } from '../store.js';
 import { icon } from '../icons.js';
-import { esc, t, toast, back, head, tile, acc, fmtDate, locale } from '../ui.js';
+import { esc, t, toast, back, head, tile, row, acc, fmtDate, locale } from '../ui.js';
+import { refLink } from '../explain.js';
 import { season, seasonColor, upcoming } from '../liturgy.js';
 import { canSpeak, listenButton, bindListen } from '../speech.js';
 import { practiceHtml } from './pray.js';
@@ -9,25 +10,43 @@ import { practiceHtml } from './pray.js';
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
 
 export function view() {
-  const html = head(t('Learn'), t('Learn the faith'), t('Guides for everything that can feel new: Mass, prayers, words, saints and the Church year.')) +
-    '<div class="tiles">' +
-    tile('#/bible', 'book', t('Bible study'), t('Read, understand, pray and live God\'s Word, with reading plans'), 'dark wide') +
-    tile('#/reason', 'question', t('Faith and reason'), t('Honest answers to hard questions, step by step: God, Jesus, the Church, suffering, science and other faiths'), 'wide') +
-    tile('#/mass', 'church', t('Mass guide'), t('Each part, and when to sit, stand or kneel')) +
-    tile('#/basics', 'sparkle', t('First-week basics'), t('Holy water, genuflecting and more')) +
-    tile('#/questions', 'question', t('Questions'), data.faq.length + ' ' + t('answers')) +
-    tile('#/glossary', 'list', t('Glossary'), data.glossary.length + ' ' + t('Catholic words explained')) +
-    tile('#/bible-words', 'people', t('Bible names and words'), ((data.words || {}).entries || []).length + ' ' + t('people, places and words from the readings')) +
-    tile('#/saint-quiz', 'star', t('Find my saint'), t('A short quiz to meet your patron')) +
-    tile('#/saints', 'people', t('All saints'), t('Read their stories')) +
-    tile('#/calendar', 'calendar', t('Church calendar'), t('Seasons and feast days')) +
-    tile('#/welcome-back', 'door', t('Welcome back'), t('For anyone returning to the Church'), 'wide') +
-    '</div>';
-  return { html, title: t('Learn') };
+  const S = data.sacraments;
+  let html = head('', t('Sacraments'), S.intro) +
+    '<div class="tiles">' + tile('#/mass', 'church', t('Mass guide'), t('Each part, and when to sit, stand or kneel')) +
+    tile('#/confession', 'heart', t('Confession guide'), t('Steps and examination of conscience')) + '</div>';
+  S.groups.forEach(g => {
+    html += '<div class="section-title"><h2>' + esc(g.title) + '</h2></div><ul class="list card tight">' +
+      S.sacraments.filter(x => x.group === g.id).map(x => row('#/sacrament/' + x.id, SACRAMENT_ICON[x.id] || 'dove', x.title, x.short)).join('') + '</ul>';
+  });
+  return { html, title: t('Sacraments') };
+}
+const SACRAMENT_ICON = { baptism: 'dove', confirmation: 'flame', eucharist: 'church', reconciliation: 'heart', anointing: 'hands', orders: 'book', matrimony: 'people' };
+
+// One sacrament: what it is, its sign, who celebrates and receives it, what it gives and how it is celebrated.
+const GUIDES = {
+  eucharist: [['#/mass', 'church', 'Mass guide', 'Each part, and when to sit, stand or kneel'], ['#/mass-people', 'people', 'The people\'s parts', ''], ['#/mass-at/1', 'church', 'At Mass', '']],
+  reconciliation: [['#/confession', 'heart', 'Confession guide', 'Steps and examination of conscience'], ['#/first-confession', 'check', 'First Confession', 'Prepare step by step']]
+};
+export function sacrament(id) {
+  const S = data.sacraments, x = byId(S.sacraments, id);
+  if (!x) return { html: back('#/sacraments', t('Sacraments')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
+  const g = byId(S.groups, x.group) || {};
+  const fact = (label, text) => text ? '<div><dt>' + esc(t(label)) + '</dt><dd>' + esc(text) + '</dd></div>' : '';
+  let html = back('#/sacraments', t('Sacraments')) + head(g.title, x.title, x.short) +
+    (x.aka ? '<p class="small muted" style="margin:-4px 0 12px">' + esc(t('Also called')) + ': ' + esc(x.aka) + '</p>' : '') +
+    '<div class="reading">' + x.about.map(p => '<p>' + esc(p) + '</p>').join('') + '</div>' +
+    '<dl class="card facts">' + fact('The sign', x.sign) + fact('Who celebrates it', x.minister) + fact('Who receives it', x.who) + '</dl>' +
+    '<div class="section-title"><h2>' + esc(t('What it gives')) + '</h2></div><ul class="card gives">' + x.gives.map(v => '<li>' + esc(v) + '</li>').join('') + '</ul>' +
+    '<div class="section-title"><h2>' + esc(t('How it is celebrated')) + '</h2></div><ol class="card steps">' + x.celebration.map(v => '<li>' + esc(v) + '</li>').join('') + '</ol>';
+  if (GUIDES[id]) html += '<ul class="list card tight" style="margin-top:12px">' + GUIDES[id].map(([h, ic, title, sub]) => row(h, ic, t(title), sub ? t(sub) : '')).join('') + '</ul>';
+  if (x.rcia) html += '<div class="reflection"><div class="eyebrow">' + esc(t('In RCIA')) + '</div><p>' + esc(x.rcia) + '</p></div>';
+  html += '<div class="section-title"><h2>' + esc(t('In the Bible')) + '</h2></div><div class="ref-chips">' + x.scripture.map(refLink).join('') + '</div>' +
+    (x.ccc ? '<p class="small muted" style="margin-top:14px">' + esc(x.ccc) + '</p>' : '');
+  return { html, title: x.title };
 }
 
 export function questions() {
-  let html = back('#/learn', t('Learn')) + head(t('Questions'), t('Common questions'), t('Questions people often ask when starting the journey. Bring yours to your catechist or sponsor too.')) +
+  let html = back('#/journey', t('Journey')) + head(t('Questions'), t('Common questions'), t('Questions people often ask when starting the journey. Bring yours to your catechist or sponsor too.')) +
     '<div class="search-wrap">' + icon('search') + '<input type="search" id="q" placeholder="' + esc(t('Search questions')) + '" aria-label="' + esc(t('Search questions')) + '"></div>' +
     '<div class="card tight" id="qa">' + data.faq.map(f => '<div data-text="' + esc((f.q + ' ' + f.a).toLowerCase()) + '">' + acc(f.q, '<p style="margin:0">' + esc(f.a) + '</p>') + '</div>').join('') + '</div>' +
     '<p class="empty" id="qa-empty" hidden>' + esc(t('No questions match. Try another word.')) + '</p>';
@@ -46,7 +65,7 @@ export function questions() {
 const postureLabel = { stand: 'Stand', sit: 'Sit', kneel: 'Kneel', line: 'Communion line' };
 export function mass() {
   const m = data.guides.mass;
-  let html = back('#/learn', t('Learn')) + head(t('Learn'), t(m.title), m.intro) +
+  let html = back('#/sacraments', t('Sacraments')) + head(t('Learn'), t(m.title), m.intro) +
     '<div class="btn-row"><a class="btn" href="#/mass-at/1">' + icon('church') + esc(t('At Mass')) + '</a><a class="btn ghost" href="#/mass-people">' + icon('people') + esc(t('The people\'s parts')) + '</a></div>';
   let group = '';
   m.parts.forEach(p => {
@@ -145,14 +164,14 @@ export function massAt(n) {
 
 export function basics() {
   const b = data.guides.basics;
-  const html = back('#/learn', t('Learn')) + head(t('Learn'), t(b.title), b.intro) +
+  const html = back('#/journey', t('Journey')) + head(t('Learn'), t(b.title), b.intro) +
     '<div class="card tight">' + b.items.map((x, i) => acc(x.name, '<p style="margin:0">' + esc(x.about) + '</p>', i === 0)).join('') + '</div>';
   return { html, title: t(b.title) };
 }
 
 export function glossary() {
   const g = [...data.glossary].sort((a, b) => a.term.localeCompare(b.term));
-  let html = back('#/learn', t('Learn')) + head(t('Learn'), t('Glossary'), t('Catholic words, explained simply.')) +
+  let html = back('#/journey', t('Journey')) + head(t('Learn'), t('Glossary'), t('Catholic words, explained simply.')) +
     '<div class="search-wrap">' + icon('search') + '<input type="search" id="g" placeholder="' + esc(t('Find a word')) + '" aria-label="' + esc(t('Find a word')) + '"></div><div class="card tight" id="gl">';
   g.forEach(x => { html += '<div class="cal-item" data-text="' + esc((x.term + ' ' + x.def).toLowerCase()) + '" style="display:block"><strong>' + esc(x.term) + '</strong><div class="muted small" style="margin-top:2px">' + esc(x.def) + '</div></div>'; });
   html += '</div>';
@@ -173,7 +192,7 @@ export function saints() {
   const S = data.saints;
   const picked = new Set();
   const mine = mySaint();
-  let html = back('#/learn', t('Learn')) + head(t('Saints'), t('Choose a saint'), S.intro);
+  let html = back('#/journey', t('Journey')) + head(t('Saints'), t('Choose a saint'), S.intro);
   if (mine) html += '<a class="card row" href="' + (mine.id ? '#/saint/' + mine.id : '#/saint-quiz') + '" style="text-decoration:none"><span class="lead" style="background:var(--accent-soft)">' + icon('star') + '</span><span class="grow"><span class="eyebrow">' + esc(t('My patron saint')) + '</span><span class="title">' + esc(mine.name) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
   html += '<a class="card row" href="#/saint-quiz"><span class="lead">' + icon('sparkle') + '</span><span class="grow"><span class="title">' + esc(t('Find my saint')) + '</span><span class="sub">' + esc(t('A short quiz, and how to choose a Confirmation saint')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
   html += '<div class="section-title"><h2>' + esc(t('What draws you?')) + '</h2></div><div class="chips" id="ints">' +
@@ -205,7 +224,7 @@ export function saint(id) {
     '<header class="page-head"><div class="kicker">' + esc(t('Feast day')) + ': ' + esc(feastLabel(s)) + '</div><h1>' + esc(s.name) + '</h1><p class="muted">' + esc(s.years) + ' · ' + esc(t('Patron of')) + ' ' + esc(s.patron) + '</p></header>' +
     '<div class="reading"><p>' + esc(s.story) + '</p></div>' +
     '<div class="btn-row"><button class="btn block ' + (mine ? 'ok' : '') + '" id="pick">' + (mine ? icon('check') + esc(t('My patron saint')) : icon('star') + esc(t('Choose as my patron'))) + '</button></div>' +
-    '<p class="small muted">' + esc(t('On your saint\'s feast day, RCIA Companion will remind you on the Today page.')) + '</p>';
+    '<p class="small muted">' + esc(t('On your saint\'s feast day, RCIA Companion will remind you on the Journey page.')) + '</p>';
   return {
     html, title: s.name,
     bind(root) {
@@ -218,7 +237,7 @@ export function calendar() {
   const now = new Date(), d0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const cur = data.calendar.seasons[season(now)];
   const ups = upcoming(data.calendar, data.saints.saints, d0, 75);
-  let html = back('#/learn', t('Learn')) + head(t('Church year'), t('Church calendar'), data.calendar.note) +
+  let html = back('#/', t('Today')) + head(t('Church year'), t('Church calendar'), data.calendar.note) +
     '<div class="card" style="border-inline-start:6px solid ' + seasonColor[cur.color] + '"><div class="eyebrow">' + esc(t('Current season')) + '</div><h2 style="margin:0 0 4px">' + esc(t(cur.name)) + '</h2><p class="muted" style="margin:0">' + esc(cur.about) + '</p></div>' +
     (['lent', 'triduum'].includes(season(now)) ? '<a class="card row" href="#/lent" style="margin-top:10px"><span class="lead">' + icon('flame') + '</span><span class="grow"><span class="title">' + esc(t('Lent companion')) + '</span><span class="sub">' + esc(t('A step for every day, and prayer, fasting and almsgiving')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>' : '') +
     (['advent', 'christmas'].includes(season(now)) || (now.getMonth() === 10 && now.getDate() >= 20) ? '<a class="card row" href="#/advent" style="margin-top:10px"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Advent companion')) + '</span><span class="sub">' + esc(t('A short step for every day, the wreath and the O Antiphons')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>' : '') +

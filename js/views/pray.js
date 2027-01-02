@@ -2,50 +2,31 @@ import { data, byId } from '../data.js';
 import { state, save, SPANISH } from '../store.js';
 import { canSpeak, speak, stop as stopSpeech, listenButton, bindListen } from '../speech.js';
 import { icon } from '../icons.js';
-import { esc, t, toast, back, head, sources, tile, row, acc, download, ics } from '../ui.js';
-import { rosaryForDay, season } from '../liturgy.js';
+import { esc, t, toast, back, head, sources, row, acc, download, ics } from '../ui.js';
+import { rosaryForDay } from '../liturgy.js';
 
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
 
 export function view() {
   const myst = data.guides.rosary.mysteries[rosaryForDay(data.guides, new Date())];
-  let html = head(t('Pray'), t('Prayer'), t('Prayer is simply talking with God. Learn the prayers Catholics share, one at a time.'));
-  const lent = ['lent', 'triduum'].includes(season(new Date()));
-  const open = state.intentions.filter(x => !x.answered).length;
-  const group = (title, rows) => '<div class="section-title"><h2>' + esc(title) + '</h2></div><ul class="list card tight">' + rows.join('') + '</ul>';
-  // The Rosary always leads; in Lent the Stations of the Cross join it at the top.
-  html += '<div class="tiles">' + tile('#/rosary', 'rosary', t('Pray the Rosary'), t('Today') + ': ' + t(myst.name), 'dark wide') +
-    (lent ? tile('#/lent', 'flame', t('Lent companion'), t('A step for every day, and prayer, fasting and almsgiving'), 'wide') : '') +
-    (lent ? tile('#/stations', 'candle', t('Stations of the Cross'), t('Walk with Jesus to the cross'), 'wide') : '') + '</div>';
-  const sea = season(new Date());
-  if (sea === 'advent' || sea === 'christmas') html += '<div class="tiles" style="margin-top:10px">' + tile('#/advent', 'candle', t(sea === 'advent' ? 'Advent companion' : 'Christmas'), t(sea === 'advent' ? 'A short step for every day, the wreath and the O Antiphons' : 'The Christmas season'), 'wide') + '</div>';
-  html += group(t('Every day'), [
-    row('#/readings', 'book', t('Today\'s readings'), t('The Mass readings and a thought for today')),
-    row('#/intentions', 'people', t('People I pray for'), open ? open + ' ' + t('intentions') : t('Names and needs to pray for')),
-    row('#/examen', 'moon', t('Evening Examen'), t('Five minutes at bedtime'))
-  ]);
-  html += group(t('Confession'), [
-    row('#/confession', 'heart', t('Confession guide'), t('Steps and examination of conscience')),
-    row('#/first-confession', 'check', t('First Confession'), t('Prepare step by step'))
-  ]);
-  html += group(t('More ways to pray'), [
-    row('#/bible', 'book', t('Bible study'), t('Reading plans with the Bible text, offline')),
-    row('#/lectio', 'book', t('Sunday Gospel'), t('Pray it with Lectio Divina')),
-    row('#/verse', 'sparkle', t('Memory verses'), t('Flashcards with audio'))
-  ].concat(lent ? [] : [row('#/stations', 'candle', t('Stations of the Cross'), t('Walk with Jesus to the cross'))]));
-  const learned = data.prayers.filter(p => state.learned[p.id]).length;
-  html += '<div class="section-title"><h2>' + esc(t('Prayers to learn')) + '</h2><span class="small muted">' + learned + ' / ' + data.prayers.length + ' ' + esc(t('learned')) + '</span></div>' +
-    '<p class="small muted" style="margin:-4px 2px 8px">' + esc(t('Any of these prayers can begin and end with the Sign of the Cross, with or without holy water.')) + '</p><div class="card tight prayer-groups">';
   const cats = [...new Set(data.prayers.map(p => p.category))];
-  cats.forEach((c, k) => {
-    const ps = data.prayers.filter(p => p.category === c), n = ps.filter(p => state.learned[p.id]).length;
-    html += acc(t(c) + ' · ' + n + '/' + ps.length, '<ul class="list tight">' + ps.map(p => {
-      const l = !!state.learned[p.id];
-      return '<li><a class="row' + (l ? ' done' : '') + '" href="#/prayer/' + p.id + '"><span class="lead">' + (l ? icon('check') : icon('candle')) + '</span><span class="grow"><span class="title">' + esc(p.title) + '</span><span class="sub">' + esc(p.when) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>';
-    }).join('') + '</ul>', k === 0);
-  });
-  html += '</div>' + '<p class="small muted" style="margin-top:14px"><a href="#/reminder">' + esc(t('Add a daily prayer reminder to your calendar')) + '</a></p>';
-  return { html, title: t('Pray') };
+  const rows = ps => '<ul class="list tight">' + ps.map(p => {
+    const l = !!state.learned[p.id];
+    return '<li><a class="row' + (l ? ' done' : '') + '" href="#/prayer/' + p.id + '"><span class="lead">' + (l ? icon('check') : icon('candle')) + '</span><span class="grow"><span class="title">' + esc(p.title) + '</span><span class="sub">' + esc(p.when) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>';
+  }).join('') + '</ul>';
+  const learned = ps => ps.filter(p => state.learned[p.id]).length + '/' + ps.length;
+  // The prayers every Catholic shares come first and stay open; the rest fold by kind.
+  const first = data.prayers.filter(p => p.category === cats[0]);
+  let html = head('', t('Prayers'), '') +
+    '<div class="section-title"><h2>' + esc(t(cats[0])) + '</h2><span class="small muted">' + learned(first) + ' ' + esc(t('learned')) + '</span></div>' +
+    '<div class="card tight">' + rows(first) + '</div>' +
+    '<div class="section-title"><h2>' + esc(t('More prayers')) + '</h2></div><div class="card tight prayer-groups">' +
+    cats.slice(1).map(c => { const ps = data.prayers.filter(p => p.category === c); return acc(t(c) + ' · ' + learned(ps), rows(ps)); }).join('') + '</div>' +
+    '<div class="section-title"><h2>' + esc(t('Devotions')) + '</h2></div><ul class="list card tight">' +
+    row('#/rosary', 'rosary', t('The Rosary'), t('Today') + ': ' + t(myst.name)) +
+    row('#/stations', 'candle', t('Stations of the Cross'), t('Walk with Jesus to the cross')) +
+    row('#/examen', 'moon', t('Evening Examen'), t('Five minutes at bedtime')) + '</ul>';
+  return { html, title: t('Prayers') };
 }
 
 export function practiceHtml(text, level) {
@@ -61,7 +42,7 @@ export function practiceHtml(text, level) {
 
 export function prayer(id) {
   const p = byId(data.prayers, id);
-  if (!p) return { html: back('#/pray', t('Pray')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
+  if (!p) return { html: back('#/prayers', t('Prayers')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
   // A second language to show the same prayer in: English when the app is in Persian, Spanish when it is in Spanish.
   const app = state.settings.lang;
   const alt = app === 'fa' ? data.prayersEn[id] : (SPANISH ? data.prayersEs[id] : null);
@@ -73,7 +54,7 @@ export function prayer(id) {
   const cur = () => lang === altLang && alt ? alt : p;
   const textFor = () => cur().text;
   const dirFor = () => lang === 'fa' ? 'rtl' : 'ltr';
-  let html = back('#/pray', t('Pray')) + head(t(p.category), cur().title, p.when);
+  let html = back('#/prayers', t('Prayers')) + head(t(p.category), cur().title, p.when);
   if (alt && alt.text !== p.text) html += '<div class="seg-control lang-toggle" role="group" aria-label="' + esc(t('Language')) + '"><button data-lang="' + mainLang + '" lang="' + mainLang + '" aria-pressed="' + (lang === mainLang) + '">' + LN[mainLang] + '</button><button data-lang="' + altLang + '" lang="' + altLang + '" aria-pressed="' + (lang === altLang) + '">' + LN[altLang] + '</button></div>';
   html += '<div class="card"><div class="prayer-text" id="ptext" lang="' + lang + '" dir="' + dirFor() + '">' + esc(textFor()) + '</div></div>' +
     (canSpeak ? '<div class="listen-row">' + listenButton('say', t('Listen')) + listenButton('rep', t('Say it after me'), 'ghost') + '</div>' +
@@ -158,7 +139,7 @@ export function rosary(key) {
   if (saved && saved.key === key && saved.day === today && saved.only == null && saved.i > 0 && saved.i < steps.length - 1) { i = saved.i; resumed = true; }
   let showWords = true, aloud = canSpeak && !!state.settings.rosaryAloud;
   const det = m.details || [];
-  const html = back('#/pray', t('Pray')) +
+  const html = back('#/prayers', t('Prayers')) +
     '<header class="page-head"><div class="kicker">' + esc(t(m.name)) + ' · ' + esc(t(m.days)) + '</div><h1>' + esc(t(r.title)) + '</h1></header>' +
     '<div class="chips" style="margin-bottom:12px">' + Object.entries(r.mysteries).map(([k, v]) => '<a class="chip' + (k === key ? ' on' : '') + '" href="#/rosary/' + k + '">' + esc(t(v.name.replace(' Mysteries', ''))) + (k === def ? ' · ' + esc(t('today')) : '') + '</a>').join('') + '</div>' +
     '<details class="card flat acc" style="padding:0 16px"><summary><span>' + esc(t('How to pray the Rosary')) + '</span><span class="plus">' + icon('plus') + '</span></summary><div class="body"><p>' + esc(r.intro) + '</p>' +
@@ -217,7 +198,7 @@ export function rosary(key) {
       root.querySelector('#prev').onclick = () => { if (i > 0) { i--; draw(); } };
       root.querySelector('#next').onclick = () => {
         if (i < steps.length - 1) { i++; draw(); }
-        else { state.settings.rosaryAt = null; save(); toast(only != null ? t('Decade complete') : t('Rosary complete')); location.hash = '#/pray'; }
+        else { state.settings.rosaryAt = null; save(); toast(only != null ? t('Decade complete') : t('Rosary complete')); location.hash = '#/prayers'; }
       };
       root.querySelector('#words').onchange = e => { showWords = e.target.checked; draw(); };
       const al = root.querySelector('#aloud');
@@ -231,7 +212,7 @@ export function rosary(key) {
 // ---------- Confession ----------
 export function confession() {
   const c = data.guides.confession;
-  let html = back('#/pray', t('Pray')) + head(t('Reconciliation'), t(c.title), c.intro);
+  let html = back('#/sacraments', t('Sacraments')) + head(t('Reconciliation'), t(c.title), c.intro);
   html += '<div class="section-title"><h2>' + esc(t('Step by step')) + '</h2></div><ol class="road">' +
     c.steps.map((s, i) => '<li><div class="stop"><span class="node">' + (i + 1) + '</span><span class="info"><span class="title">' + esc(s.name) + '</span><span class="sub" style="color:var(--text)">' + esc(s.about) + '</span></span></div></li>').join('') + '</ol>';
   html += '<div class="section-title"><h2>' + esc(t('Examination of conscience')) + '</h2></div><p class="small muted">' + esc(c.privacy) + '</p>';
@@ -245,7 +226,7 @@ export function confession() {
 
 // ---------- Reminder (calendar file) ----------
 export function reminder() {
-  let html = back('#/pray', t('Pray')) + head(t('Reminders'), t('Daily reminder'), t('RCIA Companion has no server, so it uses your own phone calendar to remind you. Pick a time, download the event, and open it to add it to your calendar.'));
+  let html = back('#/me', t('Me')) + head(t('Reminders'), t('Daily reminder'), t('RCIA Companion has no server, so it uses your own phone calendar to remind you. Pick a time, download the event, and open it to add it to your calendar.'));
   html += '<div class="card"><label class="field"><span>' + esc(t('Daily prayer time')) + '</span><input type="time" id="rtime" value="' + esc(state.settings.reminder) + '"></label>' +
     '<button class="btn block" id="daily">' + icon('bell') + esc(t('Add daily prayer reminder')) + '</button></div>' +
     '<div class="card"><h2 class="h3">' + esc(t('Sunday Mass')) + '</h2><p class="muted small">' + esc(t('A weekly reminder on Saturday evening to plan for Sunday Mass.')) + '</p>' +

@@ -101,7 +101,7 @@ const FIG = {
   // God's covenants, from Adam to Jesus: each one wider than the last.
   afterdeath: 'Every soul is judged at death. Purgatory is not a third ending: everyone there is on the way to heaven (Catechism 1021-1037).',
   sacraments: 'Your class chart: the sacraments begin our life in Christ, heal us on the way, and send us to serve (Catechism 1210-1211).',
-  rosary: 'The map from your parish booklet, My Rosary Book. You can also let the app count the beads for you in Pray.',
+  rosary: 'The map from your parish booklet, My Rosary Book. You can also let the app count the beads for you in Prayers.',
   covenants: () => {
     const rows = [
       ['Adam', 'Husband', 'Marriage', 'Sabbath'], ['Noah', 'Father', 'Household', 'Rainbow'], ['Abram', 'Chieftain', 'Tribe', 'Circumcision'],

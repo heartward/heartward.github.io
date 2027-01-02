@@ -22,6 +22,7 @@ function index() {
   data.faq.forEach(f => add('Questions', 'question', '#/questions', f.q, f.a, ''));
   data.glossary.forEach(g => add('Words', 'list', '#/glossary', g.term, g.def, ''));
   ((data.words || {}).entries || []).forEach(w => add('Words', 'people', '#/bible-words', w.name + (w.dr ? ' (' + w.dr + ')' : ''), w.short, [w.about, (w.match || []).join(' '), (w.faMatch || []).join(' ')].join(' ')));
+  data.sacraments.sacraments.forEach(x => add('Sacraments', 'dove', '#/sacrament/' + x.id, x.title, x.short, [x.aka, ...x.about, x.sign, x.minister, x.who, ...x.gives, ...x.celebration, x.rcia].join(' ')));
   data.saints.saints.forEach(s => add('Saints', 'star', '#/saint/' + s.id, s.name, t('Patron of') + ' ' + s.patron, s.story + ' ' + s.tags.join(' ')));
   const g = data.guides;
   g.mass.parts.forEach(p => add('Guides', 'church', '#/mass', p.name, g.mass.title, p.about));
@@ -51,7 +52,7 @@ function index() {
   return items;
 }
 
-const GROUPS = ['Sessions', 'Faith and reason', 'Bible study', 'Prayers', 'Questions', 'Words', 'Saints', 'Guides'];
+const GROUPS = ['Sessions', 'Faith and reason', 'Bible study', 'Prayers', 'Sacraments', 'Questions', 'Words', 'Saints', 'Guides'];
 let cache = null;
 
 function results(q) {

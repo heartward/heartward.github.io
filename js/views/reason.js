@@ -32,7 +32,7 @@ const topicRow = x => {
 
 export function hub() {
   const r = R(), done = r.topics.filter(x => mine(x.id).done).length;
-  let html = back('#/learn', t('Learn')) + head(t('Learn'), t('Faith and reason'), r.intro);
+  let html = back('#/journey', t('Journey')) + head(t('Learn'), t('Faith and reason'), r.intro);
   html += '<div class="search-wrap">' + icon('search') + '<input type="search" id="rq" placeholder="' + esc(t('Search the questions')) + '" aria-label="' + esc(t('Search the questions')) + '"></div>';
   html += '<div id="r-all">';
   // The road of reasons: the usual order in which the steps toward faith build on each other.

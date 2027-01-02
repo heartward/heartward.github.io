@@ -1,0 +1,286 @@
+{
+  "intro": "A sacrament is a visible sign, given by Christ and entrusted to the Church, through which God truly gives his grace, a share in his own life (Catechism 1131). There are seven, and they touch every stage of the Christian life.",
+  "groups": [
+    {
+      "id": "initiation",
+      "title": "Sacraments of Initiation",
+      "about": "Baptism, Confirmation and the Eucharist lay the foundation of every Christian life (Catechism 1212)."
+    },
+    {
+      "id": "healing",
+      "title": "Sacraments of Healing",
+      "about": "Reconciliation and the Anointing of the Sick continue Christ's work of healing soul and body (Catechism 1421)."
+    },
+    {
+      "id": "service",
+      "title": "Sacraments at the Service of Communion",
+      "about": "Holy Orders and Marriage are given for the good of others and build up the Church (Catechism 1534)."
+    }
+  ],
+  "sacraments": [
+    {
+      "id": "baptism",
+      "group": "initiation",
+      "title": "Baptism",
+      "aka": "",
+      "short": "New birth as a child of God",
+      "about": [
+        "Baptism is the first sacrament and the doorway to all the others. Through water and the Holy Spirit, a person is born again as a child of God and becomes a member of the Church.",
+        "Jesus was baptized by John in the Jordan. After rising from the dead, he sent his apostles to make disciples of all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit.",
+        "In Baptism a person dies to sin with Christ and rises with him to a new life. It is received only once, because it marks a person for ever as belonging to Christ."
+      ],
+      "sign": "Water, by immersion or poured three times over the head, with the words: \"I baptize you in the name of the Father, and of the Son, and of the Holy Spirit.\"",
+      "minister": "Usually a bishop, priest or deacon. In an emergency anyone, even someone not baptized, may baptize, using water and these words and intending to do what the Church does.",
+      "who": "Anyone not yet baptized, child or adult. Children are baptized in the faith of the Church, with their parents' promise to raise them in it. It is received only once.",
+      "gives": [
+        "Forgiveness of original sin, all personal sins and all punishment due to sin",
+        "New birth as an adopted child of God, sharing in his life",
+        "Membership in the Church, the Body of Christ",
+        "A share in Christ's mission as priest, prophet and king",
+        "A permanent spiritual mark, so it is never repeated"
+      ],
+      "celebration": [
+        "The word of God is proclaimed, and the Church calls on the saints to pray for those to be baptized.",
+        "A prayer over the water recalls God's saving works and calls on the Holy Spirit.",
+        "Those to be baptized, or the parents and godparents of a child, reject sin and profess the faith of the Church.",
+        "The person is baptized with water in the name of the Father, and of the Son, and of the Holy Spirit.",
+        "A baptized child is anointed on the head with chrism, a perfumed oil blessed by the bishop.",
+        "The newly baptized receive a white garment and a candle lit from the Easter candle.",
+        "Adults are confirmed in the same celebration and then receive First Communion."
+      ],
+      "scripture": [
+        "Matthew 3:13-17",
+        "Matthew 28:19-20",
+        "John 3:3-5",
+        "Romans 6:3-4"
+      ],
+      "ccc": "Catechism 1213-1284",
+      "rcia": "Catechumens are baptized at the Easter Vigil, together with Confirmation and First Communion. Candidates validly baptized in another Christian church are not baptized again; they are received into full communion."
+    },
+    {
+      "id": "confirmation",
+      "group": "initiation",
+      "title": "Confirmation",
+      "aka": "",
+      "short": "Sealed with the Gift of the Holy Spirit",
+      "about": [
+        "Confirmation completes the grace of Baptism. It pours out the Holy Spirit on the baptized, as he came upon the apostles at Pentecost.",
+        "Jesus promised to send the Spirit. After Pentecost, the apostles laid hands on the newly baptized so that they too received the Holy Spirit. Very early, anointing with chrism was added as a sign of this gift.",
+        "It roots a person more deeply in Christ and gives strength to live and speak as his witness. Like Baptism, it is received only once, because it leaves a permanent mark."
+      ],
+      "sign": "Anointing of the forehead with chrism, done with the laying on of the hand, and the words: \"Be sealed with the Gift of the Holy Spirit.\"",
+      "minister": "The bishop. A priest confirms when he baptizes an adult or receives one into full communion, when the bishop gives him the faculty, and for anyone in danger of death.",
+      "who": "Any baptized person not yet confirmed. Adults prepare for it and should be in a state of grace. It is received only once.",
+      "gives": [
+        "A special outpouring of the Holy Spirit, as at Pentecost",
+        "Deeper roots as a child of God and firmer union with Christ",
+        "An increase of the gifts of the Holy Spirit",
+        "A closer bond with the Church",
+        "Strength to witness to Christ in word and deed"
+      ],
+      "celebration": [
+        "It usually takes place during Mass, after the readings and the homily.",
+        "Those to be confirmed renew their baptismal promises, rejecting sin and professing the faith.",
+        "The bishop extends his hands over them and prays for the seven gifts of the Holy Spirit.",
+        "Each one comes forward with a sponsor, who places a right hand on their shoulder.",
+        "The bishop anoints the forehead with chrism, saying the person's name and \"Be sealed with the Gift of the Holy Spirit.\" The answer is \"Amen.\"",
+        "The bishop says \"Peace be with you,\" and the newly confirmed answers \"And with your spirit.\""
+      ],
+      "scripture": [
+        "Isaiah 11:1-3",
+        "Acts 2:1-4",
+        "Acts 8:14-17",
+        "2 Corinthians 1:21-22"
+      ],
+      "ccc": "Catechism 1285-1321",
+      "rcia": "At the Easter Vigil the priest confirms the newly baptized right after their Baptism, and confirms candidates when they are received. Many choose a saint's name for Confirmation."
+    },
+    {
+      "id": "eucharist",
+      "group": "initiation",
+      "title": "The Eucharist",
+      "aka": "Holy Communion, the Blessed Sacrament, the Mass",
+      "short": "The Body and Blood of Christ",
+      "about": [
+        "The Eucharist is Jesus himself, truly present under the appearances of bread and wine. The Church calls it the source and summit of the Christian life.",
+        "At the Last Supper, the night before he died, Jesus gave the apostles bread and wine as his Body and Blood, and said: \"Do this in memory of me.\"",
+        "At every Mass, his one sacrifice on the cross is made present, and he feeds his people with himself. It is the one sacrament of initiation received again and again, as food for the journey."
+      ],
+      "sign": "Wheat bread and grape wine, over which the priest says Christ's words: \"This is my Body... This is the chalice of my Blood.\"",
+      "minister": "Only a priest or bishop can celebrate the Eucharist. Deacons and trained lay ministers may help give Communion.",
+      "who": "Catholics in a state of grace who have fasted for one hour; after a serious sin, they go to Confession first. It may be received daily, and at least once a year in Easter time.",
+      "gives": [
+        "Closer union with Christ, who gives himself as food",
+        "Forgiveness of venial sins and strength against serious sin",
+        "Deeper unity with the whole Church, the Body of Christ",
+        "Growth in the new life received at Baptism",
+        "A call to see and serve Christ in the poor"
+      ],
+      "celebration": [
+        "The Church gathers for Mass and listens to the word of God.",
+        "Bread and wine are brought to the altar.",
+        "In the Eucharistic Prayer the priest says Jesus' words, and by the power of the Holy Spirit the bread and wine become his Body and Blood.",
+        "The faithful receive Communion: the minister says \"The Body of Christ,\" and each answers \"Amen.\"",
+        "Hosts that remain are kept in the tabernacle for the sick and for prayer."
+      ],
+      "scripture": [
+        "Matthew 26:26-28",
+        "Luke 24:30-35",
+        "John 6:51-58",
+        "1 Corinthians 11:23-26"
+      ],
+      "ccc": "Catechism 1322-1419",
+      "rcia": "Catechumens receive their First Communion at the Easter Vigil, and candidates when they are received into full communion, usually at the same Vigil. Until then, they may come forward for a blessing."
+    },
+    {
+      "id": "reconciliation",
+      "group": "healing",
+      "title": "Reconciliation",
+      "aka": "Confession, Penance",
+      "short": "God's forgiveness for sins after Baptism",
+      "about": [
+        "In this sacrament God forgives sins committed after Baptism and restores a person's friendship with him and with the Church. The priest can never reveal what he hears.",
+        "On the evening of Easter, the risen Jesus breathed on the apostles and said: \"Receive the Holy Spirit. If you forgive the sins of any, they are forgiven them.\"",
+        "It heals what sin has wounded and brings peace of conscience. Like the father in the parable of the prodigal son, God runs to welcome whoever comes back."
+      ],
+      "sign": "The person's sorrow, confession of sins and willingness to make amends, with the priest's words: \"I absolve you from your sins, in the name of the Father, and of the Son, and of the Holy Spirit.\"",
+      "minister": "A bishop or a priest with the faculty to hear confessions. For someone in danger of death, any priest can absolve.",
+      "who": "Baptized Catholics who have reached the age of reason. Serious sins must be confessed at least once a year, and frequent Confession is encouraged.",
+      "gives": [
+        "Forgiveness of sins and friendship with God restored",
+        "Reconciliation with the Church, which sin also wounds",
+        "Release from the eternal punishment of serious sin",
+        "Peace of conscience and spiritual comfort",
+        "Strength to resist sin and grow in holiness"
+      ],
+      "celebration": [
+        "The person first examines their conscience in prayer.",
+        "Alone with the priest, face to face or behind a screen, the person confesses their sins.",
+        "The priest offers advice and gives a penance: a prayer or an action.",
+        "The person expresses sorrow, often with an Act of Contrition.",
+        "The priest gives absolution, and the person later does the penance."
+      ],
+      "scripture": [
+        "Mark 2:1-12",
+        "Luke 15:11-32",
+        "John 20:21-23",
+        "2 Corinthians 5:17-20"
+      ],
+      "ccc": "Catechism 1422-1498",
+      "rcia": "Baptized candidates make a first Confession before being received into full communion. Catechumens do not, because Baptism itself washes away all sins."
+    },
+    {
+      "id": "anointing",
+      "group": "healing",
+      "title": "Anointing of the Sick",
+      "aka": "Extreme Unction (an older name)",
+      "short": "Christ's strength in serious illness and old age",
+      "about": [
+        "This sacrament gives Christ's grace to those whose health is seriously impaired by illness or old age. It is for the living, not only for the dying.",
+        "Jesus healed the sick and sent out his apostles, who anointed many sick people with oil. The Letter of James asks the sick to call the priests of the Church to pray over them and anoint them.",
+        "It unites a person's suffering with Christ's passion and gives peace and courage. Sometimes it also brings healing of the body, if that is good for the soul."
+      ],
+      "sign": "The laying on of hands and anointing of the forehead and hands with the oil of the sick, with the prayer: \"Through this holy anointing may the Lord in his love and mercy help you with the grace of the Holy Spirit. May the Lord who frees you from sin save you and raise you up.\"",
+      "minister": "Only a priest or bishop, even in an emergency.",
+      "who": "A Catholic who is seriously ill, facing major surgery or frail with age. It can be received again if the illness worsens or a new one comes.",
+      "gives": [
+        "Strength, peace and courage to face illness or old age",
+        "Union with the suffering of Christ",
+        "Forgiveness of sins, if the person could not go to Confession",
+        "Healing of the body, if it is good for the soul",
+        "Preparation for passing over to eternal life"
+      ],
+      "celebration": [
+        "It can take place at home, in hospital or in church, sometimes for several people at Mass.",
+        "The priest greets the sick person and may first hear their Confession.",
+        "A short passage from Scripture is read.",
+        "The priest lays his hands on the sick person's head in silence.",
+        "He anoints the forehead and the hands with the oil of the sick, saying the prayer of anointing.",
+        "All pray the Our Father, and the sick person may receive Communion."
+      ],
+      "scripture": [
+        "Matthew 8:14-17",
+        "Mark 6:12-13",
+        "James 5:14-15"
+      ],
+      "ccc": "Catechism 1499-1532",
+      "rcia": "A catechumen in danger of death can be baptized at once, without waiting for Easter. Once in the Church, anyone seriously ill can ask the parish for the Anointing at any time."
+    },
+    {
+      "id": "orders",
+      "group": "service",
+      "title": "Holy Orders",
+      "aka": "Ordination",
+      "short": "Bishops, priests and deacons, ordained to serve",
+      "about": [
+        "Holy Orders is the sacrament through which the mission Christ gave his apostles continues in the Church. It has three degrees: bishop, priest and deacon.",
+        "Jesus chose the Twelve and sent them as the Father had sent him. At the Last Supper he told them, \"Do this in memory of me,\" and the apostles handed on their ministry by laying on hands.",
+        "Bishops and priests act in the person of Christ, the Head of the Church, to teach, lead and celebrate the sacraments; deacons are ordained for service. Like Baptism and Confirmation, it leaves a permanent mark, so each degree is received only once."
+      ],
+      "sign": "The bishop lays hands on the head of the man being ordained and says the prayer of consecration for that degree.",
+      "minister": "Only a bishop can ordain. For a new bishop, several bishops take part, with the pope's mandate.",
+      "who": "A baptized man called by the Church after years of formation. In the Latin Church, priests and bishops are normally celibate; permanent deacons may be married.",
+      "gives": [
+        "A special share in the mission Christ gave the apostles",
+        "For bishops and priests, the power to act in the person of Christ",
+        "For deacons, grace to serve the word, the altar and the poor",
+        "Grace to give one's whole life for God's people",
+        "A permanent mark, so no degree is ever repeated"
+      ],
+      "celebration": [
+        "It takes place during Mass, usually in the cathedral, after the Gospel.",
+        "The man to be ordained is presented, and the bishop chooses him for ordination.",
+        "He promises to serve faithfully and to respect and obey his bishop.",
+        "He lies face down while all sing the Litany of the Saints.",
+        "The bishop lays hands on his head in silence, then says the prayer of ordination.",
+        "A new priest's hands are anointed with chrism; a new deacon receives the Book of the Gospels."
+      ],
+      "scripture": [
+        "Mark 3:13-15",
+        "Luke 22:19-20",
+        "Acts 6:1-6",
+        "2 Timothy 1:6"
+      ],
+      "ccc": "Catechism 1536-1600",
+      "rcia": "The bishop, a successor of the apostles, usually celebrates the Rite of Election at the start of Lent. At the Easter Vigil, a priest of the parish baptizes and confirms."
+    },
+    {
+      "id": "matrimony",
+      "group": "service",
+      "title": "Marriage",
+      "aka": "Matrimony",
+      "short": "A lifelong covenant of husband and wife",
+      "about": [
+        "In marriage a man and a woman give themselves to each other for life, for their own good and open to the gift of children. Between two baptized people, this covenant is a sacrament.",
+        "God made marriage from the beginning. Jesus worked his first sign at a wedding in Cana, taught that what God has joined no one must separate, and made marriage a sign of his love for the Church.",
+        "Husband and wife receive grace to love each other faithfully, to welcome and raise children, and to make their home a small church, where faith is lived and handed on."
+      ],
+      "sign": "The free consent of the bride and groom, given in their vows before a priest or deacon and two witnesses.",
+      "minister": "The bride and groom give the sacrament to each other. A priest or deacon receives their consent in the name of the Church.",
+      "who": "A baptized man and a baptized woman, free to marry and freely consenting. It lasts until death; a widowed person may marry again.",
+      "gives": [
+        "A faithful, lifelong bond that no human power can dissolve",
+        "Grace to love each other as Christ loves the Church",
+        "Grace to welcome children and raise them in the faith",
+        "Strength to forgive and to carry each other's burdens"
+      ],
+      "celebration": [
+        "It usually takes place in a church, during Mass or a Liturgy of the Word.",
+        "After the homily, the couple are asked if they come freely, will love and honour each other for life, and will welcome children.",
+        "Joining hands, they exchange their vows before two witnesses.",
+        "The priest or deacon receives their consent in the name of the Church.",
+        "Rings are blessed and exchanged as signs of love and fidelity.",
+        "The priest or deacon gives the couple the nuptial blessing.",
+        "The couple, the witnesses and the priest or deacon sign the marriage register."
+      ],
+      "scripture": [
+        "Genesis 2:18-24",
+        "Mark 10:6-9",
+        "John 2:1-11",
+        "Ephesians 5:25-32"
+      ],
+      "ccc": "Catechism 1601-1666",
+      "rcia": "Before the Easter Vigil, the parish looks at each person's marriage situation. If either spouse was married before, the Church may need to examine the earlier marriage, which can take months."
+    }
+  ]
+}

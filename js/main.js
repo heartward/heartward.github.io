@@ -1,5 +1,5 @@
 import { loadData, data } from './data.js';
-import { state, save } from './store.js';
+import { state, save, OLD_HOST } from './store.js';
 import { icon } from './icons.js';
 import { t, isRTL, localizeDigits } from './ui.js';
 import { stop as stopSpeech } from './speech.js';
@@ -20,24 +20,26 @@ import * as reason from './views/reason.js';
 import * as season from './views/season.js';
 
 const routes = {
-  '': [today.view, 'today'],
+  '': [today.view, 'today'], readings: [more.readings, 'today'], calendar: [learn.calendar, 'today'],
   journey: [journey.view, 'journey'], session: [journey.session, 'journey'],
   'first-year': [journey.firstYear, 'journey'], 'welcome-back': [journey.welcomeBack, 'journey'],
-  pray: [pray.view, 'pray'], prayer: [pray.prayer, 'pray'], rosary: [pray.rosary, 'pray'], confession: [pray.confession, 'pray'], reminder: [pray.reminder, 'pray'],
-  learn: [learn.view, 'learn'], questions: [learn.questions, 'learn'], mass: [learn.mass, 'learn'], 'mass-people': [learn.massPeople, 'learn'], 'mass-at': [learn.massAt, 'learn'], basics: [learn.basics, 'learn'],
-  glossary: [learn.glossary, 'learn'], saints: [learn.saints, 'learn'], saint: [learn.saint, 'learn'], calendar: [learn.calendar, 'learn'],
-  me: [me.view, 'me'], journal: [me.journal, 'me'], habits: [me.habits, 'me'], dates: [me.dates, 'me'], friends: [me.friends, 'me'],
+  week: [week.week, 'journey'], verse: [week.verse, 'journey'], quiz: [week.quiz, 'journey'], lectio: [week.lectio, 'journey'], rites: [extras.rites, 'journey'],
+  advent: [season.hub, 'journey'], 'advent-day': [season.day, 'journey'], antiphons: [season.antiphons, 'journey'], 'advent-wreath': [season.wreathPage, 'journey'],
+  lent: [season.lentHub, 'journey'], 'lent-day': [season.lentDay, 'journey'],
+  daily: [daily.day, 'journey'], 'daily-week': [daily.plan, 'journey'],
+  questions: [learn.questions, 'journey'], basics: [learn.basics, 'journey'], glossary: [learn.glossary, 'journey'],
+  saints: [learn.saints, 'journey'], saint: [learn.saint, 'journey'], 'saint-quiz': [extras.saintQuiz, 'journey'],
+  bible: [id => id ? bible.study(id) : bible.hub(), 'journey'], 'bible-guide': [bible.guide, 'journey'], 'bible-plan': [bible.plan, 'journey'], 'bible-notes': [bible.notes, 'journey'],
+  'bible-year': [bible.year, 'journey'], 'bible-day': [bible.day, 'journey'], 'bible-books': [bible.books, 'journey'], 'bible-read': [bible.read, 'journey'], 'bible-all': [bible.library, 'journey'],
+  reason: [id => id ? reason.topic(id) : reason.hub(), 'journey'], 'bible-words': [wordsPage, 'journey'],
+  prayers: [pray.view, 'prayers'], pray: [pray.view, 'prayers'], prayer: [pray.prayer, 'prayers'], rosary: [pray.rosary, 'prayers'],
+  examen: [more.examen, 'prayers'], stations: [more.stations, 'prayers'],
+  sacraments: [learn.view, 'sacraments'], learn: [learn.view, 'sacraments'], sacrament: [learn.sacrament, 'sacraments'],
+  mass: [learn.mass, 'sacraments'], 'mass-people': [learn.massPeople, 'sacraments'], 'mass-at': [learn.massAt, 'sacraments'],
+  confession: [pray.confession, 'sacraments'], 'first-confession': [week.firstConfession, 'sacraments'],
+  me: [me.view, 'me'], profile: [me.profile, 'me'], journal: [me.journal, 'me'], habits: [me.habits, 'me'], dates: [me.dates, 'me'], friends: [me.friends, 'me'],
   involved: [me.involved, 'me'], settings: [me.settings, 'me'], share: [me.share, 'me'], welcome: [me.welcome, ''], parish: [me.parish, 'me'],
-  week: [week.week, 'journey'], verse: [week.verse, 'journey'], quiz: [week.quiz, 'journey'], lectio: [week.lectio, 'pray'], 'first-confession': [week.firstConfession, 'pray'],
-  rites: [extras.rites, 'journey'], sponsor: [extras.sponsor, 'me'], 'saint-quiz': [extras.saintQuiz, 'learn'],
-  intentions: [more.intentions, 'pray'], readings: [more.readings, 'today'], examen: [more.examen, 'pray'], stations: [more.stations, 'pray'], keepsake: [more.keepsake, 'me'],
-  bible: [id => id ? bible.study(id) : bible.hub(), 'learn'], 'bible-guide': [bible.guide, 'learn'], 'bible-plan': [bible.plan, 'learn'], 'bible-notes': [bible.notes, 'learn'],
-  'bible-year': [bible.year, 'learn'], 'bible-day': [bible.day, 'learn'], 'bible-books': [bible.books, 'learn'], 'bible-read': [bible.read, 'learn'], 'bible-all': [bible.library, 'learn'],
-  reason: [id => id ? reason.topic(id) : reason.hub(), 'learn'],
-  advent: [season.hub, 'today'], 'advent-day': [season.day, 'today'], antiphons: [season.antiphons, 'today'], 'advent-wreath': [season.wreathPage, 'today'],
-  lent: [season.lentHub, 'today'], 'lent-day': [season.lentDay, 'today'],
-  daily: [daily.day, 'today'], 'daily-week': [daily.plan, 'today'],
-  'bible-words': [wordsPage, 'learn'],
+  sponsor: [extras.sponsor, 'me'], keepsake: [more.keepsake, 'me'], intentions: [more.intentions, 'me'], reminder: [pray.reminder, 'me'],
   search: [search.view, 'search']
 };
 
@@ -79,7 +81,7 @@ document.getElementById('theme-btn').addEventListener('click', () => {
 if (systemDark) systemDark.addEventListener('change', () => { if (state.settings.theme === 'system') applySettings(); });
 
 function renderChrome() {
-  const tabs = [['#/', 'home', 'Today', 'today'], ['#/journey', 'road', 'Journey', 'journey'], ['#/pray', 'candle', 'Pray', 'pray'], ['#/learn', 'book', 'Learn', 'learn'], ['#/me', 'user', 'Me', 'me']];
+  const tabs = [['#/', 'home', 'Today', 'today'], ['#/journey', 'road', 'Journey', 'journey'], ['#/prayers', 'candle', 'Prayers', 'prayers'], ['#/sacraments', 'dove', 'Sacraments', 'sacraments'], ['#/me', 'user', 'Me', 'me']];
   document.getElementById('tabbar').setAttribute('aria-label', t('Main'));
   document.getElementById('tabbar').innerHTML = tabs.map(([h, ic, label, id]) => '<a href="' + h + '" data-tab="' + id + '">' + icon(ic) + '<span>' + t(label) + '</span></a>').join('');
   const b = document.querySelector('.brand'); if (b) { b.setAttribute('aria-label', t('RCIA Companion home')); b.querySelector('.brand-text > span').textContent = t('RCIA Companion'); }
@@ -105,16 +107,19 @@ export function render() {
   renderParishName();
   const hash = location.hash.replace(/^#\/?/, '');
   const [route, ...args] = hash.split('/').map(decodeURIComponent);
-  const [fn, tab] = routes[route] || routes[''];
-  const out = fn(...args) || {};
+  // First start: ask for a name and email before anything else. Not on the shared welcome page, while saved data
+  // moves in, or at the old address, which only hands saved data over to rcia.app.
+  const first = !state.profile.name && route !== 'welcome' && !location.hash.startsWith('#move=') && location.hostname !== OLD_HOST;
+  const [fn, tab] = first ? [me.profile, ''] : routes[route] || routes[''];
+  const out = (first ? fn(true) : fn(...args)) || {};
   const view = document.getElementById('view');
   view.innerHTML = out.html || '';
-  if (hash !== lastPath) {
+  if (hash + first !== lastPath) {
     if (lastPath !== null) stopSpeech();
     view.classList.remove('view-enter'); void view.offsetWidth; view.classList.add('view-enter');
     // Move keyboard and screen-reader focus to the new page (not on first load).
     if (lastPath !== null) view.focus({ preventScroll: true });
-    window.scrollTo(0, 0); lastPath = hash;
+    window.scrollTo(0, 0); lastPath = hash + first;
     document.title = (out.title ? out.title + ' · ' : '') + t('RCIA Companion');
   }
   document.querySelectorAll('#tabbar a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));

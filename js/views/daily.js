@@ -91,7 +91,7 @@ const goRow = (key, s) => { const g = GO[key] && GO[key](s); return g ? '<li><a 
 const refShow = ref => { const m = /^(.+?)\s+(\d.*)$/.exec(ref || ''); if (!m) return ref; const b = m[1] === 'Psalm' ? 'Psalms' : m[1]; const tb = t(b); return (tb === b ? m[1] : tb) + ' ' + m[2]; };
 const kindOf = d => (D().kinds || {})[d.kind] || { name: d.kind, icon: 'sparkle' };
 
-// ---------- The card on Today ----------
+// ---------- The card on Journey ----------
 export function todayCard() {
   const s = currentSession(), days = s && daysOf(s.id);
   if (!days) return '';
@@ -109,11 +109,11 @@ export function todayCard() {
 // ---------- The week's plan ----------
 export function plan(id) {
   const s = (id && byId(data.sessionList, id)) || currentSession(), days = daysOf(s.id);
-  if (!days) return { html: back('#/', t('Today')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
+  if (!days) return { html: back('#/journey', t('Journey')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
   const cur = s === currentSession(), n = cur ? todayNo(s) : 0, cd = classDay(), j = state.journal[s.id] || {};
   const doneN = days.filter((_, i) => isDone(s.id, i + 1)).length;
   const wd = k => new Date(2024, 0, 7 + k).toLocaleDateString(state.settings.lang === 'fa' ? 'fa-IR' : 'en-CA', { weekday: 'short' });
-  let html = back(id ? '#/session/' + s.id : '#/', id ? t('Session') : t('Today')) +
+  let html = back(id ? '#/session/' + s.id : '#/journey', id ? t('Session') : t('Journey')) +
     head(t('Between classes') + ' · ' + t('Session') + ' ' + sessionNo(s), s.title, D().intro);
   html += '<section class="card"><span class="plan-bar" role="img" aria-label="' + doneN + ' / 7"><span style="width:' + Math.round(doneN / 7 * 100) + '%"></span></span><p class="small muted" style="margin:4px 0 0">' + doneN + ' / 7 ' + esc(t('days done')) + '</p></section>';
   html += '<ol class="day-list">' + days.map((d, i) => {
@@ -140,7 +140,7 @@ export function plan(id) {
 // ---------- One day ----------
 export function day(id, nStr) {
   const s = byId(data.sessionList, id) || currentSession(), days = daysOf(s.id), n = Math.min(7, Math.max(1, +nStr || todayNo(s)));
-  if (!days) return { html: back('#/', t('Today')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
+  if (!days) return { html: back('#/journey', t('Journey')) + '<p class="empty">' + esc(t('Not found')) + '</p>' };
   const d = days[n - 1], k = kindOf(d), r = rec(s.id, n), done = !!r.done, j = state.journal[s.id] || {};
   const step = (ic, name, body) => '<section class="card study-step"><div class="step-head"><span class="n">' + icon(ic) + '</span><h2>' + esc(name) + '</h2></div>' + body + '</section>';
   const isToday = s === currentSession() && n === todayNo(s);

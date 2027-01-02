@@ -15,11 +15,15 @@ test('the app opens without a sign-in and draws its main tabs and a lesson', asy
   expect(answer.status()).toBe(200);
   expect(new URL(page.url()).origin).toBe(new URL(baseURL).origin);
   await expect(page.locator('#view .loading')).toHaveCount(0);
+  // First start asks for a name and email before anything else.
+  await page.locator('#prof input[name="name"]').fill('Sam');
+  await page.locator('#prof input[name="email"]').fill('sam@example.com');
+  await page.locator('#prof button[type="submit"]').click();
   await expect(page.locator('#tabbar a')).toHaveCount(5);
   await expect(page.locator('#tabbar a[aria-current="page"]')).toHaveAttribute('data-tab', 'today');
   await expect(page.locator('#view h1, #view h2').first()).toBeVisible();
 
-  for (const [tab, title] of [['journey', 'Journey'], ['pray', 'Pray'], ['learn', 'Learn'], ['me', 'Me']]) {
+  for (const [tab, title] of [['journey', 'Journey'], ['prayers', 'Prayers'], ['sacraments', 'Sacraments'], ['me', 'Me']]) {
     await page.locator(`#tabbar a[data-tab="${tab}"]`).click();
     await expect(page).toHaveTitle(`${title} · RCIA Companion`);
     await expect(page.locator('#tabbar a[aria-current="page"]')).toHaveAttribute('data-tab', tab);
