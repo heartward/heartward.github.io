@@ -5,6 +5,8 @@ const KEY = 'heartward:v1'; // the app's former name; renaming the key would los
 export const SPANISH = false;
 export const LANGS = SPANISH ? ['en', 'fa', 'es'] : ['en', 'fa'];
 export const RTL = ['fa'];
+// Accent colors offered in Settings, the first being the default; css/styles.css defines each one.
+export const ACCENTS = ['blue', 'wine', 'violet', 'gold', 'green'];
 
 const defaults = () => ({
   done: {},          // sessionId -> 'YYYY-MM-DD'
@@ -33,7 +35,7 @@ const defaults = () => ({
   intentions: [],    // { text, added, answered?, note? }
   keepsake: { name: '', verse: '' },         // acceptance -> 'YYYY-MM-DD' (set by the parish)
   profile: { name: '', email: '' }, // asked for on first start; the name is how the app addresses the person
-  settings: { theme: 'system', size: 'normal', lang: 'en', reminder: '08:00', rate: 'normal', classDay: '' },
+  settings: { theme: 'system', accent: ACCENTS[0], size: 'normal', lang: 'en', reminder: '08:00', rate: 'normal', classDay: '' },
   updated: null
 });
 
@@ -47,6 +49,7 @@ function merge(base, obj) {
   out.keepsake = Object.assign(defaults().keepsake, obj && obj.keepsake);
   out.profile = Object.assign(defaults().profile, obj && obj.profile);
   if (!LANGS.includes(out.settings.lang)) out.settings.lang = 'en';
+  if (!ACCENTS.includes(out.settings.accent)) out.settings.accent = ACCENTS[0];
   return out;
 }
 

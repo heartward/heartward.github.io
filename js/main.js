@@ -46,6 +46,7 @@ const routes = {
 export function applySettings() {
   const r = document.documentElement, s = state.settings;
   if (s.theme === 'system') r.removeAttribute('data-theme'); else r.setAttribute('data-theme', s.theme);
+  r.setAttribute('data-accent', s.accent);
   if (s.size === 'normal') r.removeAttribute('data-size'); else r.setAttribute('data-size', s.size);
   syncThemeColor(s.theme);
   r.lang = s.lang || 'en';
@@ -53,15 +54,16 @@ export function applySettings() {
   renderChrome();
 }
 
-const THEME_COLOR = { light: '#f2f0e9', dark: '#0c1310' };
 const systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 const effectiveMode = () => state.settings.theme === 'system' ? (systemDark && systemDark.matches ? 'dark' : 'light') : state.settings.theme;
 
 // The two theme-color metas follow the system; an explicit choice must win over them, so both carry the chosen color.
+// The dark background depends on the accent, so it is read from the stylesheet.
 function syncThemeColor(theme) {
+  const color = { light: '#f2f0e9', dark: getComputedStyle(document.documentElement).getPropertyValue('--d-bg').trim() || '#0c1017' };
   document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
     const own = /dark/.test(m.media) ? 'dark' : 'light';
-    m.content = THEME_COLOR[theme === 'system' ? own : theme];
+    m.content = color[theme === 'system' ? own : theme];
   });
 }
 
