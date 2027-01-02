@@ -57,7 +57,7 @@ export function hub() {
   const cur = currentSession(), rcia = rciaStudies();
   const forWeek = rcia.find(s => s.id === cur.id) || nextIn(rcia);
   const anyNotes = allStudies().some(s => notesOf(s.id).trim());
-  let html = back('#/learn', t('Learn')) + head(t('Learn'), t('Bible study'), B().intro);
+  let html = back('#/journey', t('Journey')) + head(t('Learn'), t('Bible study'), B().intro);
 
   if (forWeek) html += '<a class="card week-card" href="#/bible/' + forWeek.id + '"><span class="eyebrow">' + esc(t('This week\'s passage')) + ' · ' + esc(label(forWeek)) + '</span>' +
     '<span class="wk-verse">' + esc(forWeek.ref) + '</span><span class="muted small">' + esc(forWeek.intro) + '</span>' +

@@ -125,7 +125,7 @@ export function wreath(lit, christ, cls) {
 }
 const litFor = info => !info ? 0 : info.phase === 'christmas' ? 4 : info.week;
 
-// ---------- The card on Today ----------
+// ---------- The card on Journey ----------
 export function todayCard(now = new Date()) {
   const info = adventInfo(now);
   if (!info) return '';
@@ -153,7 +153,7 @@ export function hub() {
   const y = info ? info.year : now.getFullYear();
   const days = adventDays(y), a = A(), lit = litFor(info), christ = !!info && info.phase === 'christmas';
   const doneN = days.filter(x => rec(y, x.key).done).length;
-  let html = back('#/', t('Today')) + head(t('Advent') + ' ' + y, t('Advent companion'), a.intro);
+  let html = back('#/journey', t('Journey')) + head(t('Advent') + ' ' + y, t('Advent companion'), a.intro);
   if (!info) html += '<p class="card flat">' + esc(t('Advent begins on')) + ' ' + esc(fmtDate(moveable(y).advent1, { weekday: 'long', month: 'long', day: 'numeric' })) + '. ' + esc(t('You can read ahead.')) + '</p>';
 
   // Wreath
@@ -376,7 +376,7 @@ export function lentHub() {
   const y = info ? info.year : lentHubYear(now);
   const l = L(), days = lentDays(y), m = moveable(y), today = localISO(now);
   const done = days.filter(x => pillarsDone(lrec(y, x.key)) > 0).length;
-  let html = back('#/', t('Today')) + head(t('Lent') + ' ' + y, t('Lent companion'), l.intro);
+  let html = back('#/journey', t('Journey')) + head(t('Lent') + ' ' + y, t('Lent companion'), l.intro);
   if (!info || info.phase === 'easter') html += info ? '' : '<p class="card flat">' + esc(t('Lent begins on Ash Wednesday,')) + ' ' + esc(fmtDate(m.ashWednesday, { weekday: 'long', month: 'long', day: 'numeric' })) + '. ' + esc(t('You can read ahead.')) + '</p>';
   if (info && info.phase === 'easter') {
     const e = l.easter;

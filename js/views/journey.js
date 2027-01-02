@@ -1,11 +1,13 @@
-import { data, byId } from '../data.js';
-import { state, save, today } from '../store.js';
+import { data, byId, mySaint } from '../data.js';
+import { state, save, today, localISO } from '../store.js';
 import { icon } from '../icons.js';
-import { esc, t, toast, back, head, sources } from '../ui.js';
+import { esc, t, toast, back, head, sources, row, fmtDate } from '../ui.js';
+import { easter } from '../liturgy.js';
 import { lessonHtml } from '../figures.js';
 import { listenButton, bindListen, sentences } from '../speech.js';
-import { daysToVigil } from './extras.js';
-import { weekNotesHtml } from './daily.js';
+import { riteTrack, readyLeft } from './extras.js';
+import { weekNotesHtml, todayCard } from './daily.js';
+import { todayCard as seasonCard, lentCard } from './season.js';
 import { sessionStudies, studyRow } from './bible.js';
 import { sessionBlock } from './reason.js';
 
@@ -22,10 +24,44 @@ export function progress() {
 const rerender = () => document.dispatchEvent(new Event('heartward:render'));
 
 export function view() {
-  const next = nextSession();
-  let html = head(t('Your journey'), t('The road to Easter'), t('Like the disciples on the road to Emmaus, you are not walking alone. Each session you finish lights another step. Your parish sets the exact schedule.'));
-  const nv = daysToVigil();
-  html += '<a class="card row" href="#/rites"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Steps along the way')) + '</span><span class="sub">' + esc(t('The rites before Easter and their dates')) + (nv > 0 ? ' · ' + nv + ' ' + esc(t('days to the Easter Vigil')) : '') + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
+  const next = nextSession(), p = progress(), now = new Date(), tr = riteTrack();
+  const e = easterAhead(now), n = Math.round((e - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  let html = '<section class="hero journey-hero" aria-labelledby="journey-h">' +
+    (tr ? '<div class="kicker">' + esc(t(tr === 'candidate' ? 'Candidate' : 'Catechumen')) + '</div>' : '') +
+    '<h1 id="journey-h">' + esc(state.profile.name || t('Your journey')) + '</h1>' +
+    '<div class="easter-count">' + (n ? '<span class="cd-big">' + n + '</span><span><span class="big">' + esc(t(n === 1 ? 'day to Easter' : 'days to Easter')) + '</span>' : '<span><span class="big">' + esc(t('Easter Sunday is today')) + '</span>') +
+    '<span class="sub">' + esc(fmtDate(e, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })) + '</span></span></div>' +
+    road(p) + '</section>';
+
+  const rl = readyLeft(now);
+  html += '<a class="card row" href="#/rites"><span class="lead">' + icon('candle') + '</span><span class="grow"><span class="title">' + esc(t('Steps along the way')) + '</span><span class="sub">' +
+    (rl && rl.left > 0 ? rl.left + ' ' + esc(rl.left === 1 ? t('item left') : t('items left')) + ' ' + esc(t('before')) + ' ' + esc(rl.next.name) : esc(t('The rites before Easter and their dates'))) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
+
+  // Advent, Christmas, Lent and the Easter Octave: the day's step in the seasonal companion.
+  html += seasonCard(now) + lentCard(now);
+
+  const md = localISO(now).slice(5);
+  [['baptism', 'Happy baptism anniversary!'], ['reception', 'Happy anniversary of your reception into the Church!'], ['confirmation', 'Happy confirmation anniversary!'], ['communion', 'Happy First Communion anniversary!']]
+    .filter(([k]) => state.dates[k] && state.dates[k].slice(5) === md && state.dates[k] < localISO(now))
+    .forEach(([, msg]) => { html += '<div class="banner">' + icon('candle') + '<div><strong>' + esc(t(msg)) + '</strong><div class="small">' + esc(t('Light a candle and thank God for this day.')) + '</div></div></div>'; });
+  const patron = mySaint();
+  if (patron && patron.feast === md) html += '<div class="banner">' + icon('star') + '<div><strong>' + esc(t('Today is the feast of your patron,')) + ' ' + esc(patron.name) + '</strong></div></div>';
+
+  if (next) {
+    const st = data.stages.find(x => x.id === next.stage);
+    html += '<a class="card next-card" href="#/session/' + next.id + '" style="text-decoration:none;color:inherit">' +
+      '<span class="num-badge">' + sessionNo(next) + '</span><span><span class="eyebrow">' + esc(t('Up next')) + ' · ' + esc(t(st.title)) + '</span>' +
+      '<h2 class="h3">' + esc(next.title) + '</h2><span class="muted small">' + esc(next.summary) + '</span></span></a>';
+    html += todayCard();
+    const sv = (data.study.sessions[next.id] || {}).verse;
+    html += '<a class="card week-card" href="#/week"><span class="eyebrow">' + esc(t('This week')) + '</span>' +
+      (sv ? '<span class="wk-verse">“' + esc(sv.text.length > 110 ? sv.text.slice(0, sv.text.lastIndexOf(' ', 105)) + '…' : sv.text) + '” <span class="muted small">' + esc(sv.ref) + '</span></span>' : '') +
+      '<span class="wk-chips">' + [t('Memory verse'), t('Bible study'), t('Quiz'), t('Saint'), t('Challenge')].map(x => '<span>' + esc(x) + '</span>').join('') + '</span>' +
+      '<span class="chev">' + icon('chevron') + '</span></a>';
+  } else {
+    html += '<div class="card"><h2 class="h3">' + esc(t('You walked the whole road')) + '</h2><p class="muted">' + esc(t('Every session is lit. Keep going with your first year.')) + '</p><a class="btn soft sm" href="#/first-year">' + esc(t('Your first year')) + '</a></div>';
+  }
+
   data.stages.forEach(st => {
     const ss = data.sessionList.filter(s => s.stage === st.id);
     if (!ss.length) return;
@@ -41,11 +77,65 @@ export function view() {
     if (st.milestone) html += '<div class="milestone"><span class="mi">' + icon('candle') + '</span><div><strong>' + esc(st.milestone.title) + '</strong><div class="small muted">' + esc(st.milestone.about) + '</div></div></div>';
     html += '</section>';
   });
+
+  html += '<div class="section-title"><h2>' + esc(t('Learn along the way')) + '</h2></div><ul class="list card tight">' +
+    row('#/bible', 'book', t('Bible study'), t('Read, understand, pray and live God\'s Word, with reading plans')) +
+    row('#/reason', 'question', t('Faith and reason'), t('Honest answers to hard questions')) +
+    row('#/questions', 'question', t('Questions'), data.faq.length + ' ' + t('answers')) +
+    row('#/basics', 'sparkle', t('First-week basics'), t('Holy water, genuflecting and more')) +
+    row('#/glossary', 'list', t('Glossary'), data.glossary.length + ' ' + t('Catholic words explained')) +
+    row('#/bible-words', 'people', t('Bible names and words'), ((data.words || {}).entries || []).length + ' ' + t('people, places and words from the readings')) +
+    row('#/saints', 'star', t('Saints'), t('Read their stories')) +
+    '</ul>';
+
   const fy = data.paths.firstYear.months, fyDone = fy.filter(m => state.firstYear[m.id]).length;
   html += '<div class="section-title"><h2>' + esc(t('After Easter')) + '</h2></div><ul class="list card tight">' +
     '<li><a class="row" href="#/first-year"><span class="lead">' + icon('sparkle') + '</span><span class="grow"><span class="title">' + esc(t('Your first year')) + '</span><span class="sub">' + esc(t('One small step each month after you join')) + ' · ' + fyDone + '/' + fy.length + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li>' +
     '<li><a class="row" href="#/welcome-back"><span class="lead">' + icon('door') + '</span><span class="grow"><span class="title">' + esc(t('Welcome back')) + '</span><span class="sub">' + esc(t('For baptized Catholics returning after time away')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a></li></ul>';
-  return { html, title: t('Journey') };
+  return { html, title: t('Journey'), bind: placeRoadDots };
+}
+
+// The next Easter Sunday: this year's until it has passed, then next year's.
+function easterAhead(now) {
+  const d0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()), e = easter(d0.getFullYear());
+  return e < d0 ? easter(d0.getFullYear() + 1) : e;
+}
+
+// The Emmaus road: a winding dotted path with a stop for each of the four stages.
+// Each stage has its own stretch of road, so reaching a new stage lights its stop,
+// and the glow creeps forward one session at a time inside the stage.
+const STOPS = [0.02, 0.34, 0.66, 0.9];
+const ROAD_D = 'M8 82 C 70 86, 70 34, 130 40 S 210 86, 250 58 S 290 14, 312 12';
+function roadPos(p) {
+  if (p.total && p.done >= p.total) return { at: 1, stage: p.stages.length - 1 };
+  // The stage you are in is the first one not yet finished.
+  let i = p.stages.findIndex(st => st.pct < 1);
+  if (i < 0) i = p.stages.length - 1;
+  const from = STOPS[i], to = i + 1 < STOPS.length ? STOPS[i + 1] : 1;
+  return { at: from + (to - from) * p.stages[i].pct, stage: i };
+}
+function road(p) {
+  const pos = roadPos(p), lit = Math.min(100, pos.at * 100).toFixed(2);
+  return '<svg class="road" viewBox="0 0 320 96" aria-hidden="true" data-at="' + pos.at.toFixed(4) + '" data-stage="' + pos.stage + '">' +
+    '<defs><mask id="road-lit" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="96">' +
+    '<path d="' + ROAD_D + '" pathLength="100" fill="none" stroke="#fff" stroke-width="14" stroke-dasharray="' + lit + ' 101"/></mask></defs>' +
+    '<path class="trail" d="' + ROAD_D + '" fill="none"/>' +
+    '<g class="lit-trail"><path class="trail" d="' + ROAD_D + '" fill="none" mask="url(#road-lit)"/></g>' +
+    '<path class="road-line" d="' + ROAD_D + '" fill="none" stroke="none"/></svg>' +
+    '<ol class="road-stops" aria-label="' + esc(t('The four stages')) + '">' +
+    p.stages.map((st, i) => '<li class="' + (i === pos.stage ? 'here' : i < pos.stage ? 'reached' : '') + '"' + (i === pos.stage ? ' aria-current="step"' : '') + '>' + esc(t(st.title)) + '</li>').join('') + '</ol>';
+}
+// Dots need the real path geometry, so they are placed once the page is on screen.
+function placeRoadDots(root) {
+  const svg = root.querySelector('svg.road'), line = svg && svg.querySelector('.road-line');
+  if (!line || !line.getTotalLength) return;
+  const L = line.getTotalLength(), stage = +svg.dataset.stage;
+  const dot = (k, r, cls) => {
+    const pt = line.getPointAtLength(L * k), c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', pt.x.toFixed(1)); c.setAttribute('cy', pt.y.toFixed(1)); c.setAttribute('r', r); c.setAttribute('class', cls);
+    svg.appendChild(c);
+  };
+  STOPS.forEach((k, i) => dot(k, 6, i <= stage ? 'lit' : 'dim'));
 }
 
 export function session(id) {

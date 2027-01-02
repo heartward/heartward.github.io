@@ -20,7 +20,7 @@ export function intentions() {
   const list = state.intentions;
   const open = list.filter(x => !x.answered), done = list.filter(x => x.answered);
   const weeks = x => Math.floor((Date.now() - parseISO(x.added)) / (7 * 864e5));
-  let html = back('#/pray', t('Pray')) + head(t('Pray'), t('People I pray for'), M().intentions.intro) +
+  let html = back('#/me', t('Me')) + head(t('Pray'), t('People I pray for'), M().intentions.intro) +
     '<form class="card" id="iadd"><label class="field"><span>' + esc(t('Who or what are you praying for?')) + '</span><input type="text" name="text" required autocomplete="off" placeholder="' + esc(t('For example: Mom\'s health, my job interview')) + '"></label>' +
     '<button class="btn block" type="submit">' + icon('plus') + esc(t('Add')) + '</button></form>';
   html += '<div class="section-title"><h2>' + esc(t('Praying for')) + '</h2><span class="small muted">' + open.length + '</span></div>';
@@ -79,7 +79,7 @@ export function readings() {
 // ---------- Evening Examen ----------
 export function examen() {
   const E = M().examen;
-  let html = back('#/pray', t('Pray')) + head(t('Pray'), t('Evening Examen'), E.intro) +
+  let html = back('#/prayers', t('Prayers')) + head(t('Pray'), t('Evening Examen'), E.intro) +
     '<div class="listen-row">' + listenButton('exl', t('Guide me (with pauses)')) + '</div>' +
     '<ol class="road lectio">' + E.steps.map((s, i) => '<li><div class="stop"><span class="node">' + (i + 1) + '</span><span class="info"><span class="title">' + esc(s.name) + '</span><span class="sub" style="color:var(--text)">' + esc(s.text) + '</span></span></div></li>').join('') + '</ol>' +
     '<p class="small muted">' + esc(t('With "Guide me", RCIA Companion reads each step aloud and then waits quietly for about half a minute.')) + '</p>';
@@ -97,7 +97,7 @@ export function examen() {
 export function stations() {
   const S = M().stations, N = S.list.length;
   let i = -1; // -1 = introduction, N = closing
-  let html = back('#/pray', t('Pray')) + '<div id="st"></div>' +
+  let html = back('#/prayers', t('Prayers')) + '<div id="st"></div>' +
     '<div class="rosary-nav"><div class="in"><button class="btn ghost" id="prev">' + icon('back') + esc(t('Back')) + '</button><button class="btn" id="next">' + esc(t('Start')) + icon('chevron') + '</button></div></div><div class="rosary-pad"></div>';
   return {
     html, title: t('Stations of the Cross'),

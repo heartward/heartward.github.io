@@ -28,7 +28,7 @@ export function week(id) {
   const st = study(s.id) || {};
   const wk = weekKey(), saint = saintOfWeek(), ch = challengeOfWeek(), sun = nextSunday();
   const best = state.quiz[s.id];
-  let html = back(id ? '#/session/' + s.id : '#/', id ? t('Session') : t('Today')) +
+  let html = back(id ? '#/session/' + s.id : '#/journey', id ? t('Session') : t('Journey')) +
     head(t('This week') + ' · ' + t('Session') + ' ' + sessionNo(s), s.title, t('Everything to live this week\'s class: a verse to learn, a passage to study, questions to talk about, and small ways to practice.'));
 
   if (daysOf(s.id)) html += '<a class="card row" href="#/daily-week/' + s.id + '"><span class="lead">' + icon('calendar') + '</span><span class="grow"><span class="title">' + esc(t('Between classes')) + '</span><span class="sub">' + esc(t('Seven short days to live this session: read, think, pray and do')) + '</span></span><span class="chev">' + icon('chevron') + '</span></a>';
@@ -180,7 +180,7 @@ export function lectio() {
 // ---------- First Confession ----------
 export function firstConfession() {
   const F = data.study.firstConfession, ex = data.guides.confession.examination;
-  let html = back('#/week', t('This week')) + head(t('Reconciliation'), t('Prepare for your first Confession'), F.intro) +
+  let html = back('#/sacrament/reconciliation', t('Reconciliation')) + head(t('Reconciliation'), t('Prepare for your first Confession'), F.intro) +
     '<div class="section-title"><h2>' + esc(t('Before')) + '</h2></div><ol class="steps card">' + F.before.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol>' +
     '<div class="section-title"><h2>' + esc(t('Examination of conscience')) + '</h2></div>';
   ex.forEach((g, gi) => {

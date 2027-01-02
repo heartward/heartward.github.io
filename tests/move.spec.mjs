@@ -122,7 +122,11 @@ test('a damaged move link is ignored and leaves saved data alone', async ({ brow
 test('the share page points at rcia.app, and only the old address offers the move', async ({ browser }) => {
   const context = await browserFor(browser);
   const page = await context.newPage();
+  // A name is asked for on first start, before any other page.
+  await page.goto(NEW + '/');
+  await seed(page, { profile: { name: 'Sam', email: 'sam@example.com' } });
   await page.goto(NEW + '/#/share');
+  await page.reload();
   await expect(page.locator('#view')).toContainText('rcia.app');
   await expect(page.locator('#qr')).toHaveAttribute('aria-label', /https:\/\/rcia\.app\/#\/welcome$/);
   await page.goto(NEW + '/#/me');

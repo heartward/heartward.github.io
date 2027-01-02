@@ -33,7 +33,7 @@ export function readHref(ref) {
   const name = m[1] === 'Psalm' ? 'Psalms' : m[1], b = data.year.books.find(x => x.name === name || x.dr === name);
   return b ? '#/bible-read/' + b.id + '/' + m[2] : null;
 }
-const refLink = ref => { const h = readHref(ref); return h ? '<a class="ref-chip" href="' + h + '">' + icon('book') + esc(refShow(ref)) + '</a>' : '<span class="ref-chip">' + esc(refShow(ref)) + '</span>'; };
+export const refLink = ref => { const h = readHref(ref); return h ? '<a class="ref-chip" href="' + h + '">' + icon('book') + esc(refShow(ref)) + '</a>' : '<span class="ref-chip">' + esc(refShow(ref)) + '</span>'; };
 
 // ---------- Tap-to-explain in Bible text ----------
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -204,7 +204,7 @@ const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 export function wordsPage() {
   const w = W(), kinds = w.kinds || {}, order = Object.keys(kinds);
   const sorted = [...w.entries].sort((a, b) => a.name.localeCompare(b.name, isRTL() ? 'fa' : 'en'));
-  let html = back('#/learn', t('Learn')) + head(t('Bible study'), t('Bible names and words'), w.intro) +
+  let html = back('#/journey', t('Journey')) + head(t('Bible study'), t('Bible names and words'), w.intro) +
     '<div class="search-wrap">' + icon('search') + '<input type="search" id="wq" placeholder="' + esc(t('Search a name or word')) + '" aria-label="' + esc(t('Search a name or word')) + '"></div>' +
     '<div class="chips" id="wk" style="margin-bottom:12px"><button type="button" class="chip on" data-k="">' + esc(t('All')) + '</button>' + order.map(k => '<button type="button" class="chip" data-k="' + esc(k) + '">' + esc(kinds[k]) + '</button>').join('') + '</div>' +
     '<ul class="list card tight" id="wl">' + sorted.map(e => '<li data-k="' + esc(e.kind) + '" data-text="' + esc(norm([e.name, e.dr || '', e.faName || '', (e.match || []).join(' '), (e.faMatch || []).join(' '), e.short].join(' '))) + '"><button type="button" class="row" data-word="' + esc(e.id) + '"><span class="grow"><span class="title">' + esc(e.name) + (e.dr ? ' <span class="small muted" lang="en" dir="ltr">(' + esc(e.dr) + ')</span>' : '') + '</span><span class="sub">' + esc(e.short) + '</span></span><span class="chev">' + icon('chevron') + '</span></button></li>').join('') + '</ul>' +

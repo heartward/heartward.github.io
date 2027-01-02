@@ -1,7 +1,7 @@
-import { state } from './store.js';
+import { state, localISO } from './store.js';
 // Loads bundled content. Content files live in content/<lang>/; English is the base and other languages overlay it.
 export const data = {};
-const FILES = ['sessions', 'prayers', 'faq', 'guides', 'glossary', 'saints', 'calendar', 'paths', 'study', 'extras', 'feasts', 'more', 'bible', 'scripture', 'year', 'books', 'reason', 'daily', 'advent', 'lent'];
+const FILES = ['sessions', 'prayers', 'faq', 'guides', 'glossary', 'saints', 'calendar', 'paths', 'study', 'extras', 'feasts', 'more', 'bible', 'scripture', 'year', 'books', 'reason', 'daily', 'advent', 'lent', 'celebrations', 'sacraments'];
 const get = p => fetch(p).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
 
 // Translations (content/fa/<file>.json) map each English text to its translation. Any text without one
@@ -46,7 +46,22 @@ export async function loadData() {
   if (words && wordsFa) words.entries = words.entries.map(e => Object.assign({}, e, (wordsFa.entries || {})[e.id]));
   data.words = words && wordsFa ? Object.assign({}, words, { intro: wordsFa.intro || words.intro, kinds: Object.assign({}, words.kinds, wordsFa.kinds) }) : words;
   data.explain = explain && explainFa ? merge(explain, explainFa) : explain;
+  const y = new Date().getFullYear();
+  liturgy[y] = await get('content/liturgy/' + y + '.json').catch(() => null);
   return data;
+}
+
+// The Church's day and its Mass readings, from content/liturgy/<year>.json (made by scripts/liturgy.mjs):
+// { d: day key, c: colour, r: [[label, citation], ...], s: [saint keys] }. Null when the year has no file.
+// A year not loaded yet (the app left open over New Year) is fetched, and the page drawn again when it arrives.
+const liturgy = {};
+export function liturgyDay(date) {
+  const y = date.getFullYear();
+  if (!(y in liturgy)) {
+    liturgy[y] = null;
+    get('content/liturgy/' + y + '.json').then(f => { liturgy[y] = f; document.dispatchEvent(new Event('heartward:render')); }).catch(() => {});
+  }
+  return liturgy[y] && liturgy[y].days[localISO(date).slice(5)] || null;
 }
 
 // Lay a translation of the same shape over the English: objects by key, lists by position, ids and refs kept.

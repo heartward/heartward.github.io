@@ -32,7 +32,7 @@ const defaults = () => ({
   reason: {},        // Faith and reason topic id -> { done: 'YYYY-MM-DD', note }
   intentions: [],    // { text, added, answered?, note? }
   keepsake: { name: '', verse: '' },         // acceptance -> 'YYYY-MM-DD' (set by the parish)
-  introDone: false,  // the first-visit welcome on Today has been dismissed
+  profile: { name: '', email: '' }, // asked for on first start; the name is how the app addresses the person
   settings: { theme: 'system', size: 'normal', lang: 'en', reminder: '08:00', rate: 'normal', classDay: '' },
   updated: null
 });
@@ -45,6 +45,7 @@ function merge(base, obj) {
   out.sponsor = Object.assign(defaults().sponsor, obj && obj.sponsor);
   out.bibleYear = Object.assign(defaults().bibleYear, obj && obj.bibleYear);
   out.keepsake = Object.assign(defaults().keepsake, obj && obj.keepsake);
+  out.profile = Object.assign(defaults().profile, obj && obj.profile);
   if (!LANGS.includes(out.settings.lang)) out.settings.lang = 'en';
   return out;
 }
@@ -91,7 +92,7 @@ export async function readMove(hash) {
 // True when this browser already holds something a person wrote or did, not only settings.
 export function hasSavedData(s = state) {
   const blank = defaults();
-  return Object.keys(blank).some(k => !['settings', 'updated', 'introDone'].includes(k) && JSON.stringify(s[k]) !== JSON.stringify(blank[k]));
+  return Object.keys(blank).some(k => !['settings', 'updated'].includes(k) && JSON.stringify(s[k]) !== JSON.stringify(blank[k]));
 }
 // Keep everything from both sides. Where both hold the same entry, the entry already here stays, except the text a
 // person wrote (TEXT_KEYS, Lectio notes, which are stored by step, and the Lenten promises), which is joined so neither side's words are

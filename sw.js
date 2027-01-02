@@ -2,7 +2,7 @@
    Every download skips the browser's own HTTP cache, so a new version never mixes in files from an older one. */
 // The names keep the app's former name: BIBLE and ART must not change, or every phone downloads them again,
 // and Settings reads the version from CACHE's heartward-v prefix.
-var CACHE = 'heartward-v56';
+var CACHE = 'heartward-v57';
 var BIBLE = 'heartward-bible'; // the 73 book texts, loaded one at a time and kept across app updates
 var ART = 'heartward-art'; // paintings from Wikimedia Commons, kept across app updates
 var SHELL = [
@@ -64,6 +64,8 @@ var SHELL = [
   'content/en/lent.json',
   'content/en/words.json',
   'content/en/explain.json',
+  'content/en/celebrations.json',
+  'content/en/sacraments.json',
   'content/es/prayers.json',
   'content/fa/sessions.json',
   'content/fa/prayers.json',
@@ -88,6 +90,14 @@ var SHELL = [
   'content/fa/lent.json',
   'content/fa/words.json',
   'content/fa/explain.json',
+  'content/fa/celebrations.json',
+  'content/fa/sacraments.json',
+  'content/liturgy/2027.json',
+  'content/liturgy/2028.json',
+  'content/liturgy/2029.json',
+  'content/liturgy/2030.json',
+  'content/liturgy/2031.json',
+  'content/liturgy/2032.json',
   'content/parish.json'
 ];
 

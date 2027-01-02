@@ -160,8 +160,8 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
   background: var(--accent); color: #fff; font: 600 1rem var(--sans);
   text-decoration: none; cursor: pointer; transition: transform .1s, background .2s;
 }
-:root[data-theme="dark"] .btn:not(.soft):not(.ghost):not(.ghost-light) { color: #20160a; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.soft):not(.ghost):not(.ghost-light) { color: #20160a; } }
+:root[data-theme="dark"] .btn:not(.soft):not(.ghost) { color: #20160a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.soft):not(.ghost) { color: #20160a; } }
 .btn:active { transform: scale(.98); }
 .btn.ghost { background: transparent; color: var(--accent-ink); border-color: var(--line); }
 .btn.soft { background: var(--accent-soft); color: var(--accent-ink); }
@@ -170,7 +170,7 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
 .btn.sm { min-height: 40px; padding: 8px 16px; font-size: .92rem; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
 
-/* Hero (Today) */
+/* Hero (Today and Journey) */
 .hero {
   position: relative; overflow: hidden;
   background: radial-gradient(120% 90% at 85% 0%, color-mix(in srgb, var(--glow) 28%, transparent), transparent 60%), linear-gradient(160deg, var(--hero-a), var(--hero-b));
@@ -181,15 +181,30 @@ main { max-width: 720px; margin: 0 auto; padding: 8px 16px 32px; outline: none; 
 .hero h1 { color: #fff; font-size: 1.7rem; margin: 4px 0 14px; }
 .hero .season-chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(255, 255, 255, .1); border-radius: 999px; padding: 4px 10px 4px 6px; font-size: .8rem; margin-bottom: 4px; }
 .hero .season-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--season); box-shadow: 0 0 0 2px rgba(255, 255, 255, .25); }
-.hero-progress { display: flex; align-items: center; gap: 16px; }
-.ring { position: relative; width: 92px; height: 92px; flex: none; }
-.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-.ring .track { stroke: rgba(255, 255, 255, .14); }
-.ring .bar { stroke: var(--glow); filter: drop-shadow(0 0 6px color-mix(in srgb, var(--glow) 70%, transparent)); transition: stroke-dashoffset .8s ease; }
-.ring .flame { position: absolute; inset: 0; display: grid; place-items: center; }
-.ring .flame svg { width: 30px; height: 30px; transform: none; }
-.hero-progress .big { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: #fff; }
-.hero-progress .sub { font-size: .88rem; opacity: .8; }
+.today-hero h1 { margin-bottom: 0; }
+.hero .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--glow) 65%, #fff); }
+.easter-count { display: flex; align-items: center; gap: 14px; }
+.easter-count > span:last-child { display: flex; flex-direction: column; }
+.easter-count .cd-big { font-family: var(--serif); font-size: 2.8rem; font-weight: 600; line-height: 1; color: var(--glow); }
+.easter-count .big { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: #fff; }
+.easter-count .sub { font-size: .88rem; opacity: .8; }
+
+/* Today: the day's celebration, readings and Rosary mysteries */
+.celebration h3 { font-family: var(--serif); font-size: 1.25rem; margin: 0 0 6px; }
+.celebration p { margin: 0; }
+.celebration p + h3 { margin-top: 16px; }
+.reading-list, dl.facts { margin: 0 0 14px; display: grid; gap: 10px; }
+.reading-list dt, dl.facts dt { font-size: .8rem; font-weight: 600; color: var(--muted); }
+.reading-list dd, dl.facts dd { margin: 2px 0 0; }
+.reading-list dd { font-family: var(--serif); font-size: 1.05rem; }
+.mystery-list { margin: 6px 0 14px; padding-inline-start: 1.3em; }
+.mystery-list li { margin: 4px 0; }
+:root[dir="rtl"] .mystery-list, :root[dir="rtl"] .card.steps { list-style-type: persian; }
+
+/* A sacrament's page */
+dl.facts { margin: 16px 0 0; gap: 14px; }
+.card.gives, .card.steps { margin: 0; padding-block: 14px; padding-inline: 34px 16px; }
+.card.gives li, .card.steps li { margin: 6px 0; }
 
 /* Next-up card */
 .next-card { display: flex; gap: 14px; align-items: flex-start; }
@@ -434,18 +449,12 @@ ol.steps li { margin: 4px 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
 .brand-text small { font-family: var(--sans); font-size: .7rem; font-weight: 500; color: var(--muted); letter-spacing: .01em; margin-top: 2px; }
 
-/* First-visit intro on Today */
-.hero.intro { padding: 24px 20px 20px; }
-.hero.intro .kicker { font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--glow) 65%, #fff); }
-.hero.intro h1 { font-size: 1.75rem; line-height: 1.15; margin: 8px 0 10px; }
-.hero.intro p { margin: 0; opacity: .88; font-size: 1rem; line-height: 1.5; }
 .hero .road { display: block; width: 100%; height: auto; margin: 16px 0 2px; overflow: visible; }
 .hero .road .trail { stroke: rgba(255, 255, 255, .22); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 2 9; }
 .hero .road .lit-trail { filter: drop-shadow(0 0 4px var(--glow)); }
 .hero .road .lit-trail .trail { stroke: var(--glow); }
 .hero .road .lit { fill: var(--glow); filter: drop-shadow(0 0 5px var(--glow)); }
 .hero .road .dim { fill: rgba(255, 255, 255, .28); }
-.hero-progress + .road { margin-top: 10px; }
 /* The road runs from the reading start, so it is mirrored in Persian to match the labels. */
 [dir="rtl"] .hero .road { transform: scaleX(-1); }
 .road-stops { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0; margin: 0; font-size: .7rem; line-height: 1.25; }
@@ -455,12 +464,6 @@ ol.steps li { margin: 4px 0; }
 .road-stops .reached { opacity: 1; color: #fff; }
 .road-stops .here { color: var(--glow); font-weight: 700; opacity: 1; }
 .btn.glow { background: var(--glow); color: #1d1606; }
-.btn.ghost-light { background: transparent; color: #f6efe2; border: 1px solid rgba(255, 255, 255, .28); }
-.intro-feats { display: grid; gap: 10px; }
-.intro-feat { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--text); box-shadow: var(--shadow-sm); }
-.intro-feat .ic { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-ink); }
-.intro-feat strong { display: block; font-size: 1rem; margin-bottom: 2px; }
-.intro-feat span span { display: block; font-size: .9rem; color: var(--muted); line-height: 1.4; }
 
 /* This week */
 .verse-card { background: linear-gradient(160deg, var(--surface), var(--accent-soft)); }
@@ -512,9 +515,6 @@ ol.lectio textarea { width: 100%; }
 .week-link { margin: 18px 0; }
 
 /* Easter countdown and rites */
-.countdown-strip { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; padding: 12px 16px; border-radius: var(--r-sm); background: var(--accent-soft); color: var(--text); text-decoration: none; }
-.countdown-strip svg.i { color: var(--accent); flex: none; }
-.countdown-strip > span:nth-child(2) { flex: 1; }
 .countdown { display: flex; align-items: center; gap: 16px; }
 .countdown .cd-num { font-family: var(--serif); font-size: 2.6rem; font-weight: 600; line-height: 1; color: var(--accent); min-width: 72px; text-align: center; }
 ol.rites { list-style: none; margin: 18px 0; padding: 0; position: relative; }

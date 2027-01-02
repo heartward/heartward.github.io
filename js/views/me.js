@@ -16,12 +16,14 @@ export function view() {
   const jCount = Object.keys(state.journal).length;
   const w = state.habits[weekKey()] || {};
   const hDone = data.paths.habits.filter(h => w[h.id]).length;
-  let html = head(t('Me'), t('My journey'), '') +
+  let html = head('', t('Me'), '') +
     (location.hostname === OLD_HOST ? '<button class="btn block" id="move" style="margin-bottom:14px">' + icon('share') + esc(t('Move to rcia.app')) + '</button>' : '') +
     '<div class="tiles stats" style="margin-bottom:6px">' +
     stat(p.done + '/' + p.total, t('sessions lit')) + stat(Object.keys(state.learned).length + '/' + data.prayers.length, t('prayers learned')) + stat(hDone + '/' + data.paths.habits.length, t('habits this week')) +
     '</div>';
+  const open = state.intentions.filter(x => !x.answered).length;
   html += '<div class="section-title"><h2>' + esc(t('Personal')) + '</h2></div><ul class="list card tight">' +
+    row('#/profile', 'user', t('Name and email'), state.profile.name) +
     row('#/journal', 'pen', t('Journal'), jCount ? jCount + ' ' + t('sessions with notes') : t('Notes and questions from each session')) +
     row('#/habits', 'check', t('Weekly habits'), t('Small practices, no guilt')) +
     row('#/dates', 'calendar', t('My dates'), t('Baptism and other anniversaries')) +
@@ -29,6 +31,8 @@ export function view() {
     row('#/sponsor', 'hands', t('My sponsor'), t('Questions and notes for your next talk')) +
     row('#/keepsake', 'sparkle', t('My keepsake'), t('A page to remember your journey')) +
     row('#/friends', 'people', t('Friends on the journey'), state.friends.length ? state.friends.length + ' ' + t('people') : t('Sponsor, catechist and group')) +
+    row('#/intentions', 'heart', t('People I pray for'), open ? open + ' ' + t('intentions') : t('Names and needs to pray for')) +
+    row('#/reminder', 'bell', t('Daily reminder'), t('Add a daily prayer reminder to your calendar')) +
     '</ul><div class="section-title"><h2>' + esc(t('Parish')) + '</h2></div><ul class="list card tight">' +
     row('#/parish', 'church', t('My parish'), state.parish.name || data.parish.name || t('Add your parish')) +
     row('#/involved', 'hands', t('Get involved'), Object.keys(state.involved).length ? Object.keys(state.involved).length + ' ' + t('interests') : t('Ways to serve and belong')) +
@@ -83,7 +87,7 @@ export function habits() {
 
 const DATE_FIELDS = [['baptism', 'Baptism'], ['reception', 'Reception into the Church'], ['confirmation', 'Confirmation'], ['communion', 'First Communion']];
 export function dates() {
-  let html = back('#/me', t('Me')) + head(t('Me'), t('My dates'), t('Remember the days God worked in your life. RCIA Companion will celebrate them with you on the Today page each year.'));
+  let html = back('#/me', t('Me')) + head(t('Me'), t('My dates'), t('Remember the days God worked in your life. RCIA Companion will celebrate them with you on the Journey page each year.'));
   html += '<div class="card">' + DATE_FIELDS.map(([k, label]) => '<label class="field"><span>' + esc(t(label)) + '</span><input type="date" data-d="' + k + '" value="' + esc(state.dates[k] || '') + '"></label>').join('') +
     '<p class="small muted" style="margin:0">' + esc(t('Fill in the ones that apply to you, including planned dates.')) + '</p></div>' +
     '<button class="btn ghost block" id="ics">' + icon('calendar') + esc(t('Add anniversaries to my calendar')) + '</button>';
@@ -153,6 +157,28 @@ export function parish() {
   return {
     html, title: t('My parish'),
     bind(root) { root.querySelector('#pf').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); state.parish = { name: String(f.get('name') || '').trim(), meets: String(f.get('meets') || '').trim() }; save(); toast(t('Saved')); location.hash = '#/me'; }; }
+  };
+}
+
+// The person's name and email. On first start (first = true) this is the whole screen, before anything else.
+export function profile(first) {
+  const P = state.profile;
+  const html = (first ? '<header class="page-head"><h1>' + esc(t('Welcome to RCIA Companion')) + '</h1></header>' : back('#/me', t('Me')) + head('', t('Name and email'), '')) +
+    '<form class="card" id="prof"><label class="field"><span>' + esc(t('Your name')) + '</span><input type="text" name="name" autocomplete="name" required value="' + esc(P.name) + '"></label>' +
+    '<label class="field"><span>' + esc(t('Email')) + '</span><input type="email" name="email" autocomplete="email" required value="' + esc(P.email) + '"></label>' +
+    '<button class="btn block" type="submit">' + esc(t(first ? 'Continue' : 'Save')) + '</button></form>' +
+    '<p class="small muted">' + esc(t('Your name and email stay on this phone.')) + '</p>';
+  return {
+    html, title: t(first ? 'Welcome' : 'Name and email'),
+    bind(root) {
+      root.querySelector('#prof').onsubmit = e => {
+        e.preventDefault();
+        const f = new FormData(e.target), name = String(f.get('name') || '').trim();
+        if (!name) return;
+        state.profile = { name, email: String(f.get('email') || '').trim() }; save();
+        if (first) rerender(); else { toast(t('Saved')); location.hash = '#/me'; }
+      };
+    }
   };
 }
 
@@ -254,7 +280,7 @@ export function welcome() {
     '<div class="section-title"><h2>' + esc(t('Put it on your home screen')) + '</h2></div><ol class="steps card">' +
     '<li><strong>iPhone:</strong> ' + esc(t('open this page in Safari, tap the Share button, then "Add to Home Screen."')) + '</li>' +
     '<li><strong>Android:</strong> ' + esc(t('open it in Chrome, tap the ⋮ menu, then "Add to Home screen" or "Install app."')) + '</li></ol>' +
-    '<div class="btn-row" style="margin-top:20px"><a class="btn block" href="#/journey">' + icon('road') + esc(t('Start the journey')) + '</a><a class="btn ghost block" href="#/pray">' + icon('candle') + esc(t('Explore prayers')) + '</a></div>' +
+    '<div class="btn-row" style="margin-top:20px"><a class="btn block" href="#/journey">' + icon('road') + esc(t('Start the journey')) + '</a><a class="btn ghost block" href="#/prayers">' + icon('candle') + esc(t('Explore prayers')) + '</a></div>' +
     '<p class="small muted center" style="margin-top:18px">' + esc(t('RCIA Companion does not replace your parish program. Always follow what your catechist and priest teach.')) + '</p>';
   return { html, title: t('Welcome') };
 }
